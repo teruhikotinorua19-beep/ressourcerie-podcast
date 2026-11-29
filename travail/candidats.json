@@ -1,10 +1,29 @@
 {
- "genere": "2026-11-28T22:09+00:00",
+ "genere": "2026-11-29T22:10+00:00",
  "profil": {
   "missions": "Professeur d'histoire-géographie et EMC en Polynésie française, au collège et au lycée. Classes cette année : 6e, 2nde, 1re générale. Programmes concernés — 6e : premiers États et premières écritures, mondes grec et romain, naissance des monothéismes ; habiter une métropole, des espaces à fortes contraintes, le littoral, le monde habité. 2nde : Méditerranée antique et médiévale, ouverture atlantique, Renaissance et Réforme, État moderne, Lumières et révolutions ; sociétés et environnements (risques, ressources, eau), territoires dans la mondialisation, mobilités, Afrique australe. 1re générale : Europe face aux révolutions, nation, industrialisation, IIIe République, colonisation, Première Guerre mondiale ; métropolisation, espaces productifs, espaces ruraux, Chine. EMC : libertés, droit, laïcité, citoyenneté, engagement. Suit aussi le numérique éducatif (IA générative, RGPD scolaire, ENT, PIX).",
   "criteres": "À VALORISER : documents directement exploitables en classe à ces niveaux (études de cas, cartes, croquis, données chiffrées récentes, sources historiques, articles de synthèse scientifique fiables) ; actualité scientifique en histoire et en géographie qui renouvelle un chapitre du programme ; didactique de l'histoire-géographie et de l'EMC ; tout ce qui concerne le Pacifique, l'Océanie et la Polynésie (histoire, risques, ressources, littoraux, insularité) ; usages pédagogiques de l'IA et du numérique en classe d'histoire-géographie. À ÉCARTER : actualité syndicale, carrière, gestion administrative ; recherche trop pointue pour être transposée au collège ou au lycée ; actualité politique sans lien avec un chapitre ou avec l'EMC ; enseignement supérieur sans transfert possible ; premier degré, sauf transfert direct vers la 6e ; sujets techniques sans usage pédagogique.",
   "score_minimum": 55,
   "max_retenus": 15
  },
- "items": []
+ "items": [
+  {
+   "uid": "342093f032e939d0",
+   "titre": "Redéfinition du contrat didactique en classe de géographie sous le prisme de l’Approche Par Compétences (APC)",
+   "source": "HAL",
+   "date": "2026-11-29",
+   "auteurs": "Kouadio Jean-Pierre Oussou",
+   "url": "https://hal.science/hal-05886886v1",
+   "resume": "Cet article examine l’écart entre le contrat didactique recommandé ou espéré et celui exécuté ou traditionnel en classe de géographie dans une Approche Par Compétence (APC). L’étude cherche à répondre à la question de l’influence de l’APC en classe de géographie sur les attentes mutuelles entre l’enseignant et les élèves dans le secondaire ivoirien. Autrement dit, l’APC redéfinit elle le contrat didactique en classe de géographie ? Cette étude s’appuie sur une analyse documentaire, des observations de 60 séances de cours de géographie (menées lors des encadrements et évaluations d’enseignants stagiaires), d’entretiens semi directifs menés auprès de 20 enseignants d’Histoire-Géographie, de 12"
+  },
+  {
+   "uid": "e1b829ad4c249ab4",
+   "titre": "AI and School Improvement: Emerging Evidence, Challenges, and Future Directions",
+   "source": "OpenAlex",
+   "date": "2026-11-29",
+   "auteurs": "Maria Ranieri, Gabriele Biagini",
+   "url": "https://doi.org/10.1007/978-94-024-2385-3_68-1",
+   "resume": ""
+  }
+ ]
 }
