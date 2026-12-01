@@ -1,5 +1,5 @@
 {
- "genere": "2026-11-29T22:10+00:00",
+ "genere": "2026-12-01T05:49+00:00",
  "profil": {
   "missions": "Professeur d'histoire-géographie et EMC en Polynésie française, au collège et au lycée. Classes cette année : 6e, 2nde, 1re générale. Programmes concernés — 6e : premiers États et premières écritures, mondes grec et romain, naissance des monothéismes ; habiter une métropole, des espaces à fortes contraintes, le littoral, le monde habité. 2nde : Méditerranée antique et médiévale, ouverture atlantique, Renaissance et Réforme, État moderne, Lumières et révolutions ; sociétés et environnements (risques, ressources, eau), territoires dans la mondialisation, mobilités, Afrique australe. 1re générale : Europe face aux révolutions, nation, industrialisation, IIIe République, colonisation, Première Guerre mondiale ; métropolisation, espaces productifs, espaces ruraux, Chine. EMC : libertés, droit, laïcité, citoyenneté, engagement. Suit aussi le numérique éducatif (IA générative, RGPD scolaire, ENT, PIX).",
   "criteres": "À VALORISER : documents directement exploitables en classe à ces niveaux (études de cas, cartes, croquis, données chiffrées récentes, sources historiques, articles de synthèse scientifique fiables) ; actualité scientifique en histoire et en géographie qui renouvelle un chapitre du programme ; didactique de l'histoire-géographie et de l'EMC ; tout ce qui concerne le Pacifique, l'Océanie et la Polynésie (histoire, risques, ressources, littoraux, insularité) ; usages pédagogiques de l'IA et du numérique en classe d'histoire-géographie. À ÉCARTER : actualité syndicale, carrière, gestion administrative ; recherche trop pointue pour être transposée au collège ou au lycée ; actualité politique sans lien avec un chapitre ou avec l'EMC ; enseignement supérieur sans transfert possible ; premier degré, sauf transfert direct vers la 6e ; sujets techniques sans usage pédagogique.",
@@ -8,22 +8,139 @@
  },
  "items": [
   {
-   "uid": "342093f032e939d0",
-   "titre": "Redéfinition du contrat didactique en classe de géographie sous le prisme de l’Approche Par Compétences (APC)",
-   "source": "HAL",
-   "date": "2026-11-29",
-   "auteurs": "Kouadio Jean-Pierre Oussou",
-   "url": "https://hal.science/hal-05886886v1",
-   "resume": "Cet article examine l’écart entre le contrat didactique recommandé ou espéré et celui exécuté ou traditionnel en classe de géographie dans une Approche Par Compétence (APC). L’étude cherche à répondre à la question de l’influence de l’APC en classe de géographie sur les attentes mutuelles entre l’enseignant et les élèves dans le secondaire ivoirien. Autrement dit, l’APC redéfinit elle le contrat didactique en classe de géographie ? Cette étude s’appuie sur une analyse documentaire, des observations de 60 séances de cours de géographie (menées lors des encadrements et évaluations d’enseignants stagiaires), d’entretiens semi directifs menés auprès de 20 enseignants d’Histoire-Géographie, de 12"
+   "uid": "69d99d913dff252d",
+   "titre": "Women and Medicine",
+   "source": "OpenAlex",
+   "date": "2026-12-01",
+   "auteurs": "Marek Białokur, Agnieszka Chłosta-Sikorska",
+   "url": "https://doi.org/10.5406/23300841.71.4.02",
+   "resume": "Florence Nightingale (1820–1910), recognized as the founder of modern nursing, significantly influenced medical care through her work during the Crimean War and her reforms in nursing education and health care standards. This article examines how Nightingale's legacy is represented in Polish school history textbooks. The analysis shows that there are few references to her achievements, reflecting a broader trend in history education that prioritizes political and military narratives at the expense of social and medical history. The study is based on a content analysis of history textbooks used in Polish secondary education after 1989. The findings reveal that Nightingale is rarely mentioned,"
   },
   {
-   "uid": "e1b829ad4c249ab4",
-   "titre": "AI and School Improvement: Emerging Evidence, Challenges, and Future Directions",
+   "uid": "97904e9c02556dfd",
+   "titre": "Contributors",
    "source": "OpenAlex",
-   "date": "2026-11-29",
-   "auteurs": "Maria Ranieri, Gabriele Biagini",
-   "url": "https://doi.org/10.1007/978-94-024-2385-3_68-1",
+   "date": "2026-12-01",
+   "auteurs": "Halina Filipowicz",
+   "url": "https://doi.org/10.5406/23300841.71.4.25",
+   "resume": "Aleksandra E. Banot is an associate professor of literary studies at the University of Bielsko-Biała. Her areas of specialization are feminist literary criticism and gender psychology. She is the author of Pokój z widokiem na ogród: Miłosne fantazmaty w prozie Elizy Orzeszkowej (2011), W rytmie księżyca: Problemy tożsamości kobiecej w twórczości Marii Kuncewiczowej (2016), and Nie(do)czytane: Pisarki nowoczesności przełomu XIX i XX wieku (2024), and coeditor of Postpłciowość? Praktyki i narracje tożsamościowe w ponowoczesnym świecie (2012). Marek Białokur is a professor of history at the University of Opole and a history teacher in the Maria Skłodowska-Curie Secondary School in Opole. In add"
+  },
+  {
+   "uid": "0cb717a5d1af8348",
+   "titre": "Attributes of secondary school physics teacher competence: perspectives from Indian educators",
+   "source": "OpenAlex",
+   "date": "2026-12-01",
+   "auteurs": "Deena Davis, Benny Thomas, Hementhakumara V",
+   "url": "https://doi.org/10.11591/ijere.v15i6.39539",
+   "resume": "Physics education is epistemologically distinctive, yet persistent student misconceptions, low student achievement, and inadequate subject-specific teacher preparation frequently hinder effective teaching. While generic teacher competence frameworks exist, they are largely derived from well-resourced Western contexts and fail to account for how competence is enacted under the unique systemic constraints of the Global South. To address this gap, this qualitative exploratory study investigates the core attributes of a competent physics teacher from the perspectives of 22 experienced secondary educators in India. Participants were selected through maximum variation purposive sampling across div"
+  },
+  {
+   "uid": "0d0b50fddf9f896f",
+   "titre": "Integrating Local Story and Generative AI in a Narrative Writing Microlearning Model: Exploring Students’ Digital Literacy And Character Development In Indonesian EFL Higher Education",
+   "source": "OpenAlex",
+   "date": "2026-12-01",
+   "auteurs": "Ahmad Syafi'i, Zainal Abidin, Henry TP Jatmiko",
+   "url": "https://doi.org/10.21093/di.v26i2.13885",
+   "resume": "This mixed-methods study examines the pedagogical integration of local story and Generative Artificial Intelligence (GenAI) within a structured six-phase narrative writing microlearning framework. Conducted with twenty-nine undergraduate English as a Foreign Language (EFL) students in East Java, Indonesia, the research evaluates the dual impact of this model on students' digital literacy and character development. Grounded in the Indonesian Ministry of Basic and Secondary Education's shift toward a Deep Learning approach (incorporating meaningful, mindful, and joyful learning) and the Outcome-Based Education (OBE) paradigm, the curriculum was designed to build measurable, career-ready compet"
+  },
+  {
+   "uid": "d852515f2ab8a36c",
+   "titre": "Protection des enfants : l’Ecole face à ses responsabilités",
+   "source": "Café pédagogique",
+   "date": "2026-12-01",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/01/protection-des-enfants-lecole-face-a-ses-responsabilites/",
+   "resume": "En France, chaque semaine un enfant meurt en sous les coups de ses parents, et chaque année 160 000 enfants sont victimes de violences sexuelles. Quel rôle l’Ecole peut-elle jouer\n L’article Protection des enfants : l’Ecole face à ses responsabilités est apparu en premier sur Le Café pédagogique ."
+  },
+  {
+   "uid": "645e2dbe45e69c5f",
+   "titre": "Voyage au sein des lycées marseillais #2 Le cas du lycée Marseilleveyre",
+   "source": "Café pédagogique",
+   "date": "2026-12-01",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/01/voyage-au-sein-des-lycees-marseillais-2-le-cas-du-lycee-marseilleveyre/",
+   "resume": "Au lycée Marseilleveyre, la colère ne date pas d’hier. Depuis près de quinze ans, personnels et parents réclament la rénovation de l’établissement. La mobilisation lycéenne a remis ces revendications au\n L’article Voyage au sein des lycées marseillais #2 Le cas du lycée Marseilleveyre est apparu en premier sur Le Café pédagogique ."
+  },
+  {
+   "uid": "b9c0daa1510e6dba",
+   "titre": "Va-t-on vers la disparition des trombinoscopes ?",
+   "source": "Café pédagogique",
+   "date": "2026-12-01",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/01/va-t-on-vers-la-disparition-des-trombinoscopes/",
+   "resume": "4500 dans la Cité scolaire de Kerichen à Brest, 230 au lycée bilingue Diwan de Carhaix, les récentes saisies par la gendarmerie de trombinoscopes dans ces établissements du Finistère, ont\n L’article Va-t-on vers la disparition des trombinoscopes ? est apparu en premier sur Le Café pédagogique ."
+  },
+  {
+   "uid": "6fb101735c739b50",
+   "titre": "« A famille comparable, le privé n’apporte rien »",
+   "source": "Café pédagogique",
+   "date": "2026-12-01",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/01/a-famille-comparable-le-prive-napporte-rien/",
+   "resume": "Léonard Moulin, chercheur en économie à l’Ined (Institut national d’études démographiques) et chercheur associé à Erudite, a rendu publics les résultats d’une recherche portant sur le soi-disant « avantage scolaire du\n L’article « A famille comparable, le privé n’apporte rien » est apparu en premier sur Le Café pédagogique ."
+  },
+  {
+   "uid": "1fc1c578438d99e6",
+   "titre": "Entretien avec Mathilde Goanec : « L’école des privilèges. Public, privé : les familles face au choix »",
+   "source": "Café pédagogique",
+   "date": "2026-12-01",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/01/entretien-avec-mathilde-goanec-lecole-des-privileges-public-prive-les-familles-face-au-choix/",
+   "resume": "« Faut-il aller dans le public ou dans le privé ? » Comme les personnages de Mathilde et Ibris, de nombreuses familles sont confrontées à ce choix. Auteure de plusieurs\n L’article Entretien avec Mathilde Goanec : « L’école des privilèges. Public, privé : les familles face au choix » est apparu en premier sur Le Café pédagogique ."
+  },
+  {
+   "uid": "66ec79c7d10f5584",
+   "titre": "Maths : repenser certaines pratiques pédagogiques",
+   "source": "Café pédagogique",
+   "date": "2026-12-01",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/01/maths-repenser-certaines-pratiques-pedagogiques/",
+   "resume": "Comment expliquer que des enfants naturellement curieux finissent par se détourner des mathématiques ? Comment leur redonner le plaisir de raisonner ? Dans leur ouvrage Réconcilier les élèves… et les\n L’article Maths : repenser certaines pratiques pédagogiques est apparu en premier sur Le Café pédagogique ."
+  },
+  {
+   "uid": "17f31b502289f49d",
+   "titre": "Mathématiques : 700 exercices en spécialité",
+   "source": "Café pédagogique",
+   "date": "2026-12-01",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/01/mathematiques-700-exercices-en-specialite/",
+   "resume": "Luc Destombe, enseignant de mathématiques, propose une plateforme de ressources libres et gratuites. Baptisée « Faire des maths », elle s’adresse aux élèves de seconde, de première spécialité mathématiques, de\n L’article Mathématiques : 700 exercices en spécialité est apparu en premier sur Le Café pédagogique ."
+  },
+  {
+   "uid": "327abf60a41bfa5a",
+   "titre": "Une co-auctorialité sans coauteur ?",
+   "source": "HAL",
+   "date": "2026-11-30",
+   "auteurs": "Baptiste Bohet",
+   "url": "https://hal.science/hal-05888153v1",
    "resume": ""
+  },
+  {
+   "uid": "63f6b8453870e7a6",
+   "titre": "Articuler recherche et intervention : l’accompagnement du nouveau projet pédagogique de la Direction des Sports et du Nautisme de Brest au prisme du projet ACHARQ",
+   "source": "HAL",
+   "date": "2026-11-30",
+   "auteurs": "Glenn Cavalier, Thibault Kerivel, Maxime Rouzaut",
+   "url": "https://univ-brest.hal.science/hal-05888559v1",
+   "resume": "Cette communication présente ACHARQ (Accompagnement au CHAngement spoRts et Quartiers), dispositif d'accompagnement déployé au sein du service Sports et Quartiers de Brest (France, Finistère). Né d'une thèse (Rouzaut, 2025), ce projet associe deux chercheurs-intervenants à la formalisation d'un nouveau projet pédagogique voulu par la Direction des Sports et du Nautisme. La communication poursuit deux objectifs, à savoir examiner la collaboration entre chercheur·ses et professionnel·les, et interroger sa valorisation scientifique. Depuis 2013, les enjeux socio-sportifs brestois ont évolué, si bien que la thèse précitée révèle des marges d'amélioration des pratiques. ACHARQ s'appuie sur un Lab"
+  },
+  {
+   "uid": "5c67db299b089cd6",
+   "titre": "Examining Human–AI Disagreement in EFL Writing Assessment: Differences Across Scoring Constructs and Individual Raters",
+   "source": "OpenAlex",
+   "date": "2026-11-30",
+   "auteurs": "Eunjung Kim, Sunok Lee, Joshua Brent Matsuoka, Mun-Hong Choe",
+   "url": "https://doi.org/10.26803/ijlter.25.11.2",
+   "resume": "Generative AI and automated essay scoring are rapidly proliferating in English as a foreign language (EFL) education, yet empirical evidence on human–AI rating divergence remains limited. This study examined the reliability of AI-based and human scoring of secondary EFL writing, focusing on how agreement varied across evaluative constructs and across raters with differing degrees of familiarity with the learners. In a multi-rater design, three human raters with distinct profiles scored 140 essays, and an AI system scored the same essays under three severity conditions. The AI showed high run-to-run stability (intraclass correlation coefficient [ICC] = .86–.92), and the human raters showed mo"
+  },
+  {
+   "uid": "b5500a11f937459b",
+   "titre": "Lire, écrire, parler… pour réussir ses études supérieures",
+   "source": "Éduveille",
+   "date": "2026-11-30",
+   "auteurs": "Claire Ravez",
+   "url": "https://eduveille.hypotheses.org/25099",
+   "resume": "Lire, écrire, parler... : l'Édubref n° 32 fait le point sur les compétences langagières qui soutiennent les apprentissages dans l'enseignement supérieur."
   }
  ]
 }
