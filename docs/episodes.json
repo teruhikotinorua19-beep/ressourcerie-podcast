@@ -1,5 +1,80 @@
 [
  {
+  "fichier": "veille-2026-12-02.mp3",
+  "date": "2026-12-02",
+  "pubdate": "Wed, 02 Dec 2026 06:10:41 -1000",
+  "titre": "Veille du 2 décembre",
+  "description": "8 article(s) retenu(s) pour la classe.",
+  "duree": "00:03:17",
+  "taille": 1184400,
+  "items": [
+   {
+    "uid": "8957321bdbf53a21",
+    "titre": "Comment les Australiens sont passés de la honte à la fierté de leurs ancêtres bagnards",
+    "url": "https://theconversation.com/comment-les-australiens-sont-passes-de-la-honte-a-la-fierte-de-leurs-ancetres-bagnards-293455",
+    "source": "The Conversation — Histoire",
+    "score": 74,
+    "raison": "Cas concret de la déportation de cent soixante-deux mille bagnards en Australie, utile en première pour la colonisation et pour parler de mémoire dans le monde océanien."
+   },
+   {
+    "uid": "f1ce8c76da898e90",
+    "titre": "Oslo et Bergen en Norvège : du \"fjord port\" à la \"fjord city\"",
+    "url": "https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/oceans-et-mondialisation/articles-scientifiques/oslo-et-bergen-en-norvege-du-fjord-port-a-la-fjord-city",
+    "source": "Géoconfluences",
+    "score": 68,
+    "raison": "Étude de cas sur deux villes portuaires norvégiennes qui réaménagent leur front d'eau, à mobiliser en sixième pour habiter une métropole et le littoral."
+   },
+   {
+    "uid": "c2f42922fb68ff53",
+    "titre": "Le Futuroscope, un espace productif de l’innovation technologique",
+    "url": "https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/la-france-des-territoires-en-mutation/articles-scientifiques/le-futuroscope-un-espace-productif-de-l-innovation-technologique",
+    "source": "Géoconfluences",
+    "score": 64,
+    "raison": "Exemple local d'un espace productif d'innovation créé par l'État aménageur, directement exploitable en première."
+   },
+   {
+    "uid": "87b2c8536ff8e0a8",
+    "titre": "Formule 1, métropoles et mondialisation",
+    "url": "https://geoconfluences.ens-lyon.fr/informations-scientifiques/articles/formule-1-metropoles-et-mondialisation",
+    "source": "Géoconfluences",
+    "score": 63,
+    "raison": "La Formule 1 comme porte d'entrée pour montrer métropoles et mondialisation en seconde, avec un support qui accroche les élèves."
+   },
+   {
+    "uid": "5e8a827112ab6142",
+    "titre": "Penser la ville depuis les marges : justice spatiale et \"urbanisme de reconnaissance\" au Cameroun et au Sénégal",
+    "url": "https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/de-villes-en-metropoles/articles-scientifiques/penser-la-ville-depuis-les-marges-justice-spatiale-et-urbanisme-de-reconnaissance-au-cameroun-et-au-senegal",
+    "source": "Géoconfluences",
+    "score": 61,
+    "raison": "Douala et Dakar pour opposer ville planifiée et ville vécue, un cas africain utile en seconde sur les mobilités et les territoires."
+   },
+   {
+    "uid": "d835b51f739c609b",
+    "titre": "Le différend frontalier entre Canada et France au large de Saint-Pierre-et-Miquelon",
+    "url": "https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/la-frontiere-discontinuites-et-dynamiques/articles-scientifiques/le-differend-frontalier-entre-canada-et-france-saint-pierre-et-miquelon",
+    "source": "Géoconfluences",
+    "score": 60,
+    "raison": "Un différend maritime autour des ressources, comparable aux enjeux océaniques de la Polynésie, à utiliser sur les ressources et les frontières de la mer."
+   },
+   {
+    "uid": "93cb333f4942102b",
+    "titre": "Échec de la COP31 : un obstacle dans la lutte contre le changement climatique",
+    "url": "https://geoconfluences.ens-lyon.fr/actualites/veille/breves/echec-de-la-cop-31-un-obstacle-dans-la-lutte-contre-le-changement-climatique",
+    "source": "Géoconfluences",
+    "score": 58,
+    "raison": "Bilan frais de la COP31, pour actualiser en seconde et en EMC le cours sur environnement et négociations climatiques."
+   },
+   {
+    "uid": "14360f627812d5d4",
+    "titre": "Penser les savoirs, les savoir-faire, les pratiques pour éduquer à l’information-documentation et aux outils d’intelligence artificielle générative",
+    "url": "https://hal.science/hal-05660453v1",
+    "source": "HAL",
+    "score": 56,
+    "raison": "Réflexion sur l'éducation à l'information et à l'IA générative, pour nourrir ta pratique du numérique en classe."
+   }
+  ]
+ },
+ {
   "fichier": "veille-2026-12-01.mp3",
   "date": "2026-12-01",
   "pubdate": "Tue, 01 Dec 2026 06:11:41 -1000",
@@ -435,49 +510,6 @@
     "source": "The Conversation — Environnement",
     "score": 55,
     "raison": "Exemple concret de ce que les glaces archivent de la pollution atmosphérique, illustration possible en seconde sur les environnements et les traces de l'activité humaine."
-   }
-  ]
- },
- {
-  "fichier": "veille-2026-11-17.mp3",
-  "date": "2026-11-17",
-  "pubdate": "Tue, 17 Nov 2026 06:11:32 -1000",
-  "titre": "Veille du 17 novembre — rappel",
-  "description": "Rappel : 4 article(s) déjà présentés.",
-  "duree": "00:01:41",
-  "taille": 604512,
-  "items": [
-   {
-    "uid": "e044a205cb9e6dc0",
-    "titre": "Conférence à l'Académie des sciences d'outre-mer « Le rāhui : institution historique, sociale et politique à forte valeur socio-écologique contemporaine »",
-    "url": "https://hal.science/hal-05835798v1",
-    "source": "HAL",
-    "score": 88,
-    "raison": "Le rāhui, mise en jachère traditionnelle des terres et des mers réhabilitée en Polynésie, nourrit un cas d'étude local sur les littoraux, les ressources et l'EMC en sixième et en seconde."
-   },
-   {
-    "uid": "ab060a5a2ba3c1f6",
-    "titre": "Il y a 70 ans, le fiasco franco-britannique de Suez : une leçon pour Washington face à l’Iran",
-    "url": "https://theconversation.com/il-y-a-70-ans-le-fiasco-franco-britannique-de-suez-une-lecon-pour-washington-face-a-liran-295809",
-    "source": "The Conversation — Histoire",
-    "score": 82,
-    "raison": "Suez en mille neuf cent cinquante-six sert de cas d'étude pour la décolonisation et la guerre froide en première, avec un parallèle d'actualité avec l'Iran pour travailler l'esprit critique."
-   },
-   {
-    "uid": "673fd914d58295a3",
-    "titre": "11-Novembre : les démocraties savent-elles faire la guerre ? La réponse de l’Athènes antique",
-    "url": "https://theconversation.com/11-novembre-les-democraties-savent-elles-faire-la-guerre-la-reponse-de-lathenes-antique-296198",
-    "source": "The Conversation — Histoire",
-    "score": 82,
-    "raison": "Un article de synthèse sur l'Athènes antique et la guerre, utilisable en sixième dans le chapitre sur le monde grec, et en EMC pour discuter du lien entre démocratie et violence."
-   },
-   {
-    "uid": "39956d693e3a1740",
-    "titre": "Développer la pensée historienne chez l'adolescent par l'interaction instrumentée : usage de la frise en milieu scolaire défavorisé",
-    "url": "https://hal.science/hal-05735818v1",
-    "source": "HAL",
-    "score": 78,
-    "raison": "Repenser la frise chronologique comme outil d'échange entre élèves pour construire la pensée historienne, un usage directement transposable de la sixième à la première."
    }
   ]
  }
