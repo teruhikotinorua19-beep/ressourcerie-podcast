@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-01T05:49+00:00",
+ "genere": "2026-12-02T13:07+00:00",
  "profil": {
   "missions": "Professeur d'histoire-géographie et EMC en Polynésie française, au collège et au lycée. Classes cette année : 6e, 2nde, 1re générale. Programmes concernés — 6e : premiers États et premières écritures, mondes grec et romain, naissance des monothéismes ; habiter une métropole, des espaces à fortes contraintes, le littoral, le monde habité. 2nde : Méditerranée antique et médiévale, ouverture atlantique, Renaissance et Réforme, État moderne, Lumières et révolutions ; sociétés et environnements (risques, ressources, eau), territoires dans la mondialisation, mobilités, Afrique australe. 1re générale : Europe face aux révolutions, nation, industrialisation, IIIe République, colonisation, Première Guerre mondiale ; métropolisation, espaces productifs, espaces ruraux, Chine. EMC : libertés, droit, laïcité, citoyenneté, engagement. Suit aussi le numérique éducatif (IA générative, RGPD scolaire, ENT, PIX).",
   "criteres": "À VALORISER : documents directement exploitables en classe à ces niveaux (études de cas, cartes, croquis, données chiffrées récentes, sources historiques, articles de synthèse scientifique fiables) ; actualité scientifique en histoire et en géographie qui renouvelle un chapitre du programme ; didactique de l'histoire-géographie et de l'EMC ; tout ce qui concerne le Pacifique, l'Océanie et la Polynésie (histoire, risques, ressources, littoraux, insularité) ; usages pédagogiques de l'IA et du numérique en classe d'histoire-géographie. À ÉCARTER : actualité syndicale, carrière, gestion administrative ; recherche trop pointue pour être transposée au collège ou au lycée ; actualité politique sans lien avec un chapitre ou avec l'EMC ; enseignement supérieur sans transfert possible ; premier degré, sauf transfert direct vers la 6e ; sujets techniques sans usage pédagogique.",
@@ -8,139 +8,283 @@
  },
  "items": [
   {
-   "uid": "69d99d913dff252d",
-   "titre": "Women and Medicine",
-   "source": "OpenAlex",
-   "date": "2026-12-01",
-   "auteurs": "Marek Białokur, Agnieszka Chłosta-Sikorska",
-   "url": "https://doi.org/10.5406/23300841.71.4.02",
-   "resume": "Florence Nightingale (1820–1910), recognized as the founder of modern nursing, significantly influenced medical care through her work during the Crimean War and her reforms in nursing education and health care standards. This article examines how Nightingale's legacy is represented in Polish school history textbooks. The analysis shows that there are few references to her achievements, reflecting a broader trend in history education that prioritizes political and military narratives at the expense of social and medical history. The study is based on a content analysis of history textbooks used in Polish secondary education after 1989. The findings reveal that Nightingale is rarely mentioned,"
+   "uid": "5154e603a61eaef1",
+   "titre": "Aux États-Unis, le peloton d’exécution fait son retour malgré une histoire sanglante",
+   "source": "The Conversation — Histoire",
+   "date": "2026-12-02",
+   "auteurs": "",
+   "url": "https://theconversation.com/aux-etats-unis-le-peloton-dexecution-fait-son-retour-malgre-une-histoire-sanglante-297910",
+   "resume": "Aux États-Unis, le peloton d’exécution, utilisé dès 1608 dans la colonie de Jamestown, est resté rare. Il devrait être employé de nouveau lors de l’exécution prochaine de Nidal Hasan."
   },
   {
-   "uid": "97904e9c02556dfd",
-   "titre": "Contributors",
-   "source": "OpenAlex",
-   "date": "2026-12-01",
-   "auteurs": "Halina Filipowicz",
-   "url": "https://doi.org/10.5406/23300841.71.4.25",
-   "resume": "Aleksandra E. Banot is an associate professor of literary studies at the University of Bielsko-Biała. Her areas of specialization are feminist literary criticism and gender psychology. She is the author of Pokój z widokiem na ogród: Miłosne fantazmaty w prozie Elizy Orzeszkowej (2011), W rytmie księżyca: Problemy tożsamości kobiecej w twórczości Marii Kuncewiczowej (2016), and Nie(do)czytane: Pisarki nowoczesności przełomu XIX i XX wieku (2024), and coeditor of Postpłciowość? Praktyki i narracje tożsamościowe w ponowoczesnym świecie (2012). Marek Białokur is a professor of history at the University of Opole and a history teacher in the Maria Skłodowska-Curie Secondary School in Opole. In add"
+   "uid": "f150d58661aa572e",
+   "titre": "Oscar Wilde chez les mineurs du Colorado : l’étonnante tournée d’un dandy dans le Far West en 1882",
+   "source": "The Conversation — Histoire",
+   "date": "2026-12-02",
+   "auteurs": "",
+   "url": "https://theconversation.com/oscar-wilde-chez-les-mineurs-du-colorado-letonnante-tournee-dun-dandy-dans-le-far-west-en-1882-297088",
+   "resume": "En 1882, l’auteur du « Portrait de Dorian Gray » a donné des conférences sur l’art jusque chez les mineurs du Colorado, qui ont fait bon accueil au dandy. Élite cultivée et classes populaires étaient peut-être moins éloignées qu’aujourd’hui."
   },
   {
-   "uid": "0cb717a5d1af8348",
-   "titre": "Attributes of secondary school physics teacher competence: perspectives from Indian educators",
-   "source": "OpenAlex",
-   "date": "2026-12-01",
-   "auteurs": "Deena Davis, Benny Thomas, Hementhakumara V",
-   "url": "https://doi.org/10.11591/ijere.v15i6.39539",
-   "resume": "Physics education is epistemologically distinctive, yet persistent student misconceptions, low student achievement, and inadequate subject-specific teacher preparation frequently hinder effective teaching. While generic teacher competence frameworks exist, they are largely derived from well-resourced Western contexts and fail to account for how competence is enacted under the unique systemic constraints of the Global South. To address this gap, this qualitative exploratory study investigates the core attributes of a competent physics teacher from the perspectives of 22 experienced secondary educators in India. Participants were selected through maximum variation purposive sampling across div"
+   "uid": "8957321bdbf53a21",
+   "titre": "Comment les Australiens sont passés de la honte à la fierté de leurs ancêtres bagnards",
+   "source": "The Conversation — Histoire",
+   "date": "2026-12-02",
+   "auteurs": "",
+   "url": "https://theconversation.com/comment-les-australiens-sont-passes-de-la-honte-a-la-fierte-de-leurs-ancetres-bagnards-293455",
+   "resume": "Entre 1788 et 1868, environ 162 000 bagnards ont été déportés en Australie. Longtemps cachée, cette ascendance jugée honteuse est devenue en cinquante ans un motif de fierté pour de nombreux Australiens."
   },
   {
-   "uid": "0d0b50fddf9f896f",
-   "titre": "Integrating Local Story and Generative AI in a Narrative Writing Microlearning Model: Exploring Students’ Digital Literacy And Character Development In Indonesian EFL Higher Education",
-   "source": "OpenAlex",
-   "date": "2026-12-01",
-   "auteurs": "Ahmad Syafi'i, Zainal Abidin, Henry TP Jatmiko",
-   "url": "https://doi.org/10.21093/di.v26i2.13885",
-   "resume": "This mixed-methods study examines the pedagogical integration of local story and Generative Artificial Intelligence (GenAI) within a structured six-phase narrative writing microlearning framework. Conducted with twenty-nine undergraduate English as a Foreign Language (EFL) students in East Java, Indonesia, the research evaluates the dual impact of this model on students' digital literacy and character development. Grounded in the Indonesian Ministry of Basic and Secondary Education's shift toward a Deep Learning approach (incorporating meaningful, mindful, and joyful learning) and the Outcome-Based Education (OBE) paradigm, the curriculum was designed to build measurable, career-ready compet"
+   "uid": "e237c9cfc20b14b2",
+   "titre": "Ce que Karl Marx nous racontait des forêts",
+   "source": "The Conversation — Environnement",
+   "date": "2026-12-02",
+   "auteurs": "",
+   "url": "https://theconversation.com/ce-que-karl-marx-nous-racontait-des-forets-297409",
+   "resume": "En 1843, une loi de Rhénanie, en Prusse, prévoit de pénaliser les populations précaires qui ramassent le bois mort des forêts. Karl Marx va alors prendre sa plume de journaliste pour défendre les plus précaires."
   },
   {
-   "uid": "d852515f2ab8a36c",
-   "titre": "Protection des enfants : l’Ecole face à ses responsabilités",
-   "source": "Café pédagogique",
-   "date": "2026-12-01",
-   "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/01/protection-des-enfants-lecole-face-a-ses-responsabilites/",
-   "resume": "En France, chaque semaine un enfant meurt en sous les coups de ses parents, et chaque année 160 000 enfants sont victimes de violences sexuelles. Quel rôle l’Ecole peut-elle jouer\n L’article Protection des enfants : l’Ecole face à ses responsabilités est apparu en premier sur Le Café pédagogique ."
-  },
-  {
-   "uid": "645e2dbe45e69c5f",
-   "titre": "Voyage au sein des lycées marseillais #2 Le cas du lycée Marseilleveyre",
-   "source": "Café pédagogique",
-   "date": "2026-12-01",
-   "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/01/voyage-au-sein-des-lycees-marseillais-2-le-cas-du-lycee-marseilleveyre/",
-   "resume": "Au lycée Marseilleveyre, la colère ne date pas d’hier. Depuis près de quinze ans, personnels et parents réclament la rénovation de l’établissement. La mobilisation lycéenne a remis ces revendications au\n L’article Voyage au sein des lycées marseillais #2 Le cas du lycée Marseilleveyre est apparu en premier sur Le Café pédagogique ."
-  },
-  {
-   "uid": "b9c0daa1510e6dba",
-   "titre": "Va-t-on vers la disparition des trombinoscopes ?",
-   "source": "Café pédagogique",
-   "date": "2026-12-01",
-   "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/01/va-t-on-vers-la-disparition-des-trombinoscopes/",
-   "resume": "4500 dans la Cité scolaire de Kerichen à Brest, 230 au lycée bilingue Diwan de Carhaix, les récentes saisies par la gendarmerie de trombinoscopes dans ces établissements du Finistère, ont\n L’article Va-t-on vers la disparition des trombinoscopes ? est apparu en premier sur Le Café pédagogique ."
-  },
-  {
-   "uid": "6fb101735c739b50",
-   "titre": "« A famille comparable, le privé n’apporte rien »",
-   "source": "Café pédagogique",
-   "date": "2026-12-01",
-   "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/01/a-famille-comparable-le-prive-napporte-rien/",
-   "resume": "Léonard Moulin, chercheur en économie à l’Ined (Institut national d’études démographiques) et chercheur associé à Erudite, a rendu publics les résultats d’une recherche portant sur le soi-disant « avantage scolaire du\n L’article « A famille comparable, le privé n’apporte rien » est apparu en premier sur Le Café pédagogique ."
-  },
-  {
-   "uid": "1fc1c578438d99e6",
-   "titre": "Entretien avec Mathilde Goanec : « L’école des privilèges. Public, privé : les familles face au choix »",
-   "source": "Café pédagogique",
-   "date": "2026-12-01",
-   "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/01/entretien-avec-mathilde-goanec-lecole-des-privileges-public-prive-les-familles-face-au-choix/",
-   "resume": "« Faut-il aller dans le public ou dans le privé ? » Comme les personnages de Mathilde et Ibris, de nombreuses familles sont confrontées à ce choix. Auteure de plusieurs\n L’article Entretien avec Mathilde Goanec : « L’école des privilèges. Public, privé : les familles face au choix » est apparu en premier sur Le Café pédagogique ."
-  },
-  {
-   "uid": "66ec79c7d10f5584",
-   "titre": "Maths : repenser certaines pratiques pédagogiques",
-   "source": "Café pédagogique",
-   "date": "2026-12-01",
-   "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/01/maths-repenser-certaines-pratiques-pedagogiques/",
-   "resume": "Comment expliquer que des enfants naturellement curieux finissent par se détourner des mathématiques ? Comment leur redonner le plaisir de raisonner ? Dans leur ouvrage Réconcilier les élèves… et les\n L’article Maths : repenser certaines pratiques pédagogiques est apparu en premier sur Le Café pédagogique ."
-  },
-  {
-   "uid": "17f31b502289f49d",
-   "titre": "Mathématiques : 700 exercices en spécialité",
-   "source": "Café pédagogique",
-   "date": "2026-12-01",
-   "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/01/mathematiques-700-exercices-en-specialite/",
-   "resume": "Luc Destombe, enseignant de mathématiques, propose une plateforme de ressources libres et gratuites. Baptisée « Faire des maths », elle s’adresse aux élèves de seconde, de première spécialité mathématiques, de\n L’article Mathématiques : 700 exercices en spécialité est apparu en premier sur Le Café pédagogique ."
-  },
-  {
-   "uid": "327abf60a41bfa5a",
-   "titre": "Une co-auctorialité sans coauteur ?",
+   "uid": "3f802cc8becb36ce",
+   "titre": "Apprendre et enseigner avec l’IA : enjeux et perspectives en situation de pédagogie active",
    "source": "HAL",
-   "date": "2026-11-30",
-   "auteurs": "Baptiste Bohet",
-   "url": "https://hal.science/hal-05888153v1",
+   "date": "2026-12-02",
+   "auteurs": "Agathe Hell, Marion Paggetti, Solveig Fernagu",
+   "url": "https://hal.science/hal-05890747v1",
    "resume": ""
   },
   {
-   "uid": "63f6b8453870e7a6",
-   "titre": "Articuler recherche et intervention : l’accompagnement du nouveau projet pédagogique de la Direction des Sports et du Nautisme de Brest au prisme du projet ACHARQ",
+   "uid": "43178aee3b955325",
+   "titre": "Rennes : des lycées pris entre intrusions, répression et confusion",
+   "source": "Café pédagogique",
+   "date": "2026-12-02",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/02/rennes-des-lycees-pris-entre-intrusions-repression-et-confusion/",
+   "resume": "« On se demande comment se protéger et protéger les élèves » témoigne un professeur. Dans les lycées de Rennes, Bréquigny ou Descartes, la mobilisation lycéenne a changé de visage\n L’article Rennes : des lycées pris entre intrusions, répression et confusion est apparu en premier sur Le Café pédagogique ."
+  },
+  {
+   "uid": "a092aca108166f50",
+   "titre": "Retiers : une école sous le choc après le suicide d’une enseignante",
+   "source": "Café pédagogique",
+   "date": "2026-12-02",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/02/retiers-une-ecole-sous-le-choc-apres-le-suicide-dune-enseignante/",
+   "resume": "Le 23 novembre, une professeure des écoles de 47 ans s’est suicidée à Retiers (Ille-et-Vilaine), au sud de Rennes. Ce mardi 1er décembre, ses collègues se sont rassemblés devant l’inspection\n L’article Retiers : une école sous le choc après le suicide d’une enseignante est apparu en premier sur Le Café pédagogique ."
+  },
+  {
+   "uid": "686d5656685c2ec8",
+   "titre": "MIA Seconde : chronique d’une ambition numérique contrariée",
+   "source": "Café pédagogique",
+   "date": "2026-12-02",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/02/mia-seconde-chronique-dune-ambition-numerique-contrariee/",
+   "resume": "Un pas en avant et un pas en arrière… Annoncée en décembre 2023 par le ministre Gabriel Attal, l’application MIA Seconde est issue d’une commande publique du ministère de l’Éducation\n L’article MIA Seconde : chronique d’une ambition numérique contrariée est apparu en premier sur Le Café pédagogique ."
+  },
+  {
+   "uid": "a0dfe029d6632685",
+   "titre": "Cybersécurité à l’École : pour un droit égal à la protection numérique sur tout le territoire",
+   "source": "Café pédagogique",
+   "date": "2026-12-02",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/02/cybersecurite-a-lecole-pour-un-droit-egal-a-la-protection-numerique-sur-tout-le-territoire/",
+   "resume": "« La cybersécurité n’est plus un sujet réservé aux spécialistes des systèmes d’information » écrit Jacky Galicher. Pour l’ancien directeur des systèmes d’information (DSI) et responsable de la sécurité des\n L’article Cybersécurité à l’École : pour un droit égal à la protection numérique sur tout le territoire est apparu en premier sur Le Café pédagogique ."
+  },
+  {
+   "uid": "5780f46a643d0a7f",
+   "titre": "La loi « gaullienne » sur la formation professionnelle du 3 décembre 1966",
+   "source": "Café pédagogique",
+   "date": "2026-12-02",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/02/la-loi-gaullienne-sur-la-formation-professionnelle-du-3-decembre-1966/",
+   "resume": "Subvention par l’Etat, droit à un congé non rémunéré : retour sur la loi sur la formation professionnelle de 1966, une loi gaullienne plus que gaulliste, écrit l’historien de l’éducation\n L’article La loi « gaullienne » sur la formation professionnelle du 3 décembre 1966 est apparu en premier sur Le Café pédagogique ."
+  },
+  {
+   "uid": "35fbebe3cb84a85b",
+   "titre": "AESH : à partir de quel moment faut-il reformuler la consigne ?",
+   "source": "Café pédagogique",
+   "date": "2026-12-02",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/02/aesh-a-partir-de-quel-moment-faut-il-reformuler-la-consigne/",
+   "resume": "Sabrine et Sarah sont toutes les deux AESH en école élémentaire. Lors d’un entretien croisé, elles regardent une vidéo tournée dans une classe de CE2. L’enseignante vient de donner une\n L’article AESH : à partir de quel moment faut-il reformuler la consigne ? est apparu en premier sur Le Café pédagogique ."
+  },
+  {
+   "uid": "4ddbf130c83f5f8b",
+   "titre": "Littérature jeunesse : poème de Louis Aragon",
+   "source": "Café pédagogique",
+   "date": "2026-12-02",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/02/litterature-jeunesse-poeme-de-louis-aragon/",
+   "resume": "A l’approche des fêtes, deux propositions de Rue du Monde. Le premier livre, magnifique, reprend le texte d’Aragon illustré par Laurent Corvaisier. Le deuxième est une promenade, avec un filet\n L’article Littérature jeunesse : poème de Louis Aragon est apparu en premier sur Le Café pédagogique ."
+  },
+  {
+   "uid": "22c29ea8fbe633fb",
+   "titre": "Cinéma documentaire : « Les Horizons disparus » de Julien Elie",
+   "source": "Café pédagogique",
+   "date": "2026-12-02",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/02/cinema-documentaire-les-horizons-disparus-de-julien-elie/",
+   "resume": "Qui d’entre nous ici connaît Boca Chica ? C’est pourtant là que Julien Elie, réalisateur des Horizons disparus, documentaire magistral, installe sa caméra pendant dix-huit mois. En fait, c’est là,\n L’article Cinéma documentaire : « Les Horizons disparus » de Julien Elie est apparu en premier sur Le Café pédagogique ."
+  },
+  {
+   "uid": "11a05bddf7ab7d8c",
+   "titre": "Candidatez au Forum du Café pédagogique 2027 !",
+   "source": "Café pédagogique",
+   "date": "2026-12-02",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/02/venez-presenter-votre-projet-au-forum-du-cafe-pedagogique-2/",
+   "resume": "Après Rennes, Roubaix, Dax, Lyon, Orléans, Nantes, Bordeaux, Poitiers… le Forum du Café pédagogique revient à Paris et fera souffler le vent de la créativité les samedi 23 et dimanche\n L’article Candidatez au Forum du Café pédagogique 2027 ! est apparu en premier sur Le Café pédagogique ."
+  },
+  {
+   "uid": "91f5e5f92cd5bd88",
+   "titre": "Signer sans nom. Graffitis, actes d’écriture et signatures collectives dans l’espace urbain",
    "source": "HAL",
-   "date": "2026-11-30",
-   "auteurs": "Glenn Cavalier, Thibault Kerivel, Maxime Rouzaut",
-   "url": "https://univ-brest.hal.science/hal-05888559v1",
-   "resume": "Cette communication présente ACHARQ (Accompagnement au CHAngement spoRts et Quartiers), dispositif d'accompagnement déployé au sein du service Sports et Quartiers de Brest (France, Finistère). Né d'une thèse (Rouzaut, 2025), ce projet associe deux chercheurs-intervenants à la formalisation d'un nouveau projet pédagogique voulu par la Direction des Sports et du Nautisme. La communication poursuit deux objectifs, à savoir examiner la collaboration entre chercheur·ses et professionnel·les, et interroger sa valorisation scientifique. Depuis 2013, les enjeux socio-sportifs brestois ont évolué, si bien que la thèse précitée révèle des marges d'amélioration des pratiques. ACHARQ s'appuie sur un Lab"
+   "date": "2026-12-01",
+   "auteurs": "Cyril Trimaille, Catherine Muller, Anne Faure, Giovanni Depau",
+   "url": "https://hal.science/hal-05889970v1",
+   "resume": "Élaborée dans le cadre d’un projet exploratoire et transdisciplinaire réunissant trois linguistes et une architecte, cette réflexion est consacrée aux inscriptions murales dans l’espace urbain, à leur rôle dans la circulation de discours sociaux et politiques et aux transformations perceptives qu’elles opèrent sur l’espace public. Les graffitis sont des inscriptions superposées et marginales (Mathy, 2019), c’est-à-dire réalisées sur un support physique non destiné à l’expression graphique et contrevenant à un système normatif. À l’aune de ces caractéristiques, ils sont souvent considérés comme une dégradation du bâti. Néanmoins, qu’il s’agisse de tags ou de graffitis-slogans, ils constituent"
   },
   {
-   "uid": "5c67db299b089cd6",
-   "titre": "Examining Human–AI Disagreement in EFL Writing Assessment: Differences Across Scoring Constructs and Individual Raters",
-   "source": "OpenAlex",
-   "date": "2026-11-30",
-   "auteurs": "Eunjung Kim, Sunok Lee, Joshua Brent Matsuoka, Mun-Hong Choe",
-   "url": "https://doi.org/10.26803/ijlter.25.11.2",
-   "resume": "Generative AI and automated essay scoring are rapidly proliferating in English as a foreign language (EFL) education, yet empirical evidence on human–AI rating divergence remains limited. This study examined the reliability of AI-based and human scoring of secondary EFL writing, focusing on how agreement varied across evaluative constructs and across raters with differing degrees of familiarity with the learners. In a multi-rater design, three human raters with distinct profiles scored 140 essays, and an AI system scored the same essays under three severity conditions. The AI showed high run-to-run stability (intraclass correlation coefficient [ICC] = .86–.92), and the human raters showed mo"
+   "uid": "14360f627812d5d4",
+   "titre": "Penser les savoirs, les savoir-faire, les pratiques pour éduquer à l’information-documentation et aux outils d’intelligence artificielle générative",
+   "source": "HAL",
+   "date": "2026-12-01",
+   "auteurs": "Victoria Pfeffer-Meyer",
+   "url": "https://hal.science/hal-05660453v1",
+   "resume": "L’intégration de l’intelligence artificielle dans le champ éducatif nécessite une réflexion à différents niveaux, incluant des enjeux éducatifs, éthiques, professionnels et politiques. À l’instar de la démocratisation massive des pratiques de recherche avec les moteurs, il est aujourd’hui impératif d’encadrer les pratiques avec les intelligences artificielles génératives (IAG) grand public. Ces outils, majoritairement développés par les grandes entreprises technologiques, reposent sur des mécanismes algorithmiques opaques qui évoluent constamment. Cet article présente un dispositif de recherche-action-formation impliquant des professeurs-documentalistes, centré sur les pratiques de l’IAG en "
   },
   {
-   "uid": "b5500a11f937459b",
-   "titre": "Lire, écrire, parler… pour réussir ses études supérieures",
-   "source": "Éduveille",
+   "uid": "93cb333f4942102b",
+   "titre": "Échec de la COP31 : un obstacle dans la lutte contre le changement climatique",
+   "source": "Géoconfluences",
    "date": "2026-11-30",
-   "auteurs": "Claire Ravez",
-   "url": "https://eduveille.hypotheses.org/25099",
-   "resume": "Lire, écrire, parler... : l'Édubref n° 32 fait le point sur les compétences langagières qui soutiennent les apprentissages dans l'enseignement supérieur."
+   "auteurs": "",
+   "url": "https://geoconfluences.ens-lyon.fr/actualites/veille/breves/echec-de-la-cop-31-un-obstacle-dans-la-lutte-contre-le-changement-climatique",
+   "resume": "Après la COP30 organisée en 2025 à Belém (Brésil), la COP31, qui s’est tenue du 9 au 22 novembre à Antalya (Turquie), s’est clôturée sur un échec, en l’absence d’accord sur une déclaration finale commune malgré une prolongation de 48 heures. Ce bilan révèle les divergences de vue entre les différents États, et met en cause les futures négociations alors que les effets du changement climatique s’accélèrent et que les politiques mises en œuvre demeurent insuffisantes à le contenir."
+  },
+  {
+   "uid": "f1ce8c76da898e90",
+   "titre": "Oslo et Bergen en Norvège : du \"fjord port\" à la \"fjord city\"",
+   "source": "Géoconfluences",
+   "date": "2026-11-30",
+   "auteurs": "",
+   "url": "https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/oceans-et-mondialisation/articles-scientifiques/oslo-et-bergen-en-norvege-du-fjord-port-a-la-fjord-city",
+   "resume": "Les fronts d’eau portuaires ont récemment évolué au gré des réaménagements urbains, un peu partout dans le Monde. Les fonctions maritimes d’Oslo et Bergen sont anciennes et variées (port de commerce, flotte marchande, industrie navale, services spécialisés). Elles se sont profondément transformées depuis les années 1980–90, grâce aux revenus tirés de l’extraction des énergies carbonées offshore. Il en résulte des adaptations spectaculaires, souvent citées en exemple dans les projets d’aménagement."
+  },
+  {
+   "uid": "87b2c8536ff8e0a8",
+   "titre": "Formule 1, métropoles et mondialisation",
+   "source": "Géoconfluences",
+   "date": "2026-11-26",
+   "auteurs": "",
+   "url": "https://geoconfluences.ens-lyon.fr/informations-scientifiques/articles/formule-1-metropoles-et-mondialisation",
+   "resume": "La Formule 1 illustre la mondialisation libérale : spectacle financiarisé, starisation des pilotes et marketing numérique. Les courses migrent vers l'Asie, le golfe Persique et les États-Unis, où métropoles et pétrodollars achètent prestige et soft power, tandis que l’Europe décroche, tout en conservant l’avantage de ses systèmes productifs de haute technologie. La F1 concentre les contradictions du monde : enclaves réservées aux riches, complaisance envers les dictatures, domination masculine persistante, et décarbonation encore symbolique face au poids des pays pétroliers."
+  },
+  {
+   "uid": "5e8a827112ab6142",
+   "titre": "Penser la ville depuis les marges : justice spatiale et \"urbanisme de reconnaissance\" au Cameroun et au Sénégal",
+   "source": "Géoconfluences",
+   "date": "2026-11-25",
+   "auteurs": "",
+   "url": "https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/de-villes-en-metropoles/articles-scientifiques/penser-la-ville-depuis-les-marges-justice-spatiale-et-urbanisme-de-reconnaissance-au-cameroun-et-au-senegal",
+   "resume": "Dans de nombreuses villes africaines, un profond décalage sépare la ville planifiée, héritée de l'urbanisme moderniste, de la ville vécue. À partir des cas de Douala et Dakar, cet article souligne les impasses de ces modèles, qui ignorent l'habitat informel et les pratiques habitantes, générant des inégalités de reconnaissance et de justice spatiale. Il propose la notion d'\"urbanisme de reconnaissance\", à la fois nécessité politique et outil d'analyse géographique, pour valoriser les savoirs locaux et repenser la fabrique urbaine comme espace de co-production et de transformation sociale."
+  },
+  {
+   "uid": "c2f42922fb68ff53",
+   "titre": "Le Futuroscope, un espace productif de l’innovation technologique",
+   "source": "Géoconfluences",
+   "date": "2026-11-23",
+   "auteurs": "",
+   "url": "https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/la-france-des-territoires-en-mutation/articles-scientifiques/le-futuroscope-un-espace-productif-de-l-innovation-technologique",
+   "resume": "Au nord de Poitiers, la création du Futuroscope dans les années 1980 est la conjonction d’une impulsion locale forte et des ambitions de l’État aménageur. Depuis, si le parc d’attractions a connu une fréquentation en montagnes russes, il a cristallisé un pôle technologique autour de la découverte scientifique et des technologies de l’information. Le technopôle du Futuroscope est aujourd’hui un espace productif important à l’échelle du grand Ouest français."
+  },
+  {
+   "uid": "77a10e6804bbd263",
+   "titre": "Océans et mondialisation : introduction du dossier",
+   "source": "Géoconfluences",
+   "date": "2026-11-20",
+   "auteurs": "",
+   "url": "https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/oceans-et-mondialisation/introduction",
+   "resume": "Page d'introduction au dossier \"Océans et mondialisation\", un dossier ouvert en 2013 et régulièrement alimenté depuis."
+  },
+  {
+   "uid": "24bde5b136eac62b",
+   "titre": "Le XXe sommet de la Francophonie au Cambodge, l’occasion d’une réinvention de la francophonie ?",
+   "source": "Géoconfluences",
+   "date": "2026-11-20",
+   "auteurs": "",
+   "url": "https://geoconfluences.ens-lyon.fr/actualites/veille/breves/le-20e-sommet-de-la-francophonie-au-cambodge",
+   "resume": "Le XXe sommet de la Francophonie s'est tenu à Phnom Penh, 30 ans après la création de l'OIF au Vietnam. Malgré ses quelque 400 millions de locuteurs, l'institution est fragilisée : concurrence de l'anglais et du chinois, accusations d'hégémonie française, départs africains et tensions géopolitiques internes. Pour rester attractive, elle doit respecter les souverainetés, ancrer le français dans le quotidien et l'économie numérique, et promouvoir une francophonie plurielle et multilatérale."
+  },
+  {
+   "uid": "4b2f02236e1e9516",
+   "titre": "Les espaces du tourisme et des loisirs : ressources sur Géoconfluences",
+   "source": "Géoconfluences",
+   "date": "2026-11-19",
+   "auteurs": "",
+   "url": "https://geoconfluences.ens-lyon.fr/programmes/concours/anciens-prog-concours/ressources-tourisme-et-loisirs",
+   "resume": "Les ressources pour traiter la question \"Les espaces du tourisme et des loisirs\"."
+  },
+  {
+   "uid": "f11f6bef82157c62",
+   "titre": "Floribec, une petite communauté touristique québécoise en Floride en déclin",
+   "source": "Géoconfluences",
+   "date": "2026-11-19",
+   "auteurs": "",
+   "url": "https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/les-nouvelles-dynamiques-du-tourisme-dans-le-monde/etudes-de-cas/floribec",
+   "resume": "Depuis sa réélection, Donald Trump a multiplié les provocations à l’égard de son voisin et allié le Canada. Guerre douanière et visées impérialistes sont vécues comme des insultes, à laquelle les Canadiens répliquent par la fermeté et une riposte douanière proportionnée. Les Canadiens, eux, commencent à boycotter les États-Unis comme destination touristique. Cette étude de cas s’intéresse particulièrement à la communauté ethnotouristique des Québécois du Grand Miami, surnommée Floribec. Son déclin, amorcé avant la crise, est accéléré par le boycott."
+  },
+  {
+   "uid": "6fc67bdd2331ceb3",
+   "titre": "Les enjeux du paysage : cadre de vie, environnement et patrimoine »",
+   "source": "Géoconfluences",
+   "date": "2026-11-19",
+   "auteurs": "",
+   "url": "https://geoconfluences.ens-lyon.fr/actualites/ageoda/les-enjeux-du-paysage-cadre-de-vie-environnement-et-patrimoine-2",
+   "resume": "Café géo"
+  },
+  {
+   "uid": "72c141b846b4419c",
+   "titre": "Festival international de géographie 2027 — 38e édition",
+   "source": "Géoconfluences",
+   "date": "2026-11-19",
+   "auteurs": "",
+   "url": "https://geoconfluences.ens-lyon.fr/actualites/ageoda/festival-international-de-geographie-2027-2014-38e-edition",
+   "resume": "Festival"
+  },
+  {
+   "uid": "4eecee14fe3e5b9f",
+   "titre": "Le Printemps des cartes",
+   "source": "Géoconfluences",
+   "date": "2026-11-19",
+   "auteurs": "",
+   "url": "https://geoconfluences.ens-lyon.fr/actualites/ageoda/le-printemps-des-cartes",
+   "resume": "Festival"
+  },
+  {
+   "uid": "a679372e02f8bbf8",
+   "titre": "Nuit de la géographie",
+   "source": "Géoconfluences",
+   "date": "2026-11-19",
+   "auteurs": "",
+   "url": "https://geoconfluences.ens-lyon.fr/actualites/ageoda/nuit-de-la-geographie-1",
+   "resume": "Évènement"
+  },
+  {
+   "uid": "3ad3b4d2a2aa24d2",
+   "titre": "Études de cas",
+   "source": "Géoconfluences",
+   "date": "2026-11-18",
+   "auteurs": "",
+   "url": "https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/les-nouvelles-dynamiques-du-tourisme-dans-le-monde/etudes-de-cas",
+   "resume": ""
+  },
+  {
+   "uid": "d835b51f739c609b",
+   "titre": "Le différend frontalier entre Canada et France au large de Saint-Pierre-et-Miquelon",
+   "source": "Géoconfluences",
+   "date": "2026-11-18",
+   "auteurs": "",
+   "url": "https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/la-frontiere-discontinuites-et-dynamiques/articles-scientifiques/le-differend-frontalier-entre-canada-et-france-saint-pierre-et-miquelon",
+   "resume": "Saint-Pierre-et-Miquelon, seule collectivité française d'Amérique du Nord, a longtemps tiré l'essentiel de ses revenus de la pêche. Après la découverte d'hydrocarbures au large de Terre-Neuve, la perspective d'une économie extractive a pu être envisagée. Elle se heurterait aux engagements climatiques de la France et à un autre obstacle : la négociation des limites maritimes entre le Canada et la France fait l'objet d'un différend frontalier qui n'est pas réglé à ce jour."
   }
  ]
 }
