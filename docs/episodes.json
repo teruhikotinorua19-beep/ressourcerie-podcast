@@ -1,5 +1,48 @@
 [
  {
+  "fichier": "veille-2026-12-03.mp3",
+  "date": "2026-12-03",
+  "pubdate": "Thu, 03 Dec 2026 06:10:24 -1000",
+  "titre": "Veille du 3 décembre — rappel",
+  "description": "Rappel : 4 article(s) déjà présentés.",
+  "duree": "00:01:40",
+  "taille": 600768,
+  "items": [
+   {
+    "uid": "8957321bdbf53a21",
+    "titre": "Comment les Australiens sont passés de la honte à la fierté de leurs ancêtres bagnards",
+    "url": "https://theconversation.com/comment-les-australiens-sont-passes-de-la-honte-a-la-fierte-de-leurs-ancetres-bagnards-293455",
+    "source": "The Conversation — Histoire",
+    "score": 74,
+    "raison": "Cas concret de la déportation de cent soixante-deux mille bagnards en Australie, utile en première pour la colonisation et pour parler de mémoire dans le monde océanien."
+   },
+   {
+    "uid": "03cdae814a63406f",
+    "titre": "Variations climatiques au fil des siècles",
+    "url": "https://www.clionautes.org/variations-climatiques-au-fil-des-siecles.html",
+    "source": "Les Clionautes",
+    "score": 72,
+    "raison": "L'Atlas historique du climat sert en seconde, dans le thème sociétés et environnements, pour montrer que le climat a une histoire longue, et en première pour croiser histoire et géographie."
+   },
+   {
+    "uid": "f1ce8c76da898e90",
+    "titre": "Oslo et Bergen en Norvège : du \"fjord port\" à la \"fjord city\"",
+    "url": "https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/oceans-et-mondialisation/articles-scientifiques/oslo-et-bergen-en-norvege-du-fjord-port-a-la-fjord-city",
+    "source": "Géoconfluences",
+    "score": 68,
+    "raison": "Étude de cas sur deux villes portuaires norvégiennes qui réaménagent leur front d'eau, à mobiliser en sixième pour habiter une métropole et le littoral."
+   },
+   {
+    "uid": "c2f42922fb68ff53",
+    "titre": "Le Futuroscope, un espace productif de l’innovation technologique",
+    "url": "https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/la-france-des-territoires-en-mutation/articles-scientifiques/le-futuroscope-un-espace-productif-de-l-innovation-technologique",
+    "source": "Géoconfluences",
+    "score": 64,
+    "raison": "Exemple local d'un espace productif d'innovation créé par l'État aménageur, directement exploitable en première."
+   }
+  ]
+ },
+ {
   "fichier": "veille-2026-12-02.mp3",
   "date": "2026-12-02",
   "pubdate": "Wed, 02 Dec 2026 06:10:41 -1000",
@@ -475,41 +518,6 @@
     "source": "Ludomag",
     "score": 62,
     "raison": "Serious game gratuit en séances de trente à quatre-vingt-dix minutes pour faire réfléchir des lycéens aux décisions prises avec l'IA, mobilisable en EMC et pour un usage pédagogique du numérique."
-   }
-  ]
- },
- {
-  "fichier": "veille-2026-11-18.mp3",
-  "date": "2026-11-18",
-  "pubdate": "Wed, 18 Nov 2026 06:11:39 -1000",
-  "titre": "Veille du 18 novembre",
-  "description": "3 article(s) retenu(s) pour la classe.",
-  "duree": "00:02:34",
-  "taille": 925920,
-  "items": [
-   {
-    "uid": "992f67c15f7c255f",
-    "titre": "Comprendre la \"fabrique\" des indicateurs composites. Perspectives didactiques dans le secondaire français",
-    "url": "https://hal.science/hal-05868357v1",
-    "source": "HAL",
-    "score": 72,
-    "raison": "Didactique de la géographie : comment faire comprendre en seconde et en première la fabrique des indicateurs cartographiés comme l'IDH, utile pour lire et critiquer cartes et données."
-   },
-   {
-    "uid": "24671e33bea1792c",
-    "titre": "Pourquoi l’électrification est l’un des sujets phares de la COP31",
-    "url": "https://theconversation.com/pourquoi-lelectrification-est-lun-des-sujets-phares-de-la-cop31-296710",
-    "source": "The Conversation — Environnement",
-    "score": 58,
-    "raison": "Entrée actuelle sur l'énergie, les ressources et la dépendance aux hydrocarbures, mobilisable en seconde dans le thème sociétés et environnements ou en débat d'EMC."
-   },
-   {
-    "uid": "4f2f8f912ccaa995",
-    "titre": "Au cœur des moulins glaciaires du Groenland, la marque d’une pollution venue de loin",
-    "url": "https://theconversation.com/au-coeur-des-moulins-glaciaires-du-groenland-la-marque-dune-pollution-venue-de-loin-292257",
-    "source": "The Conversation — Environnement",
-    "score": 55,
-    "raison": "Exemple concret de ce que les glaces archivent de la pollution atmosphérique, illustration possible en seconde sur les environnements et les traces de l'activité humaine."
    }
   ]
  }
