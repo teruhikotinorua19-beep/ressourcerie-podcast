@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-04T22:32+00:00",
+ "genere": "2026-12-05T22:20+00:00",
  "profil": {
   "missions": "Professeur d'histoire-géographie et EMC en Polynésie française, au collège et au lycée. Classes cette année : 6e, 2nde, 1re générale. Programmes concernés — 6e : premiers États et premières écritures, mondes grec et romain, naissance des monothéismes ; habiter une métropole, des espaces à fortes contraintes, le littoral, le monde habité. 2nde : Méditerranée antique et médiévale, ouverture atlantique, Renaissance et Réforme, État moderne, Lumières et révolutions ; sociétés et environnements (risques, ressources, eau), territoires dans la mondialisation, mobilités, Afrique australe. 1re générale : Europe face aux révolutions, nation, industrialisation, IIIe République, colonisation, Première Guerre mondiale ; métropolisation, espaces productifs, espaces ruraux, Chine. EMC : libertés, droit, laïcité, citoyenneté, engagement. Suit aussi le numérique éducatif (IA générative, RGPD scolaire, ENT, PIX).",
   "criteres": "À VALORISER : documents directement exploitables en classe à ces niveaux (études de cas, cartes, croquis, données chiffrées récentes, sources historiques, articles de synthèse scientifique fiables) ; actualité scientifique en histoire et en géographie qui renouvelle un chapitre du programme ; didactique de l'histoire-géographie et de l'EMC ; tout ce qui concerne le Pacifique, l'Océanie et la Polynésie (histoire, risques, ressources, littoraux, insularité) ; usages pédagogiques de l'IA et du numérique en classe d'histoire-géographie. À ÉCARTER : actualité syndicale, carrière, gestion administrative ; recherche trop pointue pour être transposée au collège ou au lycée ; actualité politique sans lien avec un chapitre ou avec l'EMC ; enseignement supérieur sans transfert possible ; premier degré, sauf transfert direct vers la 6e ; sujets techniques sans usage pédagogique.",
@@ -8,49 +8,13 @@
  },
  "items": [
   {
-   "uid": "573514ac05086bd1",
-   "titre": "Français et articulation disciplinaire à l’école : quelles modalités dans les pratiques des enseignants, pour quels effets dans les activités des élèves ?",
-   "source": "HAL",
-   "date": "2026-12-04",
-   "auteurs": "Muriel Coret, Gilles Tabourdeau, Stéphanie Volteau",
-   "url": "https://hal.science/hal-05894354v1",
-   "resume": "Les programmes de l’école en France invitent les enseignants à « faire du lien » : entre le français et les autres disciplines mais aussi entre les différents domaines de la discipline « Français » dont par ailleurs la configuration didactique n’est pas complètement stabilisée (Garcia-Debanc, 2021). On observe que cette « mise en lien » didactique ne va pas de soi – qu’on évoque l’interdisciplinarité (Lebouc, 2020), l’approche intégrée (Soucy, 2022) ou l’articulation (Biao, 2020) – alors même qu’elle fait l’objet de prescriptions claires mais aussi de descriptions et analyses précises dans le champ scientifique (Garcia-Debanc & Bulea Bronckart, 2021). Dans les pratiques des enseignants début"
-  },
-  {
-   "uid": "97f51ed75d20a7a6",
-   "titre": "Une région qui pose des défis aux notions de territoire et de frontière : la Voïvodine (Serbie)",
-   "source": "HAL",
-   "date": "2026-12-04",
-   "auteurs": "Ksenija Djordjević Léonard",
-   "url": "https://hal.science/hal-05894083v1",
-   "resume": "Dans cette contribution, nous abordons le cas d’une région multiculturelle et multilingue située au nord de la Serbie – la Voïvodine –, qui pose des défis aux notions de frontière et de territoire. Peuplée par couches successives de populations au cours de l’histoire, territoire multiethnique par excellence, cette région se caractérise encore aujourd’hui par l’absence de frontières linguistiques internes clairement définies et par une fluctuation démographique qui en modifie continuellement la configuration sociolinguistique. Nous interrogeons ici, en qualité de sociolinguiste, les raisons historiques, géopolitiques, socio-démographiques et économiques qui permettent de saisir la complexité "
-  },
-  {
-   "uid": "6e25727799efd18e",
-   "titre": "Parlons serbe (nouvelle édition)",
-   "source": "HAL",
-   "date": "2026-12-04",
-   "auteurs": "Ksenija Djordjević Léonard",
-   "url": "https://hal.science/hal-05894079v1",
-   "resume": "Cet ouvrage offre au lecteur un large éventail de connaissances sur la langue serbe, à travers sa grammaire et son lexique, les normes parlées et écrites, les deux alphabets en vigueur, mais aussi sur le pays, sa culture, son histoire. Il apporte des clés pour aborder l’apprentissage d’une langue vivante, ancrée dans le quotidien, tout en éclairant sa diversité interne qui fait du serbe une langue-carrefour dans les Balkans."
-  },
-  {
-   "uid": "52161a80d00d6044",
-   "titre": "Anne Alombert, Alban Leveau-Vallier et Baptiste Loreaux (dirs), Penser l’intelligence artificielle. Enjeux philosophiques, politiques et culturels de l’automatisation numérique, Dijon, Les Presses du réel, coll. La Grande Collection Artec, 2025, 295 pages",
-   "source": "HAL",
-   "date": "2026-12-04",
-   "auteurs": "Chrysta Pélissier",
-   "url": "https://hal.umontpellier.fr/hal-05895757v1",
-   "resume": ""
-  },
-  {
-   "uid": "bf2370edbfa58ef8",
-   "titre": "L’étude PROMPT : pratiques et recours à l'outil IA chez les internes de médecine générale, pour leurs travaux universitaires",
-   "source": "HAL",
-   "date": "2026-12-04",
-   "auteurs": "Paul Malet, Abdelrahmane Chanane",
-   "url": "https://dumas.ccsd.cnrs.fr/dumas-05895327v1",
-   "resume": "L’intelligence artificielle (IA) connait une diffusion rapide dans l’enseignement supérieur et transforme les pratiques universitaires. Cependant, les données concernant son utilisation par les étudiants de 3ème cycle d’études médicales, en particulier les internes de médecine générale (IMG). L’objectif de cette étude était d’analyser le recours des à l’IA pour la réalisation de leurs travaux universitaires. Une étude observationnelle descriptive transversale a été menée via un questionnaire en ligne, diffusé de juillet à décembre 2025. Étaient inclus les IMG en DES ou l’ayant terminé depuis moins de cinq ans en France métropolitaine. Le critère de jugement principal était le recours à l’IA "
+   "uid": "a9f1dc8665ba37fb",
+   "titre": "The Impact Of Artificial Intelligence On The Human Brain And Human Life",
+   "source": "OpenAlex",
+   "date": "2026-12-05",
+   "auteurs": "Aniket G. Mate, Nikhil S. Vishwakarma, Sunita N. Deore",
+   "url": "https://doi.org/10.64643/ijirt211676",
+   "resume": "Artificial Intelligence (AI) has expanded beyond domain-specific data analysis to influence human cognition, education, psychological care, and everyday decision-making. Although AI-based tools offer personalized learning, automate complex tasks, and improve access to preliminary mental health support, their increasing use raises concerns regarding cognitive offloading, over-reliance, privacy, and algorithmic bias. This study presents a structured secondary literature review and comparative analysis of research examining the potential impacts of AI on human cognition, psychological well-being, and higher education, with particular attention to studies conducted by researchers affiliated with"
   }
  ]
 }
