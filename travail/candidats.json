@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-05T22:20+00:00",
+ "genere": "2026-12-06T22:23+00:00",
  "profil": {
   "missions": "Professeur d'histoire-géographie et EMC en Polynésie française, au collège et au lycée. Classes cette année : 6e, 2nde, 1re générale. Programmes concernés — 6e : premiers États et premières écritures, mondes grec et romain, naissance des monothéismes ; habiter une métropole, des espaces à fortes contraintes, le littoral, le monde habité. 2nde : Méditerranée antique et médiévale, ouverture atlantique, Renaissance et Réforme, État moderne, Lumières et révolutions ; sociétés et environnements (risques, ressources, eau), territoires dans la mondialisation, mobilités, Afrique australe. 1re générale : Europe face aux révolutions, nation, industrialisation, IIIe République, colonisation, Première Guerre mondiale ; métropolisation, espaces productifs, espaces ruraux, Chine. EMC : libertés, droit, laïcité, citoyenneté, engagement. Suit aussi le numérique éducatif (IA générative, RGPD scolaire, ENT, PIX).",
   "criteres": "À VALORISER : documents directement exploitables en classe à ces niveaux (études de cas, cartes, croquis, données chiffrées récentes, sources historiques, articles de synthèse scientifique fiables) ; actualité scientifique en histoire et en géographie qui renouvelle un chapitre du programme ; didactique de l'histoire-géographie et de l'EMC ; tout ce qui concerne le Pacifique, l'Océanie et la Polynésie (histoire, risques, ressources, littoraux, insularité) ; usages pédagogiques de l'IA et du numérique en classe d'histoire-géographie. À ÉCARTER : actualité syndicale, carrière, gestion administrative ; recherche trop pointue pour être transposée au collège ou au lycée ; actualité politique sans lien avec un chapitre ou avec l'EMC ; enseignement supérieur sans transfert possible ; premier degré, sauf transfert direct vers la 6e ; sujets techniques sans usage pédagogique.",
@@ -8,13 +8,13 @@
  },
  "items": [
   {
-   "uid": "a9f1dc8665ba37fb",
-   "titre": "The Impact Of Artificial Intelligence On The Human Brain And Human Life",
-   "source": "OpenAlex",
-   "date": "2026-12-05",
-   "auteurs": "Aniket G. Mate, Nikhil S. Vishwakarma, Sunita N. Deore",
-   "url": "https://doi.org/10.64643/ijirt211676",
-   "resume": "Artificial Intelligence (AI) has expanded beyond domain-specific data analysis to influence human cognition, education, psychological care, and everyday decision-making. Although AI-based tools offer personalized learning, automate complex tasks, and improve access to preliminary mental health support, their increasing use raises concerns regarding cognitive offloading, over-reliance, privacy, and algorithmic bias. This study presents a structured secondary literature review and comparative analysis of research examining the potential impacts of AI on human cognition, psychological well-being, and higher education, with particular attention to studies conducted by researchers affiliated with"
+   "uid": "54aef7cd5a7d8c90",
+   "titre": "Le thon et l’atome : contrôle radiologique et gestion du risque sur les sites de tirs en Polynésie française (1966-1996)",
+   "source": "HAL",
+   "date": "2026-12-06",
+   "auteurs": "Benjamin Furst, Florence Mury, Renaud Meltz",
+   "url": "https://hal.science/hal-05897033v1",
+   "resume": "Lorsque les autorités françaises élaborent le dispositif de sûreté du Centre d’expérimentation du Pacifique (CEP, 1966-1996), le poisson, composante essentielle de l’alimentation des Polynésien·ne·s, retient l’attention des décideurs qui font de sa non-contamination un objectif essentiel. La confrontation des archives régaliennes et scientifiques avec les entretiens menés auprès des anciens travailleurs du CEP permet de questionner la portée du dispositif mis en place : sous prétexte d’assurer une protection efficace des populations, il reproduit une forme de gouvernement colonial de la santé qui associe aux inégalités politiques héritées de la colonisation des inégalités environnementales e"
   }
  ]
 }
