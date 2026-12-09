@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-08T04:26+00:00",
+ "genere": "2026-12-09T01:19+00:00",
  "profil": {
   "missions": "Professeur d'histoire-géographie et EMC en Polynésie française, au collège et au lycée. Classes cette année : 6e, 2nde, 1re générale. Programmes concernés — 6e : premiers États et premières écritures, mondes grec et romain, naissance des monothéismes ; habiter une métropole, des espaces à fortes contraintes, le littoral, le monde habité. 2nde : Méditerranée antique et médiévale, ouverture atlantique, Renaissance et Réforme, État moderne, Lumières et révolutions ; sociétés et environnements (risques, ressources, eau), territoires dans la mondialisation, mobilités, Afrique australe. 1re générale : Europe face aux révolutions, nation, industrialisation, IIIe République, colonisation, Première Guerre mondiale ; métropolisation, espaces productifs, espaces ruraux, Chine. EMC : libertés, droit, laïcité, citoyenneté, engagement. Suit aussi le numérique éducatif (IA générative, RGPD scolaire, ENT, PIX).",
   "criteres": "À VALORISER : documents directement exploitables en classe à ces niveaux (études de cas, cartes, croquis, données chiffrées récentes, sources historiques, articles de synthèse scientifique fiables) ; actualité scientifique en histoire et en géographie qui renouvelle un chapitre du programme ; didactique de l'histoire-géographie et de l'EMC ; tout ce qui concerne le Pacifique, l'Océanie et la Polynésie (histoire, risques, ressources, littoraux, insularité) ; usages pédagogiques de l'IA et du numérique en classe d'histoire-géographie. À ÉCARTER : actualité syndicale, carrière, gestion administrative ; recherche trop pointue pour être transposée au collège ou au lycée ; actualité politique sans lien avec un chapitre ou avec l'EMC ; enseignement supérieur sans transfert possible ; premier degré, sauf transfert direct vers la 6e ; sujets techniques sans usage pédagogique.",
@@ -8,22 +8,58 @@
  },
  "items": [
   {
-   "uid": "cf45208710febcf1",
-   "titre": "Grid connection regimes for data centers in France",
+   "uid": "1ccf0fda8490b571",
+   "titre": "La Poésie des météores, de l’Humanisme latin à la Pléiade",
    "source": "HAL",
-   "date": "2026-12-07",
-   "auteurs": "Clément Gasull, Clement Marquet, Aurélie Bugeau, Anne-Laure Ligozat",
-   "url": "https://hal.science/hal-05898051v1",
-   "resume": "The growth in the number and size of (projects for) data centers required for the training and operation of generative artificial intelligence models entails unprecedented volumes and capacities of electricity. While expected to act as partners in the development of data centers, electricity grids are simultaneously confronting historical challenges of innovation and maintenance in order to meet public decarbonization objectives, both in terms of the electrification of energy uses and the integration of new renewable generation capacities. This twofold context places the question of how data centers gain access to electricity grids among the core issues of AI governance. This presentation co"
+   "date": "2026-12-08",
+   "auteurs": "Anne Lemerre-Louërat",
+   "url": "https://hal.science/tel-05899913v1",
+   "resume": "À la Renaissance, la relecture des textes des Anciens, découverts ou redécouverts par les humanistes, donne un nouveau souffle à une poésie savante conçue comme le langage privilégié de la science. Le ciel, par sa beauté et sa régularité, devient un champ d’investigation privilégié pour les poètes. On voit apparaître aussi une poésie des météores, inspirée de l’Antiquité. Ainsi, alors que la poésie du ciel se donne pour tâche de rendre compte de la cohérence du monde, en rapprochant macrocosme et microcosme, la poésie des météores étudie précisément ce qui se trouve entre ces deux espaces, entre le ciel et la terre. Poésie de l’instable, elle s’inscrit dans une démarche ordonnatrice, qui veu"
   },
   {
-   "uid": "b2912b3c2132da58",
-   "titre": "Understanding digital inequalities in education through explainable artificial intelligence : A fuzzy linguistic and counterfactual explanations approach",
+   "uid": "a10048518942df62",
+   "titre": "Littéroscope : une plateforme d’analyse automatique et comparative de textes littéraires",
    "source": "HAL",
-   "date": "2026-12-07",
-   "auteurs": "Akram Bensalem",
-   "url": "https://theses.hal.science/tel-05897983v1",
-   "resume": "This thesis examines how data, human expertise, and explainable artificial intelligence can help understand digital inequalities in schools. We propose a human-centred approach based on fuzzy linguistic vocabularies defined by human experts. It includes a multi-level measure of disagreement between vocabularies, DiCE_F for generating individual counterfactual explanations, and DiCE_GI for producing shared explanations for a group of instances. Evaluated on benchmark data and implemented in the DASIDE dashboard, these methods are tested by experts from the DRANE of Rennes and the Ministry of National Education to analyse disparities in digital inequalities across 193 public middle schools in "
+   "date": "2026-12-08",
+   "auteurs": "Baptiste Bohet, Nicole Vincent",
+   "url": "https://hal.science/hal-05899382v1",
+   "resume": ""
+  },
+  {
+   "uid": "9b4ecd7017c2da3d",
+   "titre": "Digital Copies of the Ukrainian Institute of National Remembrance: Rehabilitated by History. Donetsk Region",
+   "source": "OpenAlex",
+   "date": "2026-12-08",
+   "auteurs": "Sierra Rayne, Kaya Forest",
+   "url": "https://doi.org/10.5281/zenodo.24959156",
+   "resume": "Digital Copies of the Ukrainian Institute of National Remembrance:Rehabilitated by History. Donetsk Region Compiled and digitally optimized edition Editors and Compilers:Sierra Rayne and Kaya Forest Source:Ukrainian Institute of National Remembrance By Resolution of the Cabinet of Ministers of Ukraine No. 530 of September 11, 1992, the Main Editorial Board of the scientific and documentary series of books \"Rehabilitated by History\" was formed , consisting of 22 people, headed by Academician of the National Academy of Sciences of Ukraine P. T. TRONKO, and deputies were Yu. Z. DANILYUK and G. K. KOVTUN. Today, the Main Editorial Board, according to the Resolution of the Cabinet of Ministers of"
+  },
+  {
+   "uid": "11e9087b797a0e62",
+   "titre": "Exploring the Integration Framework of Generative AI in Secondary Biology Education: A Case Study on “Cell Senescence and Death”",
+   "source": "OpenAlex",
+   "date": "2026-12-08",
+   "auteurs": "Yating Ge, Ruixuan Wang, Yanhong Chenc",
+   "url": "https://doi.org/10.2991/978-94-6239-849-8_53",
+   "resume": ""
+  },
+  {
+   "uid": "70ba11fbffd02345",
+   "titre": "Salles STIAM : et si l’on repensait la place du numérique à l’école primaire ?",
+   "source": "Ludomag",
+   "date": "2026-12-08",
+   "auteurs": "Aurélie Julien",
+   "url": "https://www.ludomag.com/2026/12/08/salles-stiam-et-si-lon-repensait-la-place-du-numerique-a-lecole-primaire/?utm_source=rss&utm_medium=rss&utm_campaign=salles-stiam-et-si-lon-repensait-la-place-du-numerique-a-lecole-primaire",
+   "resume": "À l’occasion du salon Educatech Expo 2026, à Paris Porte de Versailles, Patrice Ulles, président de la société Easytis, a présenté au micro de Ludomag sa vision des salles STIAM. Des espaces dédiés à l’expérimentation, à la créativité et au développement des compétences, pensés comme de véritables projets collectifs à l’échelle des communes.\nL’article Salles STIAM : et si l’on repensait la place du numérique à l’école primaire ? est apparu en premier sur Ludomag ."
+  },
+  {
+   "uid": "fd6c8f7526308fdf",
+   "titre": "Grand Prix des Collectivités Innovantes 2026 : les territoires au cœur des transformations éducatives",
+   "source": "Ludomag",
+   "date": "2026-12-08",
+   "auteurs": "Eric Fourcaud",
+   "url": "https://www.ludomag.com/2026/12/08/grand-prix-des-collectivites-innovantes-2026-les-territoires-au-coeur-des-transformations-educatives/?utm_source=rss&utm_medium=rss&utm_campaign=grand-prix-des-collectivites-innovantes-2026-les-territoires-au-coeur-des-transformations-educatives",
+   "resume": "À l’occasion du salon Educ@tech Expo 2026, l’AFINEF a récompensé, pour la troisième année consécutive, les initiatives les plus inspirantes des collectivités territoriales en matière d’innovation éducative. Placée sous le parrainage de Sarah El Haïry, Haute-commissaire à l’Enfance, cette édition a mis à l’honneur six projets conjuguant innovation pédagogique, intelligence artificielle, inclusion numérique et continuité éducative. LUDOMAG, partenaire média de l’événement, était présent lors de la cérémonie de remise des prix et a pu échanger avec la Haute-commissaire sur les nouveaux défis éducatifs auxquels sont confrontés les territoires et les familles.\nL’article Grand Prix des Collectivit"
   }
  ]
 }
