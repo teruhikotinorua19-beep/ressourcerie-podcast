@@ -1,5 +1,32 @@
 [
  {
+  "fichier": "veille-2026-12-10.mp3",
+  "date": "2026-12-10",
+  "pubdate": "Thu, 10 Dec 2026 06:09:14 -1000",
+  "titre": "Veille du 10 décembre",
+  "description": "2 article(s) retenu(s) pour la classe.",
+  "duree": "00:03:16",
+  "taille": 1174896,
+  "items": [
+   {
+    "uid": "1067d778a4969014",
+    "titre": "Le pari de Yumeshima : quand l’Exposition universelle d’Ōsaka 2025 prépare le terrain au premier casino du Japon",
+    "url": "https://journals.openedition.org/echogeo/31735",
+    "source": "EchoGéo",
+    "score": 64,
+    "raison": "Étude de cas de géographie urbaine sur l'île artificielle de Yumeshima à Ōsaka, utilisable en seconde pour les territoires dans la mondialisation et en première pour la métropolisation."
+   },
+   {
+    "uid": "0931dcfff9fa514a",
+    "titre": "Ginette Kolinka, une grande voix de la mémoire de la Shoah s’éteint",
+    "url": "https://www.cafepedagogique.net/2026/12/10/ginette-kolinka-une-grande-voix-de-la-memoire-de-la-shoah-seteint/",
+    "source": "Café pédagogique",
+    "score": 60,
+    "raison": "La disparition de Ginette Kolinka, rescapée d'Auschwitz-Birkenau, offre une entrée d'actualité pour un travail de mémoire sur la déportation et pour l'EMC."
+   }
+  ]
+ },
+ {
   "fichier": "veille-2026-12-09.mp3",
   "date": "2026-12-09",
   "pubdate": "Wed, 09 Dec 2026 06:08:59 -1000",
