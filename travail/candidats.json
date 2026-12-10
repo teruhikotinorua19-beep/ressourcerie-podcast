@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-09T01:19+00:00",
+ "genere": "2026-12-10T05:44+00:00",
  "profil": {
   "missions": "Professeur d'histoire-géographie et EMC en Polynésie française, au collège et au lycée. Classes cette année : 6e, 2nde, 1re générale. Programmes concernés — 6e : premiers États et premières écritures, mondes grec et romain, naissance des monothéismes ; habiter une métropole, des espaces à fortes contraintes, le littoral, le monde habité. 2nde : Méditerranée antique et médiévale, ouverture atlantique, Renaissance et Réforme, État moderne, Lumières et révolutions ; sociétés et environnements (risques, ressources, eau), territoires dans la mondialisation, mobilités, Afrique australe. 1re générale : Europe face aux révolutions, nation, industrialisation, IIIe République, colonisation, Première Guerre mondiale ; métropolisation, espaces productifs, espaces ruraux, Chine. EMC : libertés, droit, laïcité, citoyenneté, engagement. Suit aussi le numérique éducatif (IA générative, RGPD scolaire, ENT, PIX).",
   "criteres": "À VALORISER : documents directement exploitables en classe à ces niveaux (études de cas, cartes, croquis, données chiffrées récentes, sources historiques, articles de synthèse scientifique fiables) ; actualité scientifique en histoire et en géographie qui renouvelle un chapitre du programme ; didactique de l'histoire-géographie et de l'EMC ; tout ce qui concerne le Pacifique, l'Océanie et la Polynésie (histoire, risques, ressources, littoraux, insularité) ; usages pédagogiques de l'IA et du numérique en classe d'histoire-géographie. À ÉCARTER : actualité syndicale, carrière, gestion administrative ; recherche trop pointue pour être transposée au collège ou au lycée ; actualité politique sans lien avec un chapitre ou avec l'EMC ; enseignement supérieur sans transfert possible ; premier degré, sauf transfert direct vers la 6e ; sujets techniques sans usage pédagogique.",
@@ -8,58 +8,157 @@
  },
  "items": [
   {
-   "uid": "1ccf0fda8490b571",
-   "titre": "La Poésie des météores, de l’Humanisme latin à la Pléiade",
+   "uid": "0931dcfff9fa514a",
+   "titre": "Ginette Kolinka, une grande voix de la mémoire de la Shoah s’éteint",
+   "source": "Café pédagogique",
+   "date": "2026-12-10",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/10/ginette-kolinka-une-grande-voix-de-la-memoire-de-la-shoah-seteint/",
+   "resume": "Ginette Kolinka est décédée à l’âge de 101 ans. Rescapée du camp d’extermination d’Auschwitz-Birkenau, elle avait été déportée en avril 1944, à l’âge de 19 ans, dans le même convoi\n L’article Ginette Kolinka, une grande voix de la mémoire de la Shoah s’éteint est apparu en premier sur Le Café pédagogique ."
+  },
+  {
+   "uid": "5520474510f158fc",
+   "titre": "Travailler plus pour gagner plus : le cumul des missions est devenu la norme",
+   "source": "Café pédagogique",
+   "date": "2026-12-10",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/10/travailler-plus-pour-gagner-plus-le-cumul-des-missions-est-devenu-la-norme/",
+   "resume": "L’obligation réglementaire de service n’est plus, pour l’immense majorité des enseignants, leur temps de travail réel, et le cumul se concentre là où les besoins sont les plus lourds. Selon la\n L’article Travailler plus pour gagner plus : le cumul des missions est devenu la norme est apparu en premier sur Le Café pédagogique ."
+  },
+  {
+   "uid": "e24e29dfc0362f82",
+   "titre": "École inclusive : « Le PAS crée un environnement qui, de fait, entraine une collaboration »",
+   "source": "Café pédagogique",
+   "date": "2026-12-10",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/10/ecole-inclusive-le-pas-cree-un-environnement-qui-de-fait-entraine-une-collaboration/",
+   "resume": "Rachel Jay-Manson et Serge Thomaset observent plusieurs évolutions positives à la suite de la mise en place des pôles d’appui à la scolarité (PAS). Les deux chercheurs, qui travaillent sur\n L’article École inclusive : « Le PAS crée un environnement qui, de fait, entraine une collaboration » est apparu en premier sur Le Café pédagogique ."
+  },
+  {
+   "uid": "1b4c943027f7093b",
+   "titre": "Lycée Montgrand à Marseille : quatre conseils de discipline pour l’exemple",
+   "source": "Café pédagogique",
+   "date": "2026-12-10",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/10/lycee-montgrand-a-marseille-quatre-conseils-de-discipline-pour-lexemple/",
+   "resume": "« Cette décision est irresponsable, elle va à l’encontre de l’apaisement. » Le lycée Montgrand, comme de nombreux lycées marseillais, est soit bloqué soit fermé par l’administration quasiment sans discontinuer depuis la\n L’article Lycée Montgrand à Marseille : quatre conseils de discipline pour l’exemple est apparu en premier sur Le Café pédagogique ."
+  },
+  {
+   "uid": "fb70f1088860ced1",
+   "titre": "Les AESH : invisibles malgré leur rôle central dans l’école inclusive",
+   "source": "Café pédagogique",
+   "date": "2026-12-10",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/10/les-aesh-invisibles-malgre-leur-role-central-dans-lecole-inclusive/",
+   "resume": "Tout le monde estime que les AESH sont indispensables à l’épanouissement des élèves dans leur scolarité. Il est même admis qu’elles* ne sont, au regard de leur importance, pas assez\n L’article Les AESH : invisibles malgré leur rôle central dans l’école inclusive est apparu en premier sur Le Café pédagogique ."
+  },
+  {
+   "uid": "6e8c0edc348cb0e9",
+   "titre": "Droits de l’enfant : le grand impensé de la formation enseignante ?",
+   "source": "Café pédagogique",
+   "date": "2026-12-10",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/10/droits-de-lenfant-le-grand-impense-de-la-formation-enseignante/",
+   "resume": "Comment placer au centre des préoccupations sociétales la Convention Internationale des Droits de l’Enfant ? Quels liens avec l’exercice de l’autorité enseignante, la formation initiale et continue des enseignants, l’amélioration\n L’article Droits de l’enfant : le grand impensé de la formation enseignante ? est apparu en premier sur Le Café pédagogique ."
+  },
+  {
+   "uid": "49611e599b0e3b3b",
+   "titre": "Claire Lommé : former, accompagner, sans jamais quitter le terrain",
+   "source": "Café pédagogique",
+   "date": "2026-12-10",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/10/claire-lomme-former-accompagner-sans-jamais-quitter-le-terrain/",
+   "resume": "« Suis-je amie critique, accompagnatrice, tutrice … ? Et pourtant, la question est légitime et nécessaire : où et comment se placer pour être le plus utile à nos collègues,\n L’article Claire Lommé : former, accompagner, sans jamais quitter le terrain est apparu en premier sur Le Café pédagogique ."
+  },
+  {
+   "uid": "0867995b867a1ea5",
+   "titre": "Un grand week-end Espagne au musée du Louvre",
+   "source": "Café pédagogique",
+   "date": "2026-12-10",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/10/un-grand-week-end-espagne-au-musee-du-louvre/",
+   "resume": "Le Louvre inaugure un nouveau rendez-vous festif et pluridisciplinaire, conçu pour célébrer l’univers de ses grandes expositions en compagnie d’artistes, de créateurs et de personnalités venus de tous horizons. Pour\n L’article Un grand week-end Espagne au musée du Louvre est apparu en premier sur Le Café pédagogique ."
+  },
+  {
+   "uid": "1067d778a4969014",
+   "titre": "Le pari de Yumeshima : quand l’Exposition universelle d’Ōsaka 2025 prépare le terrain au premier casino du Japon",
+   "source": "EchoGéo",
+   "date": "2026-12-09",
+   "auteurs": "Rémi Scoccimarro",
+   "url": "https://journals.openedition.org/echogeo/31735",
+   "resume": "Ce texte propose une analyse géographique et politique de l’Exposition universelle d’Ōsaka 2025, organisée sur l’île artificielle de Yumeshima. Elle est fondamentalement le triple produit d’une opportunité foncière, d’un choix d’urbanisme événementiel et d’un accord politique stratégique. L’événement illustre la transformation d’Ōsaka en ville festive, mais derrière la vitrine internationale et les promesses de relance économique, cet article montre que l’Expo 2025 fait aussi figure de « cheval de Troie ». En effet, l’aménagement coûteux du site vise in fine un objectif controversé, mais fruit de l’alliance des partis conservateurs du Japon au sein d’une coalition de croissance urbaine : la "
+  },
+  {
+   "uid": "0ec74644c074fad7",
+   "titre": "Rencontres Jeunes Chercheur·euses en Sciences du Langage de l'ED 661",
    "source": "HAL",
-   "date": "2026-12-08",
-   "auteurs": "Anne Lemerre-Louërat",
-   "url": "https://hal.science/tel-05899913v1",
-   "resume": "À la Renaissance, la relecture des textes des Anciens, découverts ou redécouverts par les humanistes, donne un nouveau souffle à une poésie savante conçue comme le langage privilégié de la science. Le ciel, par sa beauté et sa régularité, devient un champ d’investigation privilégié pour les poètes. On voit apparaître aussi une poésie des météores, inspirée de l’Antiquité. Ainsi, alors que la poésie du ciel se donne pour tâche de rendre compte de la cohérence du monde, en rapprochant macrocosme et microcosme, la poésie des météores étudie précisément ce qui se trouve entre ces deux espaces, entre le ciel et la terre. Poésie de l’instable, elle s’inscrit dans une démarche ordonnatrice, qui veu"
+   "date": "2026-12-09",
+   "auteurs": "Suyuan Dong, Anaïs Michel, Maelenn Talvat, Haohan Zhang",
+   "url": "https://hal.science/hal-05902253v1",
+   "resume": "Les Rencontres Jeunes Chercheur·euses (RJC) sont initiées en 1998 par l'École Doctorale 661 (anciennement ED 622) en Sciences du Langage de l'Université Sorbonne Nouvelle (Paris 3). Elles offrent l'opportunité aux jeunes chercheurs et chercheuses inscrit·es en Doctorat ou en Master Recherche de présenter leurs travaux sous forme de communication orale et de présentation des posters. La 29e édition met à l'honneur toutes les études sur les langues et les sciences du langage. L'objectif de ces Rencontres est de : - stimuler le dialogue académique autour des concepts et pratiques en Sciences du Langage ; - inviter à une réflexion pluridisciplinaire ; - encourager des contributions basées sur de"
   },
   {
-   "uid": "a10048518942df62",
-   "titre": "Littéroscope : une plateforme d’analyse automatique et comparative de textes littéraires",
+   "uid": "7263c476eb0a0a95",
+   "titre": "(Im)moral Grammars: The Politics of Affect in French Ladies’ Grammar Books (1785-1808)",
    "source": "HAL",
-   "date": "2026-12-08",
-   "auteurs": "Baptiste Bohet, Nicole Vincent",
-   "url": "https://hal.science/hal-05899382v1",
-   "resume": ""
+   "date": "2026-12-09",
+   "auteurs": "Anaïs Michel",
+   "url": "https://hal.science/hal-05902099v1",
+   "resume": "In 1785, a French abbé living in Geneva, Louis Barthélémy, decided to publish a Grammaire des dames (Ladies' Grammar). In 1788, he revisited his grammatical project aimed at ladies by publishing La Cantatrice grammairienne (The Singer Grammarian). In his Grammaire, he claimed to facilitate learning through light poetry. It was a great success, going through six editions up to 1808. As for La Cantatrice, to my knowledge, it appeared to be a relative editorial failure, without any reprint. The recipe seems similar nonetheless: grammar and poems to teach it to an audience of \"ladies\". Broadly speaking, the same cake, but with altered proportions: in La Cantatrice, the songs take up entire pages"
   },
   {
-   "uid": "9b4ecd7017c2da3d",
-   "titre": "Digital Copies of the Ukrainian Institute of National Remembrance: Rehabilitated by History. Donetsk Region",
+   "uid": "0c15a5d00a361150",
+   "titre": "Des “dames” dans les grammaires (XVIIe-XVIIIe siècle) : genre, pouvoir et institution dans les discours grammaticaux",
+   "source": "HAL",
+   "date": "2026-12-09",
+   "auteurs": "Anaïs Michel",
+   "url": "https://hal.science/hal-05902066v1",
+   "resume": "Des ouvrages de grammaire sont de plus en plus nombreux à être publiés en France aux XVIIe et XVIIIe siècles. Ces ouvrages jouent un rôle clé dans ce que Balibar appelle en 1985 “l’institution du français”, c’est-à-dire l’élaboration d’une pratique spéciale, constitutive d’un système juridique, diplomatique, d’enseignement et de légitimation de l’art littéraire. Les discours grammaticaux sont donc politiquement chargés : la présence de références à des figures féminines n’est pas anodine. Pourquoi et comment ces pratiques “d’institution de la langue” produisent-elle du genre, en tant que rapport de pouvoir et phénomène de catégorisation sexuelle ? Quelles en sont les implications politiques "
+  },
+  {
+   "uid": "c61dfeb656f44399",
+   "titre": "Genrer le savoir grammatical",
+   "source": "HAL",
+   "date": "2026-12-09",
+   "auteurs": "Anaïs Michel",
+   "url": "https://hal.science/hal-05902023v1",
+   "resume": "En 1785, Louis Barthélémy, un abbé de Grenoble, publie une grammaire chez un imprimeur de Genève. Il choisit de l’intituler “Grammaire des dames ou Nouveau Traité d’Orthographe françoise”, et le livre se fera ainsi éditer six fois, le plus souvent en France. Barthélémy n’est cependant pas le seul à concevoir une grammaire destinée aux dames. À la charnière des XVIIIe et XIXe siècles, on assiste à une intensification de publication de “grammaires des dames”, ou “grammaires à l’usage des dames”. Pourquoi un auteur de grammaire fait-il appel à cette figure de la “dame” ? À qui s’adresse-t-il ? Comment cette figure est-elle construite comme une entité collective dans un livre de grammaire ? Et q"
+  },
+  {
+   "uid": "52bb219291a4a33f",
+   "titre": "Des poèmes dans les grammaires à l'usage des dames",
+   "source": "HAL",
+   "date": "2026-12-09",
+   "auteurs": "Anaïs Michel",
+   "url": "https://hal.science/hal-05901971v1",
+   "resume": "Pourquoi destinerait-on une grammaire spécifiquement aux dames ? Quelles seraient les spécificités d’un tel ouvrage ? Présentes à la fin du 18ème et au début du 19ème siècle en France, les grammaires des dames ont assez peu de spécificités liés au sexe du public auquel elles s’adressent dans leur titre. Cependant, parmi celles qui ont le plus de succès, on dégage un point commun : l’utilisation de vers galants, voire de chansons, dans les exemples ou l’énonciation des règles. Il y a-t-il une spécificité de ces vers, qui rendrait genré leur usage dans la grammaire ? Cette communication interroge deux ouvrages à succès : La Grammaire des dames (1785) et La Cantatrice grammairienne (1788), publ"
+  },
+  {
+   "uid": "7b035414a76a245b",
+   "titre": "Anthropologie et narratologie croisées : à propos des héros de conte folklorique",
+   "source": "HAL",
+   "date": "2026-12-09",
+   "auteurs": "Daniel Aranda",
+   "url": "https://hal.science/hal-01202484v1",
+   "resume": "La diversité des contes folkloriques merveilleux n'est pas un obstacle à une description morphogénétique de leurs héros. Considérés en masse, ces récits offrent en effet le spectacle d'une lente révolution narrative et axiologique des protagonistes. Ceux-ci passent sans solution de continuité du type du héros monstrueux à celui du héros-victime, avec des solutions intermédiaires comme celle d'un protagoniste à monstruosité réversible ou à culpabilité atténuée. En parallèle l'histoire mute progressivement. Les versions les plus archaïques rapportent la coercition victorieuse qu'une communauté exerce sur un être malfaisant, et à l'autre extrémité les plus modernes racontent comment une victime"
+  },
+  {
+   "uid": "ff8bef58ebd0ebf7",
+   "titre": "The affordances of learning technologies in schools: Furthering the discourse",
    "source": "OpenAlex",
-   "date": "2026-12-08",
-   "auteurs": "Sierra Rayne, Kaya Forest",
-   "url": "https://doi.org/10.5281/zenodo.24959156",
-   "resume": "Digital Copies of the Ukrainian Institute of National Remembrance:Rehabilitated by History. Donetsk Region Compiled and digitally optimized edition Editors and Compilers:Sierra Rayne and Kaya Forest Source:Ukrainian Institute of National Remembrance By Resolution of the Cabinet of Ministers of Ukraine No. 530 of September 11, 1992, the Main Editorial Board of the scientific and documentary series of books \"Rehabilitated by History\" was formed , consisting of 22 people, headed by Academician of the National Academy of Sciences of Ukraine P. T. TRONKO, and deputies were Yu. Z. DANILYUK and G. K. KOVTUN. Today, the Main Editorial Board, according to the Resolution of the Cabinet of Ministers of"
+   "date": "2026-12-09",
+   "auteurs": "",
+   "url": "https://doi.org/10.4102/aosis.2026.bk575",
+   "resume": "The affordances of learning technologies in schools offer a timely exploration of the transformative role of digital technologies in contemporary secondary school education across diverse subject areas within the South African National Curriculum Statement. Drawing on classroom-based research, the chapters examine a range of technologies, including coding and robotics, digital paraphrasing platforms, projectors, computing devices, artificial intelligence (AI) tools, gamification and geographic information systems (GIS), highlighting their potential to enhance teaching and learning when integrated purposefully into pedagogical practice. Across disciplines, a recurring finding is that technolo"
   },
   {
-   "uid": "11e9087b797a0e62",
-   "titre": "Exploring the Integration Framework of Generative AI in Secondary Biology Education: A Case Study on “Cell Senescence and Death”",
-   "source": "OpenAlex",
-   "date": "2026-12-08",
-   "auteurs": "Yating Ge, Ruixuan Wang, Yanhong Chenc",
-   "url": "https://doi.org/10.2991/978-94-6239-849-8_53",
-   "resume": ""
-  },
-  {
-   "uid": "70ba11fbffd02345",
-   "titre": "Salles STIAM : et si l’on repensait la place du numérique à l’école primaire ?",
-   "source": "Ludomag",
-   "date": "2026-12-08",
-   "auteurs": "Aurélie Julien",
-   "url": "https://www.ludomag.com/2026/12/08/salles-stiam-et-si-lon-repensait-la-place-du-numerique-a-lecole-primaire/?utm_source=rss&utm_medium=rss&utm_campaign=salles-stiam-et-si-lon-repensait-la-place-du-numerique-a-lecole-primaire",
-   "resume": "À l’occasion du salon Educatech Expo 2026, à Paris Porte de Versailles, Patrice Ulles, président de la société Easytis, a présenté au micro de Ludomag sa vision des salles STIAM. Des espaces dédiés à l’expérimentation, à la créativité et au développement des compétences, pensés comme de véritables projets collectifs à l’échelle des communes.\nL’article Salles STIAM : et si l’on repensait la place du numérique à l’école primaire ? est apparu en premier sur Ludomag ."
-  },
-  {
-   "uid": "fd6c8f7526308fdf",
-   "titre": "Grand Prix des Collectivités Innovantes 2026 : les territoires au cœur des transformations éducatives",
-   "source": "Ludomag",
-   "date": "2026-12-08",
-   "auteurs": "Eric Fourcaud",
-   "url": "https://www.ludomag.com/2026/12/08/grand-prix-des-collectivites-innovantes-2026-les-territoires-au-coeur-des-transformations-educatives/?utm_source=rss&utm_medium=rss&utm_campaign=grand-prix-des-collectivites-innovantes-2026-les-territoires-au-coeur-des-transformations-educatives",
-   "resume": "À l’occasion du salon Educ@tech Expo 2026, l’AFINEF a récompensé, pour la troisième année consécutive, les initiatives les plus inspirantes des collectivités territoriales en matière d’innovation éducative. Placée sous le parrainage de Sarah El Haïry, Haute-commissaire à l’Enfance, cette édition a mis à l’honneur six projets conjuguant innovation pédagogique, intelligence artificielle, inclusion numérique et continuité éducative. LUDOMAG, partenaire média de l’événement, était présent lors de la cérémonie de remise des prix et a pu échanger avec la Haute-commissaire sur les nouveaux défis éducatifs auxquels sont confrontés les territoires et les familles.\nL’article Grand Prix des Collectivit"
+   "uid": "297e12a59c89fabe",
+   "titre": "Quels mondes durables dans nos assiettes ?",
+   "source": "Éduveille",
+   "date": "2026-12-09",
+   "auteurs": "Marie Gaussel",
+   "url": "https://eduveille.hypotheses.org/24662",
+   "resume": "Créé en juillet 2026, l'Institut des Mondes Durables de l'ENS de Lyon a pour mission de stimuler l'écosystème de la recherche, de la formation et de l'administration de l'École autour des enjeux de la transition socioécologique."
   }
  ]
 }
