@@ -1,5 +1,32 @@
 [
  {
+  "fichier": "veille-2026-12-11.mp3",
+  "date": "2026-12-11",
+  "pubdate": "Fri, 11 Dec 2026 06:09:11 -1000",
+  "titre": "Veille du 11 décembre",
+  "description": "2 article(s) retenu(s) pour la classe.",
+  "duree": "00:02:55",
+  "taille": 1052928,
+  "items": [
+   {
+    "uid": "233ec12284193ce5",
+    "titre": "Histoire : Hommage à Ginette Kolinka : ce sourire nous oblige",
+    "url": "https://www.cafepedagogique.net/2026/12/11/histoire-hommage-a-ginette-kolinka-ce-sourire-nous-oblige/",
+    "source": "Café pédagogique",
+    "score": 63,
+    "raison": "Retour sur le témoignage de Ginette Kolinka devant une classe de Clichy-sous-Bois : un exemple concret de séance de mémoire de la Shoah, utilisable en histoire au lycée et en EMC."
+   },
+   {
+    "uid": "42278ee47152bfac",
+    "titre": "Ginette Kolinka : la force de la rencontre en classe comme pratique pédagogique",
+    "url": "https://www.cafepedagogique.net/2026/12/11/ginette-kolinka-la-force-de-la-rencontre-en-classe-comme-pratique-pedagogique/",
+    "source": "Café pédagogique",
+    "score": 58,
+    "raison": "Réflexion didactique sur la rencontre avec les témoins en classe, utile pour préparer un travail de mémoire quand les derniers survivants disparaissent."
+   }
+  ]
+ },
+ {
   "fichier": "veille-2026-12-10.mp3",
   "date": "2026-12-10",
   "pubdate": "Thu, 10 Dec 2026 06:09:14 -1000",
@@ -534,41 +561,6 @@
     "source": "HAL",
     "score": 60,
     "raison": "Une étude de cas en collège sur la construction du savoir historique avec des historiens, utile pour penser des séquences qui expliquent nécessités et contingences d'un événement."
-   }
-  ]
- },
- {
-  "fichier": "veille-2026-11-26.mp3",
-  "date": "2026-11-26",
-  "pubdate": "Thu, 26 Nov 2026 06:10:30 -1000",
-  "titre": "Veille du 26 novembre",
-  "description": "3 article(s) retenu(s) pour la classe.",
-  "duree": "00:02:50",
-  "taille": 1018944,
-  "items": [
-   {
-    "uid": "3e422d401f00fdfc",
-    "titre": "Qui était Bérénice, antique souveraine juive à la réputation sulfureuse ?",
-    "url": "https://theconversation.com/qui-etait-berenice-antique-souveraine-juive-a-la-reputation-sulfureuse-297433",
-    "source": "The Conversation — Histoire",
-    "score": 64,
-    "raison": "Portrait de la reine Bérénice au premier siècle, entre Judée et Rome, pour illustrer le monde romain et la place des élites locales, avec un point de départ actuel autour de l'opéra."
-   },
-   {
-    "uid": "76824cac9f62040e",
-    "titre": "Navigating vulnerability: teaching about racism in Swedish upper secondary school history courses",
-    "url": "https://doi.org/10.14324/herj.23.1.31",
-    "source": "OpenAlex",
-    "score": 62,
-    "raison": "Étude suédoise sur la gestion des émotions quand on enseigne le racisme du passé en histoire, utile pour préparer en première la colonisation et en EMC les séances sensibles."
-   },
-   {
-    "uid": "d096adf67d75311a",
-    "titre": "Generative Artificial Intelligence Use and Academic Performance Among Secondary School Students: A Systematic Review and Meta-Analysis",
-    "url": "https://doi.org/10.17605/osf.io/6kxvp",
-    "source": "OpenAlex",
-    "score": 58,
-    "raison": "Méta-analyse sur l'effet de l'IA générative sur les résultats des lycéens et collégiens, pour nourrir ta réflexion sur les usages de l'IA en classe d'histoire-géographie."
    }
   ]
  }
