@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-10T05:44+00:00",
+ "genere": "2026-12-11T07:38+00:00",
  "profil": {
   "missions": "Professeur d'histoire-géographie et EMC en Polynésie française, au collège et au lycée. Classes cette année : 6e, 2nde, 1re générale. Programmes concernés — 6e : premiers États et premières écritures, mondes grec et romain, naissance des monothéismes ; habiter une métropole, des espaces à fortes contraintes, le littoral, le monde habité. 2nde : Méditerranée antique et médiévale, ouverture atlantique, Renaissance et Réforme, État moderne, Lumières et révolutions ; sociétés et environnements (risques, ressources, eau), territoires dans la mondialisation, mobilités, Afrique australe. 1re générale : Europe face aux révolutions, nation, industrialisation, IIIe République, colonisation, Première Guerre mondiale ; métropolisation, espaces productifs, espaces ruraux, Chine. EMC : libertés, droit, laïcité, citoyenneté, engagement. Suit aussi le numérique éducatif (IA générative, RGPD scolaire, ENT, PIX).",
   "criteres": "À VALORISER : documents directement exploitables en classe à ces niveaux (études de cas, cartes, croquis, données chiffrées récentes, sources historiques, articles de synthèse scientifique fiables) ; actualité scientifique en histoire et en géographie qui renouvelle un chapitre du programme ; didactique de l'histoire-géographie et de l'EMC ; tout ce qui concerne le Pacifique, l'Océanie et la Polynésie (histoire, risques, ressources, littoraux, insularité) ; usages pédagogiques de l'IA et du numérique en classe d'histoire-géographie. À ÉCARTER : actualité syndicale, carrière, gestion administrative ; recherche trop pointue pour être transposée au collège ou au lycée ; actualité politique sans lien avec un chapitre ou avec l'EMC ; enseignement supérieur sans transfert possible ; premier degré, sauf transfert direct vers la 6e ; sujets techniques sans usage pédagogique.",
@@ -8,157 +8,112 @@
  },
  "items": [
   {
-   "uid": "0931dcfff9fa514a",
-   "titre": "Ginette Kolinka, une grande voix de la mémoire de la Shoah s’éteint",
+   "uid": "a152866b1837c898",
+   "titre": "Parole de lycéenne : « Sanctionner quelqu’un qui se bat pour ses droits, c’est de l’oppression »",
    "source": "Café pédagogique",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/10/ginette-kolinka-une-grande-voix-de-la-memoire-de-la-shoah-seteint/",
-   "resume": "Ginette Kolinka est décédée à l’âge de 101 ans. Rescapée du camp d’extermination d’Auschwitz-Birkenau, elle avait été déportée en avril 1944, à l’âge de 19 ans, dans le même convoi\n L’article Ginette Kolinka, une grande voix de la mémoire de la Shoah s’éteint est apparu en premier sur Le Café pédagogique ."
+   "url": "https://www.cafepedagogique.net/2026/12/11/parole-de-lyceenne-sanctionner-quelquun-qui-se-bat-pour-ses-droits-cest-de-loppression/",
+   "resume": "« On veut juste se faire écouter »– Des poubelles devant l’entrée, un accès laissé aux collégiens et aux BTS, c’est un décor que connaissent beaucoup de lycéen.nes désormais. A\n L’article Parole de lycéenne : « Sanctionner quelqu’un qui se bat pour ses droits, c’est de l’oppression » est apparu en premier sur Le Café pédagogique ."
   },
   {
-   "uid": "5520474510f158fc",
-   "titre": "Travailler plus pour gagner plus : le cumul des missions est devenu la norme",
+   "uid": "a73c326f914fbb4f",
+   "titre": "À Marseille, l’arrestation d’un lycéen exclu du lycée Montgrand « met le feu aux poudres »",
    "source": "Café pédagogique",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/10/travailler-plus-pour-gagner-plus-le-cumul-des-missions-est-devenu-la-norme/",
-   "resume": "L’obligation réglementaire de service n’est plus, pour l’immense majorité des enseignants, leur temps de travail réel, et le cumul se concentre là où les besoins sont les plus lourds. Selon la\n L’article Travailler plus pour gagner plus : le cumul des missions est devenu la norme est apparu en premier sur Le Café pédagogique ."
+   "url": "https://www.cafepedagogique.net/2026/12/11/a-marseille-larrestation-dun-lyceen-exclu-du-lycee-montgrand-met-le-feu-aux-poudres/",
+   "resume": "« Il semblerait que la direction de notre établissement ait porté plainte pour « acte d’intimidation auprès d’un personnel dépositaire de l’autorité » à la suite du conseil de discipline de cet\n L’article À Marseille, l’arrestation d’un lycéen exclu du lycée Montgrand « met le feu aux poudres » est apparu en premier sur Le Café pédagogique ."
   },
   {
-   "uid": "e24e29dfc0362f82",
-   "titre": "École inclusive : « Le PAS crée un environnement qui, de fait, entraine une collaboration »",
+   "uid": "75686553d42ba8e8",
+   "titre": "Fermetures d’écoles dans le 14e : l’école publique paie seule la baisse démographique",
    "source": "Café pédagogique",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/10/ecole-inclusive-le-pas-cree-un-environnement-qui-de-fait-entraine-une-collaboration/",
-   "resume": "Rachel Jay-Manson et Serge Thomaset observent plusieurs évolutions positives à la suite de la mise en place des pôles d’appui à la scolarité (PAS). Les deux chercheurs, qui travaillent sur\n L’article École inclusive : « Le PAS crée un environnement qui, de fait, entraine une collaboration » est apparu en premier sur Le Café pédagogique ."
+   "url": "https://www.cafepedagogique.net/2026/12/11/fermetures-decoles-dans-le-14e-lecole-publique-paie-seule-la-baisse-demographique/",
+   "resume": "Mardi 8 décembre au soir, familles, syndicats, personnels de l’Éducation nationale et agents de la Ville de Paris étaient réunis devant la mairie du 14e. Ils s’opposent au projet de\n L’article Fermetures d’écoles dans le 14e : l’école publique paie seule la baisse démographique est apparu en premier sur Le Café pédagogique ."
   },
   {
-   "uid": "1b4c943027f7093b",
-   "titre": "Lycée Montgrand à Marseille : quatre conseils de discipline pour l’exemple",
+   "uid": "062ec5261f0405cc",
+   "titre": "L’IA en primaire, la grande oubliée ?",
    "source": "Café pédagogique",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/10/lycee-montgrand-a-marseille-quatre-conseils-de-discipline-pour-lexemple/",
-   "resume": "« Cette décision est irresponsable, elle va à l’encontre de l’apaisement. » Le lycée Montgrand, comme de nombreux lycées marseillais, est soit bloqué soit fermé par l’administration quasiment sans discontinuer depuis la\n L’article Lycée Montgrand à Marseille : quatre conseils de discipline pour l’exemple est apparu en premier sur Le Café pédagogique ."
+   "url": "https://www.cafepedagogique.net/2026/12/11/lia-au-primaire-la-grande-oubliee/",
+   "resume": "Le numérique et l’IA pour tous les âges ? Bruno Devauchelle estime que l’école primaire devient le « parent pauvre du numérique éducatif. Malgré des projets d’équipements massifs (TNE par exemple), la\n L’article L’IA en primaire, la grande oubliée ? est apparu en premier sur Le Café pédagogique ."
   },
   {
-   "uid": "fb70f1088860ced1",
-   "titre": "Les AESH : invisibles malgré leur rôle central dans l’école inclusive",
+   "uid": "02a8f41cc31bb28f",
+   "titre": "École et éducation populaire : faire tomber les murs",
    "source": "Café pédagogique",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/10/les-aesh-invisibles-malgre-leur-role-central-dans-lecole-inclusive/",
-   "resume": "Tout le monde estime que les AESH sont indispensables à l’épanouissement des élèves dans leur scolarité. Il est même admis qu’elles* ne sont, au regard de leur importance, pas assez\n L’article Les AESH : invisibles malgré leur rôle central dans l’école inclusive est apparu en premier sur Le Café pédagogique ."
+   "url": "https://www.cafepedagogique.net/2026/12/11/ecole-et-education-populaire-faire-tomber-les-murs/",
+   "resume": "Comment redonner aux jeunes toute leur place dans les politiques éducatives ? Comment dépasser les cloisonnements entre l’École et l’éducation populaire ? À Romans, des enseignants, des éducateurs et des\n L’article École et éducation populaire : faire tomber les murs est apparu en premier sur Le Café pédagogique ."
   },
   {
-   "uid": "6e8c0edc348cb0e9",
-   "titre": "Droits de l’enfant : le grand impensé de la formation enseignante ?",
+   "uid": "233ec12284193ce5",
+   "titre": "Histoire : Hommage à Ginette Kolinka : ce sourire nous oblige",
    "source": "Café pédagogique",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/10/droits-de-lenfant-le-grand-impense-de-la-formation-enseignante/",
-   "resume": "Comment placer au centre des préoccupations sociétales la Convention Internationale des Droits de l’Enfant ? Quels liens avec l’exercice de l’autorité enseignante, la formation initiale et continue des enseignants, l’amélioration\n L’article Droits de l’enfant : le grand impensé de la formation enseignante ? est apparu en premier sur Le Café pédagogique ."
+   "url": "https://www.cafepedagogique.net/2026/12/11/histoire-hommage-a-ginette-kolinka-ce-sourire-nous-oblige/",
+   "resume": "« Dites que cela fut, que vous m’avez rencontrée. » Le 3 février 2024, Ginette Kolinka, rescapée d’Auschwitz-Birkenau, témoignait devant les élèves de Carole Couderc, professeure d’histoire-géographie à Clichy-sous-Bois, quinze\n L’article Histoire : Hommage à Ginette Kolinka : ce sourire nous oblige est apparu en premier sur Le Café pédagogique ."
   },
   {
-   "uid": "49611e599b0e3b3b",
-   "titre": "Claire Lommé : former, accompagner, sans jamais quitter le terrain",
+   "uid": "3cbd470b3aa11d62",
+   "titre": "Tchat Parcoursup, comment rechercher des formations ?",
    "source": "Café pédagogique",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/10/claire-lomme-former-accompagner-sans-jamais-quitter-le-terrain/",
-   "resume": "« Suis-je amie critique, accompagnatrice, tutrice … ? Et pourtant, la question est légitime et nécessaire : où et comment se placer pour être le plus utile à nos collègues,\n L’article Claire Lommé : former, accompagner, sans jamais quitter le terrain est apparu en premier sur Le Café pédagogique ."
+   "url": "https://www.cafepedagogique.net/2026/12/11/tchat-parcoursup-comment-rechercher-des-formations/",
+   "resume": "La carte des formations Parcoursup 2027 sera accessible à partir du 17 décembre. Comment les élèves peuvent trouver les formations qui correspondent à leur projet, peuvent décrypter les fiches descriptives\n L’article Tchat Parcoursup, comment rechercher des formations ? est apparu en premier sur Le Café pédagogique ."
   },
   {
-   "uid": "0867995b867a1ea5",
-   "titre": "Un grand week-end Espagne au musée du Louvre",
+   "uid": "42278ee47152bfac",
+   "titre": "Ginette Kolinka : la force de la rencontre en classe comme pratique pédagogique",
    "source": "Café pédagogique",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/10/un-grand-week-end-espagne-au-musee-du-louvre/",
-   "resume": "Le Louvre inaugure un nouveau rendez-vous festif et pluridisciplinaire, conçu pour célébrer l’univers de ses grandes expositions en compagnie d’artistes, de créateurs et de personnalités venus de tous horizons. Pour\n L’article Un grand week-end Espagne au musée du Louvre est apparu en premier sur Le Café pédagogique ."
+   "url": "https://www.cafepedagogique.net/2026/12/11/ginette-kolinka-la-force-de-la-rencontre-en-classe-comme-pratique-pedagogique/",
+   "resume": "Les témoins et les survivants s’éteignent. Dans cet hommage à Ginette Kolinka qui est allée à la rencontre de nombreux élèves, Marion Fellrath évoque la force de la rencontre qui\n L’article Ginette Kolinka : la force de la rencontre en classe comme pratique pédagogique est apparu en premier sur Le Café pédagogique ."
   },
   {
-   "uid": "1067d778a4969014",
-   "titre": "Le pari de Yumeshima : quand l’Exposition universelle d’Ōsaka 2025 prépare le terrain au premier casino du Japon",
-   "source": "EchoGéo",
-   "date": "2026-12-09",
-   "auteurs": "Rémi Scoccimarro",
-   "url": "https://journals.openedition.org/echogeo/31735",
-   "resume": "Ce texte propose une analyse géographique et politique de l’Exposition universelle d’Ōsaka 2025, organisée sur l’île artificielle de Yumeshima. Elle est fondamentalement le triple produit d’une opportunité foncière, d’un choix d’urbanisme événementiel et d’un accord politique stratégique. L’événement illustre la transformation d’Ōsaka en ville festive, mais derrière la vitrine internationale et les promesses de relance économique, cet article montre que l’Expo 2025 fait aussi figure de « cheval de Troie ». En effet, l’aménagement coûteux du site vise in fine un objectif controversé, mais fruit de l’alliance des partis conservateurs du Japon au sein d’une coalition de croissance urbaine : la "
+   "uid": "176d4050ac13bd84",
+   "titre": "Un fascinant voyage au cœur du monde minéral au Muséum de Toulouse",
+   "source": "Café pédagogique",
+   "date": "2026-12-11",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/11/un-fascinant-voyage-au-coeur-du-monde-mineral-au-museum-de-toulouse/",
+   "resume": "Entre émerveillement, voyage dans le temps et questionnement sur notre avenir, l’exposition « Minéraux, bien plus que des cailloux » révèle, jusqu’au 4 juillet 2027, toute la richesse et complexité\n L’article Un fascinant voyage au cœur du monde minéral au Muséum de Toulouse est apparu en premier sur Le Café pédagogique ."
   },
   {
-   "uid": "0ec74644c074fad7",
-   "titre": "Rencontres Jeunes Chercheur·euses en Sciences du Langage de l'ED 661",
+   "uid": "3097d004bf6b0b05",
+   "titre": "Lille : sur les traces de William Turner et des artistes du Grand Tour",
+   "source": "Café pédagogique",
+   "date": "2026-12-11",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/11/lille-sur-les-traces-de-william-turner-et-des-artistes-du-grand-tour/",
+   "resume": "Comment le voyage a-t-il révolutionné l’art du paysage ? Jusqu’au 22 mars 2027, le Palais des Beaux-Arts de Lille invite à découvrir l’exposition « Voyage à l’anglaise. William Turner et\n L’article Lille : sur les traces de William Turner et des artistes du Grand Tour est apparu en premier sur Le Café pédagogique ."
+  },
+  {
+   "uid": "fe505de2b84b2d35",
+   "titre": "Que faire de la notion d'événement en didactique du poème ?",
    "source": "HAL",
-   "date": "2026-12-09",
-   "auteurs": "Suyuan Dong, Anaïs Michel, Maelenn Talvat, Haohan Zhang",
-   "url": "https://hal.science/hal-05902253v1",
-   "resume": "Les Rencontres Jeunes Chercheur·euses (RJC) sont initiées en 1998 par l'École Doctorale 661 (anciennement ED 622) en Sciences du Langage de l'Université Sorbonne Nouvelle (Paris 3). Elles offrent l'opportunité aux jeunes chercheurs et chercheuses inscrit·es en Doctorat ou en Master Recherche de présenter leurs travaux sous forme de communication orale et de présentation des posters. La 29e édition met à l'honneur toutes les études sur les langues et les sciences du langage. L'objectif de ces Rencontres est de : - stimuler le dialogue académique autour des concepts et pratiques en Sciences du Langage ; - inviter à une réflexion pluridisciplinaire ; - encourager des contributions basées sur de"
+   "date": "2026-12-10",
+   "auteurs": "Victor Martinez",
+   "url": "https://lilloa.hal.science/hal-05901001v1",
+   "resume": "Cette étude interroge les implications de la notion d’événement pour la didactique de la poésie, à partir d’une réflexion sur les rapports entre langage et existence. S’appuyant notamment sur la phénoménologie d’Henri Maldiney et de Maurice Merleau-Ponty, sur la pensée de François Jullien et sur les écrits d’André du Bouchet, elle envisage le poème comme un événement susceptible de renouveler les relations entre le sujet, la langue et le monde. L’examen des notions d’étonnement, de transformation silencieuse et de tonalité fondamentale permet de préciser les conditions de cette expérience. L’étude analyse ensuite les possibilités et les limites d’une transposition didactique de ces conceptio"
   },
   {
-   "uid": "7263c476eb0a0a95",
-   "titre": "(Im)moral Grammars: The Politics of Affect in French Ladies’ Grammar Books (1785-1808)",
+   "uid": "672af5951c2b6e27",
+   "titre": "Penser les gestes de l’écriture avec les IA génératives",
    "source": "HAL",
-   "date": "2026-12-09",
-   "auteurs": "Anaïs Michel",
-   "url": "https://hal.science/hal-05902099v1",
-   "resume": "In 1785, a French abbé living in Geneva, Louis Barthélémy, decided to publish a Grammaire des dames (Ladies' Grammar). In 1788, he revisited his grammatical project aimed at ladies by publishing La Cantatrice grammairienne (The Singer Grammarian). In his Grammaire, he claimed to facilitate learning through light poetry. It was a great success, going through six editions up to 1808. As for La Cantatrice, to my knowledge, it appeared to be a relative editorial failure, without any reprint. The recipe seems similar nonetheless: grammar and poems to teach it to an audience of \"ladies\". Broadly speaking, the same cake, but with altered proportions: in La Cantatrice, the songs take up entire pages"
-  },
-  {
-   "uid": "0c15a5d00a361150",
-   "titre": "Des “dames” dans les grammaires (XVIIe-XVIIIe siècle) : genre, pouvoir et institution dans les discours grammaticaux",
-   "source": "HAL",
-   "date": "2026-12-09",
-   "auteurs": "Anaïs Michel",
-   "url": "https://hal.science/hal-05902066v1",
-   "resume": "Des ouvrages de grammaire sont de plus en plus nombreux à être publiés en France aux XVIIe et XVIIIe siècles. Ces ouvrages jouent un rôle clé dans ce que Balibar appelle en 1985 “l’institution du français”, c’est-à-dire l’élaboration d’une pratique spéciale, constitutive d’un système juridique, diplomatique, d’enseignement et de légitimation de l’art littéraire. Les discours grammaticaux sont donc politiquement chargés : la présence de références à des figures féminines n’est pas anodine. Pourquoi et comment ces pratiques “d’institution de la langue” produisent-elle du genre, en tant que rapport de pouvoir et phénomène de catégorisation sexuelle ? Quelles en sont les implications politiques "
-  },
-  {
-   "uid": "c61dfeb656f44399",
-   "titre": "Genrer le savoir grammatical",
-   "source": "HAL",
-   "date": "2026-12-09",
-   "auteurs": "Anaïs Michel",
-   "url": "https://hal.science/hal-05902023v1",
-   "resume": "En 1785, Louis Barthélémy, un abbé de Grenoble, publie une grammaire chez un imprimeur de Genève. Il choisit de l’intituler “Grammaire des dames ou Nouveau Traité d’Orthographe françoise”, et le livre se fera ainsi éditer six fois, le plus souvent en France. Barthélémy n’est cependant pas le seul à concevoir une grammaire destinée aux dames. À la charnière des XVIIIe et XIXe siècles, on assiste à une intensification de publication de “grammaires des dames”, ou “grammaires à l’usage des dames”. Pourquoi un auteur de grammaire fait-il appel à cette figure de la “dame” ? À qui s’adresse-t-il ? Comment cette figure est-elle construite comme une entité collective dans un livre de grammaire ? Et q"
-  },
-  {
-   "uid": "52bb219291a4a33f",
-   "titre": "Des poèmes dans les grammaires à l'usage des dames",
-   "source": "HAL",
-   "date": "2026-12-09",
-   "auteurs": "Anaïs Michel",
-   "url": "https://hal.science/hal-05901971v1",
-   "resume": "Pourquoi destinerait-on une grammaire spécifiquement aux dames ? Quelles seraient les spécificités d’un tel ouvrage ? Présentes à la fin du 18ème et au début du 19ème siècle en France, les grammaires des dames ont assez peu de spécificités liés au sexe du public auquel elles s’adressent dans leur titre. Cependant, parmi celles qui ont le plus de succès, on dégage un point commun : l’utilisation de vers galants, voire de chansons, dans les exemples ou l’énonciation des règles. Il y a-t-il une spécificité de ces vers, qui rendrait genré leur usage dans la grammaire ? Cette communication interroge deux ouvrages à succès : La Grammaire des dames (1785) et La Cantatrice grammairienne (1788), publ"
-  },
-  {
-   "uid": "7b035414a76a245b",
-   "titre": "Anthropologie et narratologie croisées : à propos des héros de conte folklorique",
-   "source": "HAL",
-   "date": "2026-12-09",
-   "auteurs": "Daniel Aranda",
-   "url": "https://hal.science/hal-01202484v1",
-   "resume": "La diversité des contes folkloriques merveilleux n'est pas un obstacle à une description morphogénétique de leurs héros. Considérés en masse, ces récits offrent en effet le spectacle d'une lente révolution narrative et axiologique des protagonistes. Ceux-ci passent sans solution de continuité du type du héros monstrueux à celui du héros-victime, avec des solutions intermédiaires comme celle d'un protagoniste à monstruosité réversible ou à culpabilité atténuée. En parallèle l'histoire mute progressivement. Les versions les plus archaïques rapportent la coercition victorieuse qu'une communauté exerce sur un être malfaisant, et à l'autre extrémité les plus modernes racontent comment une victime"
-  },
-  {
-   "uid": "ff8bef58ebd0ebf7",
-   "titre": "The affordances of learning technologies in schools: Furthering the discourse",
-   "source": "OpenAlex",
-   "date": "2026-12-09",
-   "auteurs": "",
-   "url": "https://doi.org/10.4102/aosis.2026.bk575",
-   "resume": "The affordances of learning technologies in schools offer a timely exploration of the transformative role of digital technologies in contemporary secondary school education across diverse subject areas within the South African National Curriculum Statement. Drawing on classroom-based research, the chapters examine a range of technologies, including coding and robotics, digital paraphrasing platforms, projectors, computing devices, artificial intelligence (AI) tools, gamification and geographic information systems (GIS), highlighting their potential to enhance teaching and learning when integrated purposefully into pedagogical practice. Across disciplines, a recurring finding is that technolo"
-  },
-  {
-   "uid": "297e12a59c89fabe",
-   "titre": "Quels mondes durables dans nos assiettes ?",
-   "source": "Éduveille",
-   "date": "2026-12-09",
-   "auteurs": "Marie Gaussel",
-   "url": "https://eduveille.hypotheses.org/24662",
-   "resume": "Créé en juillet 2026, l'Institut des Mondes Durables de l'ENS de Lyon a pour mission de stimuler l'écosystème de la recherche, de la formation et de l'administration de l'École autour des enjeux de la transition socioécologique."
+   "date": "2026-12-10",
+   "auteurs": "AMarie Petitjean",
+   "url": "https://shs.hal.science/halshs-05903906v1",
+   "resume": "Conférence pour le séminaire national annuel des IAN de lettres (Interlocuteurs Académiques pour le Numérique), intitulé « Évaluer et différencier avec l’IA en Lettres »."
   }
  ]
 }
