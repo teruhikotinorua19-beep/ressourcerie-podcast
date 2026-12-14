@@ -1,5 +1,40 @@
 [
  {
+  "fichier": "veille-2026-12-14.mp3",
+  "date": "2026-12-14",
+  "pubdate": "Mon, 14 Dec 2026 06:09:20 -1000",
+  "titre": "Veille du 14 décembre",
+  "description": "3 article(s) retenu(s) pour la classe.",
+  "duree": "00:03:16",
+  "taille": 1175904,
+  "items": [
+   {
+    "uid": "de2aec26be67bdc2",
+    "titre": "Droits de l’enfant : une Convention trop souvent oubliée",
+    "url": "https://www.cafepedagogique.net/2026/12/14/droits-de-lenfant-une-convention-trop-souvent-oubliee/",
+    "source": "Café pédagogique",
+    "score": 72,
+    "raison": "La Convention internationale des droits de l'enfant comme boussole des politiques éducatives : un appui direct pour les séquences d'EMC sur les droits et les libertés, de la sixième à la première."
+   },
+   {
+    "uid": "7db940950fbc0f9f",
+    "titre": "Strasbourg : l’affaire du collier de Marie-Antoinette s’expose",
+    "url": "https://www.cafepedagogique.net/2026/12/14/strasbourg-laffaire-du-collier-de-marie-antoinette-sexpose/",
+    "source": "Café pédagogique",
+    "score": 63,
+    "raison": "Exposition sur l'affaire du collier de la reine en mille sept cent quatre-vingt-cinq : un document de contexte pour la fin de l'Ancien Régime et les Lumières en seconde, et la Révolution en première."
+   },
+   {
+    "uid": "f1cbbc919858fa34",
+    "titre": "Emancipations lycéennes avec Simone de Beauvoir",
+    "url": "https://www.cafepedagogique.net/2026/12/14/emancipations-lyceennes-avec-simone-de-beauvoir/",
+    "source": "Café pédagogique",
+    "score": 56,
+    "raison": "Sujet de débat sur l'émancipation avec Simone de Beauvoir, à adapter en EMC au lycée autour des libertés et de l'engagement."
+   }
+  ]
+ },
+ {
   "fichier": "veille-2026-12-13.mp3",
   "date": "2026-12-13",
   "pubdate": "Sun, 13 Dec 2026 06:09:12 -1000",
@@ -534,49 +569,6 @@
     "source": "HAL",
     "score": 58,
     "raison": "Une étude sur l'écart entre le contrat didactique espéré et celui qui existe vraiment en classe de géographie, utile pour réfléchir à ta façon de conduire une séquence par compétences, de la sixième à la première."
-   }
-  ]
- },
- {
-  "fichier": "veille-2026-11-29.mp3",
-  "date": "2026-11-29",
-  "pubdate": "Sun, 29 Nov 2026 06:09:29 -1000",
-  "titre": "Veille du 29 novembre — rappel",
-  "description": "Rappel : 4 article(s) déjà présentés.",
-  "duree": "00:01:32",
-  "taille": 551664,
-  "items": [
-   {
-    "uid": "e044a205cb9e6dc0",
-    "titre": "Conférence à l'Académie des sciences d'outre-mer « Le rāhui : institution historique, sociale et politique à forte valeur socio-écologique contemporaine »",
-    "url": "https://hal.science/hal-05835798v1",
-    "source": "HAL",
-    "score": 88,
-    "raison": "Le rāhui, mise en jachère traditionnelle des terres et des mers réhabilitée en Polynésie, nourrit un cas d'étude local sur les littoraux, les ressources et l'EMC en sixième et en seconde."
-   },
-   {
-    "uid": "67720f7f3b60623b",
-    "titre": "Un organisme transnational pour une bombe française : le Centre d’expérimentation du Pacifique et ses fournisseurs étrangers au temps des essais nucléaires atmosphériques (1962-1974)",
-    "url": "https://hal.science/hal-05871572v1",
-    "source": "HAL",
-    "score": 88,
-    "raison": "Étude d'archives sur le Centre d'expérimentation du Pacifique et ses fournisseurs américains et britanniques, utile en première pour la puissance et la diplomatie, et pour contextualiser les essais nucléaires en Polynésie avec les élèves."
-   },
-   {
-    "uid": "ab060a5a2ba3c1f6",
-    "titre": "Il y a 70 ans, le fiasco franco-britannique de Suez : une leçon pour Washington face à l’Iran",
-    "url": "https://theconversation.com/il-y-a-70-ans-le-fiasco-franco-britannique-de-suez-une-lecon-pour-washington-face-a-liran-295809",
-    "source": "The Conversation — Histoire",
-    "score": 82,
-    "raison": "Suez en mille neuf cent cinquante-six sert de cas d'étude pour la décolonisation et la guerre froide en première, avec un parallèle d'actualité avec l'Iran pour travailler l'esprit critique."
-   },
-   {
-    "uid": "4c2076a64a581aa2",
-    "titre": "D’épice, d’or et de sang : produits et espaces de la traite coloniale esclavagiste (XVIIe-XIXe s.)",
-    "url": "https://www.clionautes.org/depice-dor-et-de-sang-produits-et-espaces-de-la-traite-coloniale-esclavagiste-xviie-xixe-s.html",
-    "source": "Les Clionautes",
-    "score": 82,
-    "raison": "Une table ronde qui dépasse le commerce triangulaire pour étudier les produits et les espaces de la traite coloniale, utile en seconde (ouverture atlantique) et en première (colonisation)."
    }
   ]
  }
