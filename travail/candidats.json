@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-14T05:42+00:00",
+ "genere": "2026-12-15T12:02+00:00",
  "profil": {
   "missions": "Professeur d'histoire-géographie et EMC en Polynésie française, au collège et au lycée. Classes cette année : 6e, 2nde, 1re générale. Programmes concernés — 6e : premiers États et premières écritures, mondes grec et romain, naissance des monothéismes ; habiter une métropole, des espaces à fortes contraintes, le littoral, le monde habité. 2nde : Méditerranée antique et médiévale, ouverture atlantique, Renaissance et Réforme, État moderne, Lumières et révolutions ; sociétés et environnements (risques, ressources, eau), territoires dans la mondialisation, mobilités, Afrique australe. 1re générale : Europe face aux révolutions, nation, industrialisation, IIIe République, colonisation, Première Guerre mondiale ; métropolisation, espaces productifs, espaces ruraux, Chine. EMC : libertés, droit, laïcité, citoyenneté, engagement. Suit aussi le numérique éducatif (IA générative, RGPD scolaire, ENT, PIX).",
   "criteres": "À VALORISER : documents directement exploitables en classe à ces niveaux (études de cas, cartes, croquis, données chiffrées récentes, sources historiques, articles de synthèse scientifique fiables) ; actualité scientifique en histoire et en géographie qui renouvelle un chapitre du programme ; didactique de l'histoire-géographie et de l'EMC ; tout ce qui concerne le Pacifique, l'Océanie et la Polynésie (histoire, risques, ressources, littoraux, insularité) ; usages pédagogiques de l'IA et du numérique en classe d'histoire-géographie. À ÉCARTER : actualité syndicale, carrière, gestion administrative ; recherche trop pointue pour être transposée au collège ou au lycée ; actualité politique sans lien avec un chapitre ou avec l'EMC ; enseignement supérieur sans transfert possible ; premier degré, sauf transfert direct vers la 6e ; sujets techniques sans usage pédagogique.",
@@ -8,130 +8,211 @@
  },
  "items": [
   {
-   "uid": "7eecca88b1f91c48",
-   "titre": "Epinay-sur-Seine (93) : au lycée Feyder, « pas de retour à la normale »",
+   "uid": "420634dda1c3f00d",
+   "titre": "L’École selon David Lisnard : l’égalité à l’épreuve du libéralisme",
    "source": "Café pédagogique",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/14/epinay-sur-seine-93-au-lycee-feyder-pas-de-retour-a-la-normale/",
-   "resume": "« Il est essentiel d’affirmer que nous voyons le lycée et l’éducation de manière plus générale, comme émancipatrice et incompatible avec une politique sécuritaire, répressive et discrétionnaire ». Blocus depuis\n L’article Epinay-sur-Seine (93) : au lycée Feyder, « pas de retour à la normale » est apparu en premier sur Le Café pédagogique ."
+   "url": "https://www.cafepedagogique.net/2026/12/15/lecole-selon-david-lisnard-le-libre-choix-au-risque-de-la-segregation/",
+   "resume": "Tapis rouge pour les inégalités et la ségrégation ? Durant son premier meeting, comme dans nombre de ses interventions, le maire de Cannes et candidat à l’élection présidentielle, David Lisnard\n L’article L’École selon David Lisnard : l’égalité à l’épreuve du libéralisme est apparu en premier sur Le Café pédagogique ."
   },
   {
-   "uid": "6eb5b76fad3d445e",
-   "titre": "Élections professionnelles : la FSU en tête, suivie de l’UNSA",
+   "uid": "970bc82dd2bd3b28",
+   "titre": "De Madelin à Lisnard : l’éternel retour de l’école à la carte",
    "source": "Café pédagogique",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/14/elections-professionnelles-la-fsu-en-tete-suivie-de-lunsa/",
-   "resume": "Que retenir des élections professionnelles qui se sont déroulées du 3 au 10 décembre ? Avec 41,78 % de participation (+2 points), elles reconduisent la FSU en tête au CSA\n L’article Élections professionnelles : la FSU en tête, suivie de l’UNSA est apparu en premier sur Le Café pédagogique ."
+   "url": "https://www.cafepedagogique.net/2026/12/15/de-madelin-a-lisnard-leternel-retour-de-lecole-a-la-carte/",
+   "resume": "Suppression de la carte scolaire, libre choix des familles, mise en concurrence des établissements : le programme éducatif de David Lisnard a comme un air de déjà-vu. Dès 1984, Alain\n L’article De Madelin à Lisnard : l’éternel retour de l’école à la carte est apparu en premier sur Le Café pédagogique ."
   },
   {
-   "uid": "c2d1f35642de9bfe",
-   "titre": "Inclusion scolaire : à force d’individualiser, oublie-t-on d’enseigner ?",
+   "uid": "f350945eccefe304",
+   "titre": "Dette curriculaire : les savoirs oubliés ont un coût",
    "source": "Café pédagogique",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/14/inclusion-scolaire-a-force-dindividualiser-oublie-t-on-denseigner/",
-   "resume": "L’école inclusive serait-elle en train de connaître un retour de bâton ? Alors que l’ambition d’accueillir tous les élèves s’est progressivement imposée dans les politiques éducatives, les critiques se multiplient,\n L’article Inclusion scolaire : à force d’individualiser, oublie-t-on d’enseigner ? est apparu en premier sur Le Café pédagogique ."
+   "url": "https://www.cafepedagogique.net/2026/12/15/dette-curriculaire-les-savoirs-oublies-ont-un-cout/",
+   "resume": "Les technologies évoluent vite. Les apprentissages se construisent lentement. De la calculatrice à l’intelligence artificielle, comment introduire de nouveaux outils sans fragiliser les savoirs fondamentaux ? Nawal Madjoudj, professeure de\n L’article Dette curriculaire : les savoirs oubliés ont un coût est apparu en premier sur Le Café pédagogique ."
   },
   {
-   "uid": "de2aec26be67bdc2",
-   "titre": "Droits de l’enfant : une Convention trop souvent oubliée",
+   "uid": "f49e29bc8c5894b5",
+   "titre": "Quand le privé s’invite dans l’École publique au nom du bien-être des jeunes",
    "source": "Café pédagogique",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/14/droits-de-lenfant-une-convention-trop-souvent-oubliee/",
-   "resume": "Et si les droits de l’enfant devenaient une boussole pour les politiques éducatives ? Encore trop méconnue, la Convention internationale des droits de l’enfant peine à trouver sa place dans\n L’article Droits de l’enfant : une Convention trop souvent oubliée est apparu en premier sur Le Café pédagogique ."
+   "url": "https://www.cafepedagogique.net/2026/12/15/perm-activ-quand-le-prive-sinvite-dans-lecole-publique-au-nom-du-bien-etre-des-jeunes/",
+   "resume": "« Sous couvert d’innovation, d’agilité et d’empowerment, l’arrivée d’actions privées dans l’Éducation nationale entérine le désengagement financier et structurel de l’État, accélérant la substitution du droit universel au service public ». Présenté\n L’article Quand le privé s’invite dans l’École publique au nom du bien-être des jeunes est apparu en premier sur Le Café pédagogique ."
   },
   {
-   "uid": "41b559cdf9117ae7",
-   "titre": "Carole Merle : la classe est un théâtre",
+   "uid": "e57bc8aa47396aa1",
+   "titre": "Laïcité et mixité sociale : l’École publique doit redevenir la priorité",
    "source": "Café pédagogique",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/14/carole-merle-la-classe-est-un-theatre/",
-   "resume": "En classe, ne faudrait-il pas dire le théâtre plus encore que de le lire ? Déployer une expérience de l’œuvre qui soit bien plus orale et plus vivante que d’ordinaire,\n L’article Carole Merle : la classe est un théâtre est apparu en premier sur Le Café pédagogique ."
+   "url": "https://www.cafepedagogique.net/2026/12/15/laicite-et-mixite-sociale-lecole-publique-doit-redevenir-la-priorite/",
+   "resume": "Comment tenir la promesse républicaine d’une École émancipatrice alors que les inégalités scolaires se creusent ? Dans cette tribune, Marie-Laure Tirelle, déléguée Laïcité du SE-Unsa, appelle à faire de l’École\n L’article Laïcité et mixité sociale : l’École publique doit redevenir la priorité est apparu en premier sur Le Café pédagogique ."
   },
   {
-   "uid": "f1cbbc919858fa34",
-   "titre": "Emancipations lycéennes avec Simone de Beauvoir",
+   "uid": "455119423e7c0a02",
+   "titre": "SVT : faire parler les données sismiques par Anne Florimond",
    "source": "Café pédagogique",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/14/emancipations-lyceennes-avec-simone-de-beauvoir/",
-   "resume": "« L’exemple de l’émancipation de Simone de Beauvoir parle-t-il encore aux générations contemporaines ? » Sujet de débat proposé par Olivier Thircuir, enseignant au lycée Hélène-Boucher à Paris, qui partage des ressources\n L’article Emancipations lycéennes avec Simone de Beauvoir est apparu en premier sur Le Café pédagogique ."
+   "url": "https://www.cafepedagogique.net/2026/12/15/svt-faire-parler-les-donnees-sismiques-par-anne-florimond/",
+   "resume": "Comment faire découvrir les zones de subduction aux lycéens ? En première spécialité SVT, cette séquence pédagogique invite les élèves à confronter le modèle sismique PREM à des données scientifiques\n L’article SVT : faire parler les données sismiques par Anne Florimond est apparu en premier sur Le Café pédagogique ."
   },
   {
-   "uid": "d716c8d49ad0be50",
-   "titre": "Lire au lycée à l’heure de l’IA",
+   "uid": "b84d3df2f7c14b0e",
+   "titre": "Maths : un exerciseur interactif l’arithmétique en 4e",
    "source": "Café pédagogique",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/14/lire-au-lycee-a-lheure-de-lia/",
-   "resume": "L’Intelligence Artificielle Générative peut-elle favoriser l’engagement dans la lecture et l’appropriation d’une œuvre littéraire ? Professeure documentaliste au lycée Giraux Sannier de Saint-Martin-Boulogne, Mélanie Serret partage en ce sens un\n L’article Lire au lycée à l’heure de l’IA est apparu en premier sur Le Café pédagogique ."
+   "url": "https://www.cafepedagogique.net/2026/12/15/maths-un-exerciseur-interactif-larithmetique-en-4e/",
+   "resume": "Le site Mathix propose un exerciseur interactif destiné aux élèves de 4e. Six ateliers permettent de travailler les multiples, les diviseurs, la décomposition en facteurs premiers, le PGCD et le\n L’article Maths : un exerciseur interactif l’arithmétique en 4e est apparu en premier sur Le Café pédagogique ."
   },
   {
-   "uid": "56ca086b322e218a",
-   "titre": "Sciences et société : cinq soirées pour éveiller les esprits",
+   "uid": "093eefb460495507",
+   "titre": "Concours général du collège : un sujet zéro consacré à la myopie",
    "source": "Café pédagogique",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/14/sciences-et-societe-cinq-soirees-pour-eveiller-les-esprits/",
-   "resume": "Cinq soirs, cinq films, cinq débats : avec le Festival Ciné Science 2026, l’Université Paris Cité vous invite, du 14 au 18 décembre, à une réflexion collective sur les défis\n L’article Sciences et société : cinq soirées pour éveiller les esprits est apparu en premier sur Le Café pédagogique ."
+   "url": "https://www.cafepedagogique.net/2026/12/15/concours-general-du-college-un-sujet-zero-consacre-a-la-myopie/",
+   "resume": "A quoi va ressembler le concours général du collège ? Le sujet zéro pour l’épreuve de mathématiques et sciences (SVT et physique-chimie) porte sur la myopie. Deux heures trente et\n L’article Concours général du collège : un sujet zéro consacré à la myopie est apparu en premier sur Le Café pédagogique ."
   },
   {
-   "uid": "7db940950fbc0f9f",
-   "titre": "Strasbourg : l’affaire du collier de Marie-Antoinette s’expose",
+   "uid": "2d0148dc4e5d3791",
+   "titre": "Balzac, le vin et les ambitions sociales",
    "source": "Café pédagogique",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/14/strasbourg-laffaire-du-collier-de-marie-antoinette-sexpose/",
-   "resume": "Le Musée des Arts décoratifs de Strasbourg et le Musée des Archives nationales à Paris s’associent pour consacrer une première exposition à l’affaire du collier de la reine. En 1785,\n L’article Strasbourg : l’affaire du collier de Marie-Antoinette s’expose est apparu en premier sur Le Café pédagogique ."
+   "url": "https://www.cafepedagogique.net/2026/12/15/balzac-le-vin-et-les-ambitions-sociales/",
+   "resume": "Dans La Comédie humaine, Balzac accorde une place importante au vin, qui révèle les goûts, le statut social et les caractères de ses personnages : il raconte une époque, dévoile\n L’article Balzac, le vin et les ambitions sociales est apparu en premier sur Le Café pédagogique ."
   },
   {
-   "uid": "d76727c7f59ac9d5",
-   "titre": "Une directrice d’école menacée de mort pour une chanson de Noël",
+   "uid": "e4d437edac9e3f0c",
+   "titre": "42 films gratuits pour éduquer, débattre et s’émanciper",
    "source": "Café pédagogique",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/14/une-directrice-decole-menacee-de-mort-pour-une-chanson-de-noel/",
-   "resume": "Une chanson de 2015 d’Aldebert au cœur d’une polémique. À Rivesaltes, dans les Pyrénées-Orientales, la directrice de l’école Jean-Zay a reçu des menaces de mort. En cause : le choix\n L’article Une directrice d’école menacée de mort pour une chanson de Noël est apparu en premier sur Le Café pédagogique ."
+   "url": "https://www.cafepedagogique.net/2026/12/15/42-films-gratuits-pour-eduquer-debattre-et-semanciper/",
+   "resume": "La 22e édition du Festival International du Film d’Éducation organisée par les CEMÉA vient de se terminer à Evreux mais le festival se poursuit gratuitement en ligne en décembre et\n L’article 42 films gratuits pour éduquer, débattre et s’émanciper est apparu en premier sur Le Café pédagogique ."
   },
   {
-   "uid": "b99d14c639d2ed39",
-   "titre": "Faire alliance pour le bien-être de l’enfant : Marseille récompensée à Educatech Expo 2026",
+   "uid": "2dd4dc2cf9d3b8eb",
+   "titre": "Numérique éducatif : l’AFINEF et Campus Numeria s’allient pour rapprocher innovation et pédagogie",
    "source": "Ludomag",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
+   "auteurs": "redaction",
+   "url": "https://www.ludomag.com/2026/12/15/numerique-educatif-lafinef-et-campus-numeria-sallient-pour-rapprocher-innovation-et-pedagogie/?utm_source=rss&utm_medium=rss&utm_campaign=numerique-educatif-lafinef-et-campus-numeria-sallient-pour-rapprocher-innovation-et-pedagogie",
+   "resume": "Le lundi 14 décembre 2026, l’AFINEF et Campus Numeria ont officialisé la signature d’une convention de partenariat au sein du Campus Numeria, dans le parc du Futuroscope.\nL’article Numérique éducatif : l’AFINEF et Campus Numeria s’allient pour rapprocher innovation et pédagogie est apparu en premier sur Ludomag ."
+  },
+  {
+   "uid": "a2a54b435282954b",
+   "titre": "Les Explorateurs du numérique : 28 missions pour développer les compétences numériques dès le primaire",
+   "source": "Ludomag",
+   "date": "2026-12-15",
    "auteurs": "Aurélie Julien",
-   "url": "https://www.ludomag.com/2026/12/14/faire-alliance-pour-le-bien-etre-de-lenfant-marseille-recompensee-a-educatech-expo-2026/?utm_source=rss&utm_medium=rss&utm_campaign=faire-alliance-pour-le-bien-etre-de-lenfant-marseille-recompensee-a-educatech-expo-2026",
-   "resume": "À l’occasion du salon Educatech Expo, à Paris Porte de Versailles, la Ville de Marseille, l’académie d’Aix-Marseille et Lili.cool ont reçu le Prix de l’alliance éducative décerné par l’AFINEF pour leur projet « Faire alliance pour le climat éducatif ».\nL’article Faire alliance pour le bien-être de l’enfant : Marseille récompensée à Educatech Expo 2026 est apparu en premier sur Ludomag ."
+   "url": "https://www.ludomag.com/2026/12/15/les-explorateurs-du-numerique-28-missions-pour-developper-les-competences-numeriques-des-le-primaire/?utm_source=rss&utm_medium=rss&utm_campaign=les-explorateurs-du-numerique-28-missions-pour-developper-les-competences-numeriques-des-le-primaire",
+   "resume": "Comment enseigner les compétences numériques à l’école primaire lorsque l’on manque de ressources, de formation ou que l’on ne se sent pas suffisamment à l’aise avec ces apprentissages ? Charlotte Van Herpe et Vanessa Cacciatore ont imaginé « Les Explorateurs du numérique », une collection pédagogique clé en main qui associe bande dessinée, missions, défis et activités pratiques.\nL’article Les Explorateurs du numérique : 28 missions pour développer les compétences numériques dès le primaire est apparu en premier sur Ludomag ."
   },
   {
-   "uid": "87ee8635a1032802",
-   "titre": "Dépatriarcaliser l'enseignement de l’histoire de la pensée économique et en faire un espace génératif",
-   "source": "HAL",
-   "date": "2026-12-13",
-   "auteurs": "Muriel Gilardone",
-   "url": "https://shs.hal.science/halshs-05907218v1",
-   "resume": "Dans cette communication, je présenterai la façon dont j’ai entrepris de voir l’enseignement de l’histoire de la pensée économique (HPE) comme un terrain de recherche participative à la fois sur les modalités de transmission opérantes mais aussi sur les enjeux de cette transmission. La didactique de l’économie n’est pas un sujet très investi en recherche, sauf par les économistes féministes (e.g., Penny Light, Bondy & Nicholas 2015) ou au sein de l’AFEP qui propose depuis deux ans des sessions « enseigner l’économie autrement » lors de son congrès annuel. Pourtant, étant donné les difficultés de maintenir les cours d’HPE dans les formations en économie tout en en faisant autre chose que de l"
+   "uid": "8c84dd5b5642b7d6",
+   "titre": "Rapport social unique",
+   "source": "CNIL",
+   "date": "2026-12-15",
+   "auteurs": "CNIL",
+   "url": "https://www.cnil.fr/fr/rapport-social-unique",
+   "resume": "Le rapport social unique (RSU) rassemble les données essentielles sur l’emploi, la formation, les rémunérations et l’égalité professionnelle au sein de la CNIL."
   },
   {
-   "uid": "2623441deddd8782",
-   "titre": "Le rire et son rôle pédagogique",
+   "uid": "2fbe8533a2c5bb6a",
+   "titre": "(dir. avec Louis Lagarde) Vapeurs coloniales. Une histoire de l'alcool dans l'Océanie sous influence française, Editions de la MSH-Pacifique/PUNC, Papeete, 2025, 309 p.",
    "source": "HAL",
-   "date": "2026-12-13",
-   "auteurs": "Corinne François-Denève",
-   "url": "https://hal.science/hal-05907005v1",
+   "date": "2026-12-14",
+   "auteurs": "Gwénael Murphy, Louis Lagarde",
+   "url": "https://hal.science/hal-05908077v1",
    "resume": ""
   },
   {
-   "uid": "b88702560473b916",
-   "titre": "Les défis éthiques de l'intelligence artificielle au musée : le management au centre de l'expérience du visiteur",
+   "uid": "97ee178462a6315a",
+   "titre": "Littératie critique de l’IA et enseignement-apprentissage des langues. Vers des usages critiques de l’IA générative pour renforcer son autonomie d’usager et ses compétences en langues",
    "source": "HAL",
-   "date": "2026-12-13",
-   "auteurs": "Corinne Baujard",
-   "url": "https://hal.science/hal-05907048v1",
-   "resume": ""
+   "date": "2026-12-14",
+   "auteurs": "Christian Ollivier",
+   "url": "https://hal.science/hal-05908553v1",
+   "resume": "Le développement d’outils et ressources numériques, notamment de l’intelligence artificielle générative, incite à repenser la notion de compétence en langues et à réfléchir à l’utilisation de ces technologies pour aider les apprenants à mieux apprendre le français et à devenir des usagers compétents et autonomes de cette langue. Après avoir défini diverses finalités de l’utilisation de l’IA générative pour promouvoir l’autonomie et développer une compétence d’action en langues ainsi que des compétences langagières et plurilingues, quelques pistes concrètes pour un usage critique de l’IA générative dans le cadre de l’enseignement-apprentissage des langues ont été proposées. Ces pistes ont ens"
+  },
+  {
+   "uid": "4f05f64d3374c612",
+   "titre": "Intelligence artificielle en odontologie : enquête sur les perceptions, attitudes et implications des étudiants",
+   "source": "HAL",
+   "date": "2026-12-14",
+   "auteurs": "Valentine Ou",
+   "url": "https://dumas.ccsd.cnrs.fr/dumas-05908516v1",
+   "resume": "L’intelligence artificielle (IA) connaît un développement rapide dans le domaine de la santé et suscite un intérêt croissant en odontologie, notamment pour le diagnostic, la planification thérapeutique et l’enseignement. L’objectif de ce travail était d’évaluer les perceptions, attitudes et implications des étudiants en chirurgie dentaire vis-à-vis de l’IA, ainsi que d’analyser son intégration dans la formation dentaire. Cette étude repose sur une analyse comparative de quatre enquêtes internationales complétée par une étude observationnelle réalisée auprès des étudiants de l’école de médecine dentaire de Marseille à l’aide d’un questionnaire standardisé. Les résultats montrent un consensus "
+  },
+  {
+   "uid": "2cf931b35e0f2219",
+   "titre": "AN ANALYSIS OF SCHOOL AND PRESCHOOL EDUCATION IN THE POST-INDEPENDENCE YEARS",
+   "source": "OpenAlex",
+   "date": "2026-12-14",
+   "auteurs": "Husanova Madina",
+   "url": "https://doi.org/10.5281/zenodo.25200678",
+   "resume": "This article analyzes the state, reforms, and development processes of the school and preschool education system in the Republic of Uzbekistan during the first decade following the attainment of independence (1991–2000). After the declaration of independence in 1991, it became necessary to decouple the country’s education system from its Soviet legacy and align it with national values, cultural traditions, and modern requirements. As the legal foundation for this process, the Law \"On Education\" was adopted on July 2, 1992. This law defined the education system as a unified structure—encompassing preschool, general secondary (comprising primary, basic, and upper stages), specialized secondary"
+  },
+  {
+   "uid": "f76e9b2fda1661f5",
+   "titre": "Didactic and Methodological Foundations of Integrating Generative Artificial Intelligence into Upper Secondary Geography Education",
+   "source": "OpenAlex",
+   "date": "2026-12-14",
+   "auteurs": "Lesia Zastavetska, Tetiana-Viktoriia Volodymyrivna Hrynda",
+   "url": "https://doi.org/10.30890/2709-2313.2026-54-01-016",
+   "resume": "The chapter proposes the conceptual foundations and proposes an applied methodology for the pedagogically sound integration of generative artificial intelligence services into the educational process, within the framework of the 10th-grade core course «Geography: Regions and Countries». The relevance of this research stems from the rapid transformation of the modern socio-economic world map, as well as globalization and demographic shifts changes that traditional printed textbooks cannot keep pace with, particularly regarding current macroeconomic indicators and shifts in logistics corridors. Simultaneously, the widespread use of large language models by high school students creates risks of"
+  },
+  {
+   "uid": "bfdc7fa8f1bba62e",
+   "titre": "Features of Teaching the Educational Component “Geography in a Profile-Oriented School” in the Training of a Master’s Student",
+   "source": "OpenAlex",
+   "date": "2026-12-14",
+   "auteurs": "Михайло Мельнійчук",
+   "url": "https://doi.org/10.30890/2709-2313.2026-54-01-008",
+   "resume": "The chapter examines the theoretical and methodological foundations of teaching the educational component “Geography in a Profile-Oriented School” within the professional training of master's students specializing in Secondary Education (Geography). The relevance of the study is determined by the reform of profile-oriented secondary education in Ukraine and the growing need for geography teachers capable of integrating scientific knowledge, modern educational technologies, and competency-based teaching approaches. The aim of the study is to identify the specific features of organizing and teaching this educational component and to substantiate methodological approaches to improving the profe"
+  },
+  {
+   "uid": "588a044e58adeadb",
+   "titre": "Editorial: Promoting healthy lifestyles through physical activity in children and adolescents: impacts, benefits, and future perspectives",
+   "source": "OpenAlex",
+   "date": "2026-12-14",
+   "auteurs": "Iker Sáez, Xabier Río",
+   "url": "https://doi.org/10.3389/feduc.2026.2068608",
+   "resume": "Against this background, the Research Topic \"Promoting Healthy Lifestyles Through Physical Activity in Children and Adolescents: Impacts, Benefits, and Future Perspectives\" brings together 22 contributions spanning educational, behavioral, public health and methodological perspectives. Its purpose was to examine the multidimensional benefits of PA, identify effective strategies for promoting active lifestyles in school, family and community settings, and advance the assessment of movement behaviors. The contributions include observational investigations, qualitative research and evidence syntheses, extending the discussion from individual behavior to the environments in which it develops. Th"
+  },
+  {
+   "uid": "6c7c0b7568c4fae0",
+   "titre": "Phylogeny of aciagrionine damselflies: resurrecting the African genus Mombagrion and erecting a new Pacific genus Raivavagrion (Odonata: Coenagrionidae)",
+   "source": "OpenAlex",
+   "date": "2026-12-14",
+   "auteurs": "Isabella Hunter, Laura N. Sutherland, Vincent J. Kalkman, Steve Jordan",
+   "url": "https://doi.org/10.48156/1388.2026.1917430",
+   "resume": "We present a molecular phylogenetic reconstruction of Aciagrion and related genera (Africallagma, Amphiallagma, Azuragrion, Coenagriocnemis, Proischnura, and Xiphiagrion), including representatives of Ischnura and Enallagma, based on anchored hybrid enrichment data. We show that Aciagrion is non-monophyletic, with its species split into an Asian clade and an African clade. The latter is closely related and morphologically similar to the African genera Africallagma, Pinheyagrion, and Proischnura. Consequently, these African species are transferred to the resurrected genus Mombagrion (as the type species of Aciagrion is Asian). The restricted genus Aciagrion is resolved as sister to Xiphiagrio"
+  },
+  {
+   "uid": "6f13980a644b5e1d",
+   "titre": "Role of Prompt Engineering in Modern Education: Benefits, Challenges and Future Scope",
+   "source": "OpenAlex",
+   "date": "2026-12-14",
+   "auteurs": "Aparna Panigrahy",
+   "url": "https://doi.org/10.48175/ijarsct-41857",
+   "resume": "Generative artificial intelligence (GenAI) offers modern ways to support teaching, learning and academic work. The usefulness of these systems depends partly on the instructions provided by users, a practice known as prompt engineering. This paper examines the role of prompt engineering in modern education through a narrative review of selected secondary literature. It considers educational applications, potential benefits, implementation challenges and future directions. Existing research suggests that structured prompting can improve the relevance of AI-generated responses and support instructional planning, personalized explanations and interactive learning. However, better AI outputs do "
+  },
+  {
+   "uid": "16d14e9c6969cb9e",
+   "titre": "THE ROLE OF ARTIFICIAL INTELLIGENCE IN DEVELOPING EFL STUDENTS' SPEAKING SKILLS",
+   "source": "OpenAlex",
+   "date": "2026-12-14",
+   "auteurs": "Fotima Sultan",
+   "url": "https://doi.org/10.5281/zenodo.25176180",
+   "resume": "Artificial intelligence (AI) is becoming increasingly visible in English as a Foreign Language (EFL) education, particularly through conversational chatbots, speech-recognition applications, and generative AI systems. These technologies may offer learners additional opportunities to practise speaking, receive immediate feedback, rehearse pronunciation, and engage in low-pressure interaction beyond limited classroom time. This paper examines how AI-supported tools may contribute to the development of EFL students' speaking skills by synthesising selected empirical research and recent review studies. The paper adopts a focused narrative literature review approach rather than claiming a new sys"
   }
  ]
 }
