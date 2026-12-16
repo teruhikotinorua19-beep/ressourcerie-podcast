@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-16T07:23+00:00",
+ "genere": "2026-12-16T22:39+00:00",
  "profil": {
   "missions": "Professeur d'histoire-géographie et EMC en Polynésie française, au collège et au lycée. Classes cette année : 6e, 2nde, 1re générale. Programmes concernés — 6e : premiers États et premières écritures, mondes grec et romain, naissance des monothéismes ; habiter une métropole, des espaces à fortes contraintes, le littoral, le monde habité. 2nde : Méditerranée antique et médiévale, ouverture atlantique, Renaissance et Réforme, État moderne, Lumières et révolutions ; sociétés et environnements (risques, ressources, eau), territoires dans la mondialisation, mobilités, Afrique australe. 1re générale : Europe face aux révolutions, nation, industrialisation, IIIe République, colonisation, Première Guerre mondiale ; métropolisation, espaces productifs, espaces ruraux, Chine. EMC : libertés, droit, laïcité, citoyenneté, engagement. Suit aussi le numérique éducatif (IA générative, RGPD scolaire, ENT, PIX).",
   "criteres": "À VALORISER : documents directement exploitables en classe à ces niveaux (études de cas, cartes, croquis, données chiffrées récentes, sources historiques, articles de synthèse scientifique fiables) ; actualité scientifique en histoire et en géographie qui renouvelle un chapitre du programme ; didactique de l'histoire-géographie et de l'EMC ; tout ce qui concerne le Pacifique, l'Océanie et la Polynésie (histoire, risques, ressources, littoraux, insularité) ; usages pédagogiques de l'IA et du numérique en classe d'histoire-géographie. À ÉCARTER : actualité syndicale, carrière, gestion administrative ; recherche trop pointue pour être transposée au collège ou au lycée ; actualité politique sans lien avec un chapitre ou avec l'EMC ; enseignement supérieur sans transfert possible ; premier degré, sauf transfert direct vers la 6e ; sujets techniques sans usage pédagogique.",
@@ -8,103 +8,40 @@
  },
  "items": [
   {
-   "uid": "4b7bfec03754e91c",
-   "titre": "Empathy-based teaching as a truth-telling practice: lessons from teaching the transatlantic slave trade in a post-colonial context",
+   "uid": "975ec6c773aa65ff",
+   "titre": "Enseigner en alsacien : passé, présent, futur",
+   "source": "HAL",
+   "date": "2026-12-16",
+   "auteurs": "Lucile Hamm",
+   "url": "https://hal.science/hal-04895935v1",
+   "resume": "La création, en septembre 2023, de classes de maternelle dans lesquelles est prévu un enseignement en allemand standard, en alsacien et en français a élargi l’offre d’enseignement-apprentissage de/en « langue régionale » (allemand standard et alsacien) existante au sein du système de l’Éducation nationale dans l’académie de Strasbourg. Afin d’examiner de quelle manière ce nouveau dispositif, baptisé « Tomi Ungerer », s’insère dans un contexte scolaire qui, jusqu’alors, favorisait presque exclusivement l’enseignement-apprentissage de l’allemand standard, cette contribution vise à fournir un panorama de l’histoire récente de l’enseignement (ou plutôt du « non-enseignement ») en alsacien. Des e"
+  },
+  {
+   "uid": "f232857c3f41983b",
+   "titre": "Human-in-the-Loop DES–XR Integration for the Educational Metaverse: An AI-Augmentation-Ready Framework for Sustainable Immersive Laboratory Training",
+   "source": "HAL",
+   "date": "2026-12-16",
+   "auteurs": "Joseph Jabbour, Jalal Possik, Charles Yaacoub, Danny Kieken",
+   "url": "https://hal.science/hal-05911849v1",
+   "resume": "This chapter introduces a human-in-the-loop (HITL) DES–XR framework integrating the process-precision of discrete-event simulation (DES) with the immersive affordances of virtual reality (VR), built on IEEE high-level architecture (HLA) middleware. The architecture enables real-time, bidirectional communication between simulation and learner actions, embedding experiential, situated, and scaffolded learning principles into a metaverse-ready training platform. A biochemistry laboratory case study demonstrates sequential task decomposition, performance feedback, and curriculum mapping linking simulation events to explicit learning outcomes. The chapter further introduces a proposed AI augmenta"
+  },
+  {
+   "uid": "f20dd65b40922dd1",
+   "titre": "Student-Created AI and AR Heritage Projects for Historical Inquiry",
    "source": "OpenAlex",
    "date": "2026-12-16",
-   "auteurs": "Anitha Oforiwah Adu-Boahen, Eunice Adzayi, Prince Essiaw",
-   "url": "https://doi.org/10.14324/herj.23.1.33",
-   "resume": "This study examined the integration of empathy-based teaching and truth-telling pedagogy in secondary history education, specifically investigating how these approaches facilitate students’ understanding of the transatlantic slave trade. Using a qualitative case study design, twenty second-year history students from Winneba Secondary School in Ghana participated in a three-phase intervention incorporating personal narratives, visual materials and reflective discussions. Data were collected through pre- and post-intervention reflective journals and focus group discussions. It was found that empathy-based pedagogy enhanced students’ understanding of enslaved Africans’ experiences and challenge"
+   "auteurs": "Lee Bih Ni",
+   "url": "https://doi.org/10.5281/zenodo.25260270",
+   "resume": "he convergence of Artificial Intelligence (AI) and Augmented Reality (AR) has opened transformative avenues for history education, particularly when students transition from passive consumers of pre packaged digital media to active creators of local heritage artifacts. This study investigates the pedagogical efficacy of student-created AI and AR heritage projects in fostering disciplinary historical inquiry among secondary and undergraduate learners. Grounded in constructionist learning theory and historical thinking frameworks, the research examines how learners utilize generative AI tools for primary source analysis, narrative reconstruction, and visual asset synthesis alongside mobile AR "
   },
   {
-   "uid": "5972b73f9253a882",
-   "titre": "A Arras, des personnels s’insurgent contre la nomination d’un proviseur accusé de management toxique",
-   "source": "Café pédagogique",
+   "uid": "d97a56f53fa00556",
+   "titre": "Et si l’IA remettait l’humain au centre ? Reprendre le pouvoir sur la technologie",
+   "source": "Ludomag",
    "date": "2026-12-16",
-   "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/16/a-arras-des-personnels-sinsurgent-contre-la-nomination-dun-proviseur-accuse-de-management-toxique/",
-   "resume": "De nombreux personnels du lycée Guy-Mollet, à Arras, ont fait grève le 1er décembre, jour de l’arrivée d’un nouveau proviseur. Ils protestent contre cette nomination en raison des accusations graves\n L’article A Arras, des personnels s’insurgent contre la nomination d’un proviseur accusé de management toxique est apparu en premier sur Le Café pédagogique ."
-  },
-  {
-   "uid": "45e7eb03f4bd7dcc",
-   "titre": "Nouveaux programmes de SNT et PIX IA",
-   "source": "Café pédagogique",
-   "date": "2026-12-16",
-   "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/16/nouveaux-programmes-de-snt-et-pix-ia/",
-   "resume": "Comment enseigner l’intelligence artificielle ? Le projet de nouveau programme de sciences numériques et technologie (SNT) en seconde et le dispositif Pix IA tentent de s’y atteler. Mais quelle articulation\n L’article Nouveaux programmes de SNT et PIX IA est apparu en premier sur Le Café pédagogique ."
-  },
-  {
-   "uid": "07ab94bfc01783c9",
-   "titre": "Finistère : les trombinoscopes d’élèves ont été détruits",
-   "source": "Café pédagogique",
-   "date": "2026-12-16",
-   "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/16/finistere-les-trombinoscopes-deleves-ont-ete-detruits/",
-   "resume": "Le parquet de Brest a annoncé ce mardi 15 décembre avoir procédé à la destruction des trombinoscopes des 230 élèves du lycée bilingue breton-français Diwan de Carhaix. Ceux-ci avaient été\n L’article Finistère : les trombinoscopes d’élèves ont été détruits est apparu en premier sur Le Café pédagogique ."
-  },
-  {
-   "uid": "9051f88088509c33",
-   "titre": "Appel aux dons pour un média indépendant",
-   "source": "Café pédagogique",
-   "date": "2026-12-16",
-   "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/16/vous-etes-nombreux-a-nous-lire-aidez-nous-a-continuer/",
-   "resume": "Vous cherchez un cadeau pour tous les jours ? Un cadeau qui dure toute l’année 2027 ? Enquêtes, reportages, témoignages, décryptage, analyses : le Café pédagogique informe. Le Café pédagogique\n L’article Appel aux dons pour un média indépendant est apparu en premier sur Le Café pédagogique ."
-  },
-  {
-   "uid": "38980aac4d563b99",
-   "titre": "École maternelle : penser le travail collectif avant les programmes",
-   "source": "Café pédagogique",
-   "date": "2026-12-16",
-   "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/16/ecole-maternelle-penser-le-travail-collectif-avant-les-programmes/",
-   "resume": "« Dans le contexte actuel, la pression sur les acquisitions scolaires est très forte ». Autrice de Petite histoire de la maternelle (La dispute, 2025), Fabienne Montmasson-Michel (Inspé de Poitiers)\n L’article École maternelle : penser le travail collectif avant les programmes est apparu en premier sur Le Café pédagogique ."
-  },
-  {
-   "uid": "12ddfff6266241f7",
-   "titre": "Méritocratie : le grand mensonge scolaire ?",
-   "source": "Café pédagogique",
-   "date": "2026-12-16",
-   "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/16/meritocratie-le-grand-mensonge-scolaire/",
-   "resume": "Le conseiller régional Yannick Trigance déconstruit le discours sur la méritocratie, de mise dans les discours politiques sur l’Ecole. « En réalité, la méritocratie n’égalise pas le départ ; elle sanctuarise\n L’article Méritocratie : le grand mensonge scolaire ? est apparu en premier sur Le Café pédagogique ."
-  },
-  {
-   "uid": "bf9ed13604c42711",
-   "titre": "Reconnaître les parents comme acteurs éducatifs à part entière",
-   "source": "Café pédagogique",
-   "date": "2026-12-16",
-   "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/16/reconnaitre-les-parents-comme-acteurs-educatifs-a-part-entiere/",
-   "resume": "Et si l’on cessait de culpabiliser les parents pour en faire de véritables partenaires éducatifs ? Face aux injonctions contradictoires et à la fragilisation des familles, les politiques publiques peinent\n L’article Reconnaître les parents comme acteurs éducatifs à part entière est apparu en premier sur Le Café pédagogique ."
-  },
-  {
-   "uid": "3c74a6ef548fe268",
-   "titre": "« Tu envoies au tableau un élève qui n’a pas compris ? »",
-   "source": "Café pédagogique",
-   "date": "2026-12-16",
-   "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/16/tu-envoies-au-tableau-un-eleve-qui-na-pas-compris/",
-   "resume": "Maëva et Arnaud enseignent en école élémentaire. Lors d’un entretien croisé autour d’une vidéo tournée dans la classe de Maëva, on voit cette dernière demander à un élève qui semble\n L’article « Tu envoies au tableau un élève qui n’a pas compris ? » est apparu en premier sur Le Café pédagogique ."
-  },
-  {
-   "uid": "207a56e2a67241c0",
-   "titre": "Podcasts : Ginette Kolinka : une voix contre l’oubli",
-   "source": "Café pédagogique",
-   "date": "2026-12-16",
-   "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/16/podcasts-ginette-kolinka-une-voix-contre-loubli/",
-   "resume": "France Culture propose une série de podcasts intitulée « Ginette Kolinka, rescapée des camps : contre l’oubli ». Disparue le 9 décembre 2026 à l’âge de 101 ans, la survivante\n L’article Podcasts : Ginette Kolinka : une voix contre l’oubli est apparu en premier sur Le Café pédagogique ."
-  },
-  {
-   "uid": "25bfa5c7383d0150",
-   "titre": "Littérature jeunesse : impressionnisme pour les fêtes",
-   "source": "Café pédagogique",
-   "date": "2026-12-16",
-   "auteurs": "Café pédagogique",
-   "url": "https://www.cafepedagogique.net/2026/12/16/litterature-jeunesse-impressionnisme-pour-les-fetes/",
-   "resume": "Pour terminer l’année, deux ouvrages pour aborder le travail de Monet, chef de file de l’impressionnisme. 2026 était le centenaire de sa disparition, et plusieurs expositions marquaient cet évènement, à\n L’article Littérature jeunesse : impressionnisme pour les fêtes est apparu en premier sur Le Café pédagogique ."
+   "auteurs": "Aurélie Julien",
+   "url": "https://www.ludomag.com/2026/12/16/et-si-lia-remettait-lhumain-au-centre-reprendre-le-pouvoir-sur-la-technologie/?utm_source=rss&utm_medium=rss&utm_campaign=et-si-lia-remettait-lhumain-au-centre-reprendre-le-pouvoir-sur-la-technologie",
+   "resume": "L’intelligence artificielle peut-elle nous rendre plus autonomes, plus créatifs et plus libres ? À condition de ne pas en devenir de simples consommateurs. À LUDOVIA#BE, Christophe Batier et Jeff Van de Poel défendent une vision humaniste de l’IA, entre pouvoir d’agir, émancipation et nécessité de former tous les citoyens.\nL’article Et si l’IA remettait l’humain au centre ? Reprendre le pouvoir sur la technologie est apparu en premier sur Ludomag ."
   }
  ]
 }
