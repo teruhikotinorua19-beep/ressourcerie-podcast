@@ -1,5 +1,48 @@
 [
  {
+  "fichier": "veille-2026-12-16.mp3",
+  "date": "2026-12-16",
+  "pubdate": "Wed, 16 Dec 2026 06:09:13 -1000",
+  "titre": "Veille du 16 décembre",
+  "description": "4 article(s) retenu(s) pour la classe.",
+  "duree": "00:03:23",
+  "taille": 1216512,
+  "items": [
+   {
+    "uid": "207a56e2a67241c0",
+    "titre": "Podcasts : Ginette Kolinka : une voix contre l’oubli",
+    "url": "https://www.cafepedagogique.net/2026/12/16/podcasts-ginette-kolinka-une-voix-contre-loubli/",
+    "source": "Café pédagogique",
+    "score": 72,
+    "raison": "Série de podcasts de France Culture avec le témoignage de Ginette Kolinka, rescapée des camps, disparue le 9 décembre : un document oral pour la Seconde Guerre mondiale et l'EMC, mémoire et engagement."
+   },
+   {
+    "uid": "4b7bfec03754e91c",
+    "titre": "Empathy-based teaching as a truth-telling practice: lessons from teaching the transatlantic slave trade in a post-colonial context",
+    "url": "https://doi.org/10.14324/herj.23.1.33",
+    "source": "OpenAlex",
+    "score": 68,
+    "raison": "Étude d'une pédagogie fondée sur l'empathie et le récit pour enseigner la traite atlantique en classe de lycée : des pistes pour l'ouverture atlantique en seconde."
+   },
+   {
+    "uid": "45e7eb03f4bd7dcc",
+    "titre": "Nouveaux programmes de SNT et PIX IA",
+    "url": "https://www.cafepedagogique.net/2026/12/16/nouveaux-programmes-de-snt-et-pix-ia/",
+    "source": "Café pédagogique",
+    "score": 62,
+    "raison": "Le projet de programme de SNT en seconde et le dispositif Pix IA : utile pour suivre l'enseignement de l'IA et son articulation avec les cours."
+   },
+   {
+    "uid": "07ab94bfc01783c9",
+    "titre": "Finistère : les trombinoscopes d’élèves ont été détruits",
+    "url": "https://www.cafepedagogique.net/2026/12/16/finistere-les-trombinoscopes-deleves-ont-ete-detruits/",
+    "source": "Café pédagogique",
+    "score": 56,
+    "raison": "Cas concret de protection des données d'élèves : les trombinoscopes détruits à la demande du parquet, à mobiliser en EMC sur le droit et les libertés numériques."
+   }
+  ]
+ },
+ {
   "fichier": "veille-2026-12-15.mp3",
   "date": "2026-12-15",
   "pubdate": "Tue, 15 Dec 2026 06:09:12 -1000",
@@ -558,33 +601,6 @@
     "source": "HAL",
     "score": 56,
     "raison": "Réflexion sur l'éducation à l'information et à l'IA générative, pour nourrir ta pratique du numérique en classe."
-   }
-  ]
- },
- {
-  "fichier": "veille-2026-12-01.mp3",
-  "date": "2026-12-01",
-  "pubdate": "Tue, 01 Dec 2026 06:11:41 -1000",
-  "titre": "Veille du 1 décembre",
-  "description": "2 article(s) retenu(s) pour la classe.",
-  "duree": "00:02:43",
-  "taille": 978768,
-  "items": [
-   {
-    "uid": "b9c0daa1510e6dba",
-    "titre": "Va-t-on vers la disparition des trombinoscopes ?",
-    "url": "https://www.cafepedagogique.net/2026/12/01/va-t-on-vers-la-disparition-des-trombinoscopes/",
-    "source": "Café pédagogique",
-    "score": 62,
-    "raison": "Des saisies de trombinoscopes par la gendarmerie dans des lycées du Finistère posent la question des photos d'élèves et du RGPD scolaire, utile pour ton suivi du numérique éducatif et pour l'EMC sur les libertés et le droit."
-   },
-   {
-    "uid": "69d99d913dff252d",
-    "titre": "Women and Medicine",
-    "url": "https://doi.org/10.5406/23300841.71.4.02",
-    "source": "OpenAlex",
-    "score": 56,
-    "raison": "Une analyse des manuels d'histoire polonais montre que l'histoire sociale et médicale, ici Florence Nightingale, est reléguée derrière le politique et le militaire, ce qui nourrit ta réflexion didactique sur ce qu'on enseigne en histoire."
    }
   ]
  }
