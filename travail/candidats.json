@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-16T22:39+00:00",
+ "genere": "2026-12-17T19:45+00:00",
  "profil": {
   "missions": "Professeur d'histoire-géographie et EMC en Polynésie française, au collège et au lycée. Classes cette année : 6e, 2nde, 1re générale. Programmes concernés — 6e : premiers États et premières écritures, mondes grec et romain, naissance des monothéismes ; habiter une métropole, des espaces à fortes contraintes, le littoral, le monde habité. 2nde : Méditerranée antique et médiévale, ouverture atlantique, Renaissance et Réforme, État moderne, Lumières et révolutions ; sociétés et environnements (risques, ressources, eau), territoires dans la mondialisation, mobilités, Afrique australe. 1re générale : Europe face aux révolutions, nation, industrialisation, IIIe République, colonisation, Première Guerre mondiale ; métropolisation, espaces productifs, espaces ruraux, Chine. EMC : libertés, droit, laïcité, citoyenneté, engagement. Suit aussi le numérique éducatif (IA générative, RGPD scolaire, ENT, PIX).",
   "criteres": "À VALORISER : documents directement exploitables en classe à ces niveaux (études de cas, cartes, croquis, données chiffrées récentes, sources historiques, articles de synthèse scientifique fiables) ; actualité scientifique en histoire et en géographie qui renouvelle un chapitre du programme ; didactique de l'histoire-géographie et de l'EMC ; tout ce qui concerne le Pacifique, l'Océanie et la Polynésie (histoire, risques, ressources, littoraux, insularité) ; usages pédagogiques de l'IA et du numérique en classe d'histoire-géographie. À ÉCARTER : actualité syndicale, carrière, gestion administrative ; recherche trop pointue pour être transposée au collège ou au lycée ; actualité politique sans lien avec un chapitre ou avec l'EMC ; enseignement supérieur sans transfert possible ; premier degré, sauf transfert direct vers la 6e ; sujets techniques sans usage pédagogique.",
@@ -8,40 +8,49 @@
  },
  "items": [
   {
-   "uid": "975ec6c773aa65ff",
-   "titre": "Enseigner en alsacien : passé, présent, futur",
+   "uid": "58700d324b517691",
+   "titre": "Parlons serbe",
+   "source": "HAL",
+   "date": "2026-12-17",
+   "auteurs": "Ksenija Djordjević Léonard",
+   "url": "https://hal.science/hal-05913889v1",
+   "resume": "Cet ouvrage offre au lecteur un large éventail de connaissances sur la langue serbe, à travers sa grammaire et son lexique, les normes parlées et écrites, les deux alphabets en vigueur, mais aussi sur le pays, sa culture, son histoire. Il apporte des clés pour aborder l’apprentissage d’une langue vivante, ancrée dans le quotidien, tout en éclairant sa diversité interne qui fait du serbe une langue-carrefour dans les Balkans."
+  },
+  {
+   "uid": "c04d4cd40691e1d7",
+   "titre": "« La lecture littéraire au cycle 3 : Ah ! Ernesto, de Marguerite Duras",
+   "source": "HAL",
+   "date": "2026-12-17",
+   "auteurs": "Anne Wattel",
+   "url": "https://hal.science/hal-05913487v1",
+   "resume": "Invitation à la journée professionnelle dans le cadre du colloque international de didactique de la littérature."
+  },
+  {
+   "uid": "91ceaa1fa2afc153",
+   "titre": "Les apports des IA génératives en éducation : une tribune d’opinion à la croisée des disciplines pour la recherche et les pratiques d’enseignement-apprentissage",
+   "source": "HAL",
+   "date": "2026-12-17",
+   "auteurs": "Kossi Seto Yibokou, Georgeta Cislaru, Germain Forestier, Nicolas Rougier",
+   "url": "https://hal.science/hal-05914330v1",
+   "resume": "Based on discussions held during the round table at the 45th APLIUT conference (2025) in Colmar, France, on generative artificial intelligence (GenAI) in the teaching and learning of additional languages, this opinion paper brings together the views of four specialists. These authors come from a variety of disciplines, including language sciences, language teaching, computational neuroscience, and computer science with a focus on artificial intelligence. These four disciplinary backgrounds offer complementary perspectives on the topic of GenAI. Informed by the literature, their opinions address the contributions and limitations of GenAI from a transdisciplinary perspective. Hot topics and cu"
+  },
+  {
+   "uid": "fb5b10da95992d5b",
+   "titre": "Pour une nécessaire formation à la littératie et à la citoyenneté numérique à l’heure de l’IAg",
+   "source": "HAL",
+   "date": "2026-12-17",
+   "auteurs": "Thierry Gaillat",
+   "url": "https://univ-reunion.hal.science/hal-05913674v1",
+   "resume": ""
+  },
+  {
+   "uid": "c208a09add0526c2",
+   "titre": "L’IAG comme assistant de conception de sujets CLES B2 : de l’usage clandestin à l’instrumentation raisonnée",
    "source": "HAL",
    "date": "2026-12-16",
-   "auteurs": "Lucile Hamm",
-   "url": "https://hal.science/hal-04895935v1",
-   "resume": "La création, en septembre 2023, de classes de maternelle dans lesquelles est prévu un enseignement en allemand standard, en alsacien et en français a élargi l’offre d’enseignement-apprentissage de/en « langue régionale » (allemand standard et alsacien) existante au sein du système de l’Éducation nationale dans l’académie de Strasbourg. Afin d’examiner de quelle manière ce nouveau dispositif, baptisé « Tomi Ungerer », s’insère dans un contexte scolaire qui, jusqu’alors, favorisait presque exclusivement l’enseignement-apprentissage de l’allemand standard, cette contribution vise à fournir un panorama de l’histoire récente de l’enseignement (ou plutôt du « non-enseignement ») en alsacien. Des e"
-  },
-  {
-   "uid": "f232857c3f41983b",
-   "titre": "Human-in-the-Loop DES–XR Integration for the Educational Metaverse: An AI-Augmentation-Ready Framework for Sustainable Immersive Laboratory Training",
-   "source": "HAL",
-   "date": "2026-12-16",
-   "auteurs": "Joseph Jabbour, Jalal Possik, Charles Yaacoub, Danny Kieken",
-   "url": "https://hal.science/hal-05911849v1",
-   "resume": "This chapter introduces a human-in-the-loop (HITL) DES–XR framework integrating the process-precision of discrete-event simulation (DES) with the immersive affordances of virtual reality (VR), built on IEEE high-level architecture (HLA) middleware. The architecture enables real-time, bidirectional communication between simulation and learner actions, embedding experiential, situated, and scaffolded learning principles into a metaverse-ready training platform. A biochemistry laboratory case study demonstrates sequential task decomposition, performance feedback, and curriculum mapping linking simulation events to explicit learning outcomes. The chapter further introduces a proposed AI augmenta"
-  },
-  {
-   "uid": "f20dd65b40922dd1",
-   "titre": "Student-Created AI and AR Heritage Projects for Historical Inquiry",
-   "source": "OpenAlex",
-   "date": "2026-12-16",
-   "auteurs": "Lee Bih Ni",
-   "url": "https://doi.org/10.5281/zenodo.25260270",
-   "resume": "he convergence of Artificial Intelligence (AI) and Augmented Reality (AR) has opened transformative avenues for history education, particularly when students transition from passive consumers of pre packaged digital media to active creators of local heritage artifacts. This study investigates the pedagogical efficacy of student-created AI and AR heritage projects in fostering disciplinary historical inquiry among secondary and undergraduate learners. Grounded in constructionist learning theory and historical thinking frameworks, the research examines how learners utilize generative AI tools for primary source analysis, narrative reconstruction, and visual asset synthesis alongside mobile AR "
-  },
-  {
-   "uid": "d97a56f53fa00556",
-   "titre": "Et si l’IA remettait l’humain au centre ? Reprendre le pouvoir sur la technologie",
-   "source": "Ludomag",
-   "date": "2026-12-16",
-   "auteurs": "Aurélie Julien",
-   "url": "https://www.ludomag.com/2026/12/16/et-si-lia-remettait-lhumain-au-centre-reprendre-le-pouvoir-sur-la-technologie/?utm_source=rss&utm_medium=rss&utm_campaign=et-si-lia-remettait-lhumain-au-centre-reprendre-le-pouvoir-sur-la-technologie",
-   "resume": "L’intelligence artificielle peut-elle nous rendre plus autonomes, plus créatifs et plus libres ? À condition de ne pas en devenir de simples consommateurs. À LUDOVIA#BE, Christophe Batier et Jeff Van de Poel défendent une vision humaniste de l’IA, entre pouvoir d’agir, émancipation et nécessité de former tous les citoyens.\nL’article Et si l’IA remettait l’humain au centre ? Reprendre le pouvoir sur la technologie est apparu en premier sur Ludomag ."
+   "auteurs": "Alexia Roussel, Jean-François Brouttier, Marie-Hélène Fries",
+   "url": "https://hal.science/hal-05912990v1",
+   "resume": "Le Certificat de compétences en langues de l’enseignement supérieur (CLES) repose sur des épreuves scénarisées dont la conception mobilise une expertise largement tacite. Parallèlement, l’intelligence artificielle générative (IAG) s’invite dans le travail des concepteurs, souvent de manière discrète, voire clandestine. Cet article présente le premier cycle d’une recherche-intervention menée au sein du réseau CLES : lors d’un stage de conception de sujets B2 (Grenoble, juin 2025), les concepteurs ont disposé d’une bibliothèque de prompts, élaborée à partir d’une adaptation du cadre CRISPE, et d’un assistant conversationnel spécialisé, adossé à une base documentaire de sujets déclassés selon u"
   }
  ]
 }
