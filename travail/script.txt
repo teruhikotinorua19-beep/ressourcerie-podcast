@@ -1,11 +1,17 @@
-Veille du dix-sept décembre. Aujourd'hui, pas de nouveauté : la collecte du jour n'a rien donné. Je te propose donc un rappel de quatre articles de la semaine qui valent encore le détour.
+Veille du dix-sept décembre. Un seul article retenu aujourd'hui, mais il touche à un sujet que tu suis : l'intelligence artificielle en classe d'histoire.
 
-Premier document, et le plus utile pour toi : une conférence à l'Académie des sciences d'outre-mer sur le rāhui. C'est cette institution traditionnelle qui met en réserve, pour un temps, des terres ou des espaces marins. Elle est aujourd'hui réhabilitée en Polynésie pour des raisons à la fois sociales, politiques et écologiques. Tu as là un vrai cas local pour le littoral et les ressources en sixième, et pour la gestion des ressources en seconde. Tu peux aussi l'ouvrir à l'EMC, autour des règles collectives.
+Il s'intitule, en anglais, « Projets de patrimoine créés par les élèves avec l'IA et la réalité augmentée, pour mener l'enquête historique ». C'est une étude, publiée sur la plateforme Zenodo, qui porte sur des élèves du secondaire et des étudiants.
 
-Deuxième article, toujours sur le Pacifique : une étude d'archives sur le Centre d'expérimentation du Pacifique et ses fournisseurs étrangers, au temps des essais nucléaires atmosphériques, de mille neuf cent soixante-deux à mille neuf cent soixante-quatorze. On y voit des entreprises américaines et britanniques participer à la bombe française. C'est un bon appui en première pour la puissance et la diplomatie. Et c'est une manière de remettre les essais en contexte avec tes élèves, sur un territoire qui les concerne directement.
+Voici l'idée de départ. Au lieu de consommer des contenus numériques tout faits, les élèves deviennent créateurs. Ils produisent eux-mêmes des objets de patrimoine local. Pour cela, ils utilisent des outils d'IA générative et de la réalité augmentée sur téléphone mobile. L'étude s'appuie sur la pédagogie dite constructionniste, où l'on apprend en fabriquant, et sur les cadres de la pensée historique. Elle regarde comment les élèves se servent de l'IA pour analyser des sources, reconstituer un récit et produire des images.
 
-Troisième document : un texte de The Conversation, il y a soixante-dix ans, le fiasco franco-britannique de Suez. L'auteur fait un parallèle avec la situation actuelle de Washington face à l'Iran. Suez, en mille neuf cent cinquante-six, sert de cas d'étude pour la décolonisation et la guerre froide en première. Le parallèle avec l'actualité te permet de travailler l'esprit critique : qu'est-ce qui se compare, et qu'est-ce qui ne se compare pas ?
+Pourquoi c'est utile pour toi ? D'abord parce que cela répond à une question qu'on se pose tous : que faire de l'IA générative en histoire-géographie, sans se contenter de l'interdire ? Ici, elle n'est pas une réponse toute faite. Elle devient un outil que l'élève doit interroger, vérifier et corriger. Pour un professeur, c'est une bonne porte d'entrée vers l'esprit critique, en histoire comme en EMC.
 
-Dernier article : coutume judiciaire et pratiques autochtones en pays mā'ohi, avec l'exemple des lagons. Il montre comment les anciennes normes d'usage des lagons croisent le droit d'aujourd'hui. Tu peux t'en servir pour le littoral en sixième, et pour la question du droit en EMC.
+Ensuite, le niveau. L'étude concerne le secondaire : tu peux donc t'en inspirer en seconde et en première. Une démarche d'enquête sur le patrimoine local se prête bien à un travail de plusieurs séances. Les élèves choisissent un lieu ou un objet proche d'eux, trouvent des sources, puis présentent leur travail.
 
-Ces quatre références restent à ta disposition dans le fil de l'épisode. À demain pour de la nouveauté, si la collecte repart.
+Tu as sous la main un terrain idéal : le patrimoine polynésien. Un marae, un lieu de mémoire, un site lié à l'histoire coloniale ou aux essais nucléaires peuvent servir de point de départ. Je précise que l'étude ne parle pas de la Polynésie. Ce sont des idées de transposition, à toi de voir ce qui est réaliste avec ton matériel.
+
+Un point de prudence : c'est une étude de recherche, avec un public mêlant lycéens et étudiants. Lis-la pour la méthode et pour les exemples d'usage de l'IA, pas comme un mode d'emploi clé en main.
+
+Trois autres textes sont passés dans la collecte : un sur l'enseignement de l'alsacien, un sur un laboratoire de formation en réalité virtuelle, un sur une vision humaniste de l'IA. Aucun ne sert vraiment tes programmes.
+
+Demain, on regarde ce que la collecte aura trouvé.
