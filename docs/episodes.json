@@ -1,5 +1,48 @@
 [
  {
+  "fichier": "veille-2026-12-18.mp3",
+  "date": "2026-12-18",
+  "pubdate": "Fri, 18 Dec 2026 06:04:21 -1000",
+  "titre": "Veille du 18 décembre — rappel",
+  "description": "Rappel : 4 article(s) déjà présentés.",
+  "duree": "00:01:39",
+  "taille": 592848,
+  "items": [
+   {
+    "uid": "2fbe8533a2c5bb6a",
+    "titre": "(dir. avec Louis Lagarde) Vapeurs coloniales. Une histoire de l'alcool dans l'Océanie sous influence française, Editions de la MSH-Pacifique/PUNC, Papeete, 2025, 309 p.",
+    "url": "https://hal.science/hal-05908077v1",
+    "source": "HAL",
+    "score": 78,
+    "raison": "Ouvrage sur l'histoire de l'alcool dans l'Océanie sous influence française, publié à Papeete : un angle local pour la colonisation en première et pour des études de cas sur le Pacifique."
+   },
+   {
+    "uid": "207a56e2a67241c0",
+    "titre": "Podcasts : Ginette Kolinka : une voix contre l’oubli",
+    "url": "https://www.cafepedagogique.net/2026/12/16/podcasts-ginette-kolinka-une-voix-contre-loubli/",
+    "source": "Café pédagogique",
+    "score": 72,
+    "raison": "Série de podcasts de France Culture avec le témoignage de Ginette Kolinka, rescapée des camps, disparue le 9 décembre : un document oral pour la Seconde Guerre mondiale et l'EMC, mémoire et engagement."
+   },
+   {
+    "uid": "de2aec26be67bdc2",
+    "titre": "Droits de l’enfant : une Convention trop souvent oubliée",
+    "url": "https://www.cafepedagogique.net/2026/12/14/droits-de-lenfant-une-convention-trop-souvent-oubliee/",
+    "source": "Café pédagogique",
+    "score": 72,
+    "raison": "La Convention internationale des droits de l'enfant comme boussole des politiques éducatives : un appui direct pour les séquences d'EMC sur les droits et les libertés, de la sixième à la première."
+   },
+   {
+    "uid": "4b7bfec03754e91c",
+    "titre": "Empathy-based teaching as a truth-telling practice: lessons from teaching the transatlantic slave trade in a post-colonial context",
+    "url": "https://doi.org/10.14324/herj.23.1.33",
+    "source": "OpenAlex",
+    "score": 68,
+    "raison": "Étude d'une pédagogie fondée sur l'empathie et le récit pour enseigner la traite atlantique en classe de lycée : des pistes pour l'ouverture atlantique en seconde."
+   }
+  ]
+ },
+ {
   "fichier": "veille-2026-12-17.mp3",
   "date": "2026-12-17",
   "pubdate": "Thu, 17 Dec 2026 06:09:16 -1000",
@@ -502,49 +545,6 @@
     "source": "HAL",
     "score": 82,
     "raison": "Les normes anciennes sur l'usage des lagons en Polynésie croisent le droit d'aujourd'hui : un cas local pour le littoral en sixième et pour le droit en EMC."
-   }
-  ]
- },
- {
-  "fichier": "veille-2026-12-03.mp3",
-  "date": "2026-12-03",
-  "pubdate": "Thu, 03 Dec 2026 06:10:24 -1000",
-  "titre": "Veille du 3 décembre — rappel",
-  "description": "Rappel : 4 article(s) déjà présentés.",
-  "duree": "00:01:40",
-  "taille": 600768,
-  "items": [
-   {
-    "uid": "8957321bdbf53a21",
-    "titre": "Comment les Australiens sont passés de la honte à la fierté de leurs ancêtres bagnards",
-    "url": "https://theconversation.com/comment-les-australiens-sont-passes-de-la-honte-a-la-fierte-de-leurs-ancetres-bagnards-293455",
-    "source": "The Conversation — Histoire",
-    "score": 74,
-    "raison": "Cas concret de la déportation de cent soixante-deux mille bagnards en Australie, utile en première pour la colonisation et pour parler de mémoire dans le monde océanien."
-   },
-   {
-    "uid": "03cdae814a63406f",
-    "titre": "Variations climatiques au fil des siècles",
-    "url": "https://www.clionautes.org/variations-climatiques-au-fil-des-siecles.html",
-    "source": "Les Clionautes",
-    "score": 72,
-    "raison": "L'Atlas historique du climat sert en seconde, dans le thème sociétés et environnements, pour montrer que le climat a une histoire longue, et en première pour croiser histoire et géographie."
-   },
-   {
-    "uid": "f1ce8c76da898e90",
-    "titre": "Oslo et Bergen en Norvège : du \"fjord port\" à la \"fjord city\"",
-    "url": "https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/oceans-et-mondialisation/articles-scientifiques/oslo-et-bergen-en-norvege-du-fjord-port-a-la-fjord-city",
-    "source": "Géoconfluences",
-    "score": 68,
-    "raison": "Étude de cas sur deux villes portuaires norvégiennes qui réaménagent leur front d'eau, à mobiliser en sixième pour habiter une métropole et le littoral."
-   },
-   {
-    "uid": "c2f42922fb68ff53",
-    "titre": "Le Futuroscope, un espace productif de l’innovation technologique",
-    "url": "https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/la-france-des-territoires-en-mutation/articles-scientifiques/le-futuroscope-un-espace-productif-de-l-innovation-technologique",
-    "source": "Géoconfluences",
-    "score": 64,
-    "raison": "Exemple local d'un espace productif d'innovation créé par l'État aménageur, directement exploitable en première."
    }
   ]
  }
