@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-17T19:45+00:00",
+ "genere": "2026-12-18T19:47+00:00",
  "profil": {
   "missions": "Professeur d'histoire-géographie et EMC en Polynésie française, au collège et au lycée. Classes cette année : 6e, 2nde, 1re générale. Programmes concernés — 6e : premiers États et premières écritures, mondes grec et romain, naissance des monothéismes ; habiter une métropole, des espaces à fortes contraintes, le littoral, le monde habité. 2nde : Méditerranée antique et médiévale, ouverture atlantique, Renaissance et Réforme, État moderne, Lumières et révolutions ; sociétés et environnements (risques, ressources, eau), territoires dans la mondialisation, mobilités, Afrique australe. 1re générale : Europe face aux révolutions, nation, industrialisation, IIIe République, colonisation, Première Guerre mondiale ; métropolisation, espaces productifs, espaces ruraux, Chine. EMC : libertés, droit, laïcité, citoyenneté, engagement. Suit aussi le numérique éducatif (IA générative, RGPD scolaire, ENT, PIX).",
   "criteres": "À VALORISER : documents directement exploitables en classe à ces niveaux (études de cas, cartes, croquis, données chiffrées récentes, sources historiques, articles de synthèse scientifique fiables) ; actualité scientifique en histoire et en géographie qui renouvelle un chapitre du programme ; didactique de l'histoire-géographie et de l'EMC ; tout ce qui concerne le Pacifique, l'Océanie et la Polynésie (histoire, risques, ressources, littoraux, insularité) ; usages pédagogiques de l'IA et du numérique en classe d'histoire-géographie. À ÉCARTER : actualité syndicale, carrière, gestion administrative ; recherche trop pointue pour être transposée au collège ou au lycée ; actualité politique sans lien avec un chapitre ou avec l'EMC ; enseignement supérieur sans transfert possible ; premier degré, sauf transfert direct vers la 6e ; sujets techniques sans usage pédagogique.",
@@ -8,49 +8,58 @@
  },
  "items": [
   {
-   "uid": "58700d324b517691",
-   "titre": "Parlons serbe",
+   "uid": "b1a269a41ae55e17",
+   "titre": "La place du scoutisme dans la formation des éducateurs en France : influences et controverses (1930-1960)",
    "source": "HAL",
-   "date": "2026-12-17",
-   "auteurs": "Ksenija Djordjević Léonard",
-   "url": "https://hal.science/hal-05913889v1",
-   "resume": "Cet ouvrage offre au lecteur un large éventail de connaissances sur la langue serbe, à travers sa grammaire et son lexique, les normes parlées et écrites, les deux alphabets en vigueur, mais aussi sur le pays, sa culture, son histoire. Il apporte des clés pour aborder l’apprentissage d’une langue vivante, ancrée dans le quotidien, tout en éclairant sa diversité interne qui fait du serbe une langue-carrefour dans les Balkans."
-  },
-  {
-   "uid": "c04d4cd40691e1d7",
-   "titre": "« La lecture littéraire au cycle 3 : Ah ! Ernesto, de Marguerite Duras",
-   "source": "HAL",
-   "date": "2026-12-17",
-   "auteurs": "Anne Wattel",
-   "url": "https://hal.science/hal-05913487v1",
-   "resume": "Invitation à la journée professionnelle dans le cadre du colloque international de didactique de la littérature."
-  },
-  {
-   "uid": "91ceaa1fa2afc153",
-   "titre": "Les apports des IA génératives en éducation : une tribune d’opinion à la croisée des disciplines pour la recherche et les pratiques d’enseignement-apprentissage",
-   "source": "HAL",
-   "date": "2026-12-17",
-   "auteurs": "Kossi Seto Yibokou, Georgeta Cislaru, Germain Forestier, Nicolas Rougier",
-   "url": "https://hal.science/hal-05914330v1",
-   "resume": "Based on discussions held during the round table at the 45th APLIUT conference (2025) in Colmar, France, on generative artificial intelligence (GenAI) in the teaching and learning of additional languages, this opinion paper brings together the views of four specialists. These authors come from a variety of disciplines, including language sciences, language teaching, computational neuroscience, and computer science with a focus on artificial intelligence. These four disciplinary backgrounds offer complementary perspectives on the topic of GenAI. Informed by the literature, their opinions address the contributions and limitations of GenAI from a transdisciplinary perspective. Hot topics and cu"
-  },
-  {
-   "uid": "fb5b10da95992d5b",
-   "titre": "Pour une nécessaire formation à la littératie et à la citoyenneté numérique à l’heure de l’IAg",
-   "source": "HAL",
-   "date": "2026-12-17",
-   "auteurs": "Thierry Gaillat",
-   "url": "https://univ-reunion.hal.science/hal-05913674v1",
+   "date": "2026-12-18",
+   "auteurs": "Michaël Pouteyo",
+   "url": "https://shs.hal.science/halshs-05916392v1",
    "resume": ""
   },
   {
-   "uid": "c208a09add0526c2",
-   "titre": "L’IAG comme assistant de conception de sujets CLES B2 : de l’usage clandestin à l’instrumentation raisonnée",
+   "uid": "917b2910beb0b618",
+   "titre": "La verrerie archéologique : Dieulouard et l’Est de la France aux XVIe et XVIIe siècles",
    "source": "HAL",
-   "date": "2026-12-16",
-   "auteurs": "Alexia Roussel, Jean-François Brouttier, Marie-Hélène Fries",
-   "url": "https://hal.science/hal-05912990v1",
-   "resume": "Le Certificat de compétences en langues de l’enseignement supérieur (CLES) repose sur des épreuves scénarisées dont la conception mobilise une expertise largement tacite. Parallèlement, l’intelligence artificielle générative (IAG) s’invite dans le travail des concepteurs, souvent de manière discrète, voire clandestine. Cet article présente le premier cycle d’une recherche-intervention menée au sein du réseau CLES : lors d’un stage de conception de sujets B2 (Grenoble, juin 2025), les concepteurs ont disposé d’une bibliothèque de prompts, élaborée à partir d’une adaptation du cadre CRISPE, et d’un assistant conversationnel spécialisé, adossé à une base documentaire de sujets déclassés selon u"
+   "date": "2026-12-18",
+   "auteurs": "Hubert Cabart",
+   "url": "https://hal.science/hal-05915718v1",
+   "resume": "En 1990, l’ouvrage collectif Verreries de l’Est de la France. XIIIe-XVIIIe siècles. Fabrication-Consommation fut l’occasion de présenter un premier bilan des connaissances acquises sur un sujet alors mal connu. Depuis cette date, les méthodes d’étude se sont perfectionnées tandis que les nouvelles fouilles mettaient au jour des collections abondantes, riches et variées mais restées inédites.Vingt plus tard, il convenait de faire le point sur l’état de la recherche dans ce domaine et d’en présenter les développements les plus récents. C’est désormais chose faite grâce Hubert Cabart à qui sont confiées pour étude toutes les découvertes faites en Champagne-Ardenne et en Lorraine depuis de longu"
+  },
+  {
+   "uid": "efec4728b3b68c0f",
+   "titre": "Les usages et non-usages des IA chez les professeurs des écoles : construction d’un cadre de référence sociotechnique au prisme de l’éthique",
+   "source": "HAL",
+   "date": "2026-12-18",
+   "auteurs": "Michael Zeyringer",
+   "url": "https://theses.hal.science/tel-05915010v1",
+   "resume": "Cette thèse interroge les usages et non-usages des technologies d’intelligence artificielle (IA) par les professeurs des écoles en France, à partir des enjeux éthiques perçus. Alors que les discours institutionnels valorisent une IA « éthique et inclusive », les positionnements et choix des enseignants révèlent une réalité plus contrastée. A partir du modèle d'acceptation UTAUT, du cadre de référence sociotechnique et du cadre théorique de la problématisation, nous élaborons un modèle théorique pour engager une lecture située des usages de l’IA en éducation. Une enquête a été menée auprès d’un échantillon de professeurs des écoles français, combinant questionnaire avec traitement quantitatif"
+  },
+  {
+   "uid": "de2c30b7ef67a3b2",
+   "titre": "Generative AI in Research Methodology: Opportunities, Limitations, and Ethical Challenges in Higher Education",
+   "source": "OpenAlex",
+   "date": "2026-12-18",
+   "auteurs": "Chetan Anandrao Bhujbal, Ashish Narsing Pawar",
+   "url": "https://doi.org/10.5281/zenodo.25302085",
+   "resume": "The emergence of Generative Artificial Intelligence (GenAI) has significantly influenced research practices in higher education. Tools such as ChatGPT, Google Gemini, Elicit, and Consensus increasingly assist researchers with literature reviews, research design, data analysis, interpretation, and academic writing. While these technologies improve research efficiency, productivity, and interdisciplinary collaboration, their growing adoption raises serious concerns regarding factual accuracy, fabricated references, plagiarism, data privacy, algorithmic bias, and academic integrity. This paper examines how Generative AI is transforming research methodology in higher education. Using a conceptua"
+  },
+  {
+   "uid": "b2f60d69e78cf92a",
+   "titre": "Research Ethics, Academic Integrity and the Responsible Use of Artificial Intelligence in Education",
+   "source": "OpenAlex",
+   "date": "2026-12-18",
+   "auteurs": "Shilpa Kabra",
+   "url": "https://doi.org/10.5281/zenodo.25301757",
+   "resume": "The increasing use of intelligence (especially generative AI) is changing the way students, teachers and researchers search for information, analyse data and transfer knowledge. Technology can speed things up, aid in writing and include more people in research. However, at this point, its use creates concerns about originality, plagiarism, fabricated sources, data security, prejudice, authorship and accountability. This paper addresses this connection between research morality, academic integrity, and responsible use of intelligence in universities. It outlines the principles of ethical research, reminds one of the main types of academic misconduct and considers the opportunities and risks o"
+  },
+  {
+   "uid": "f1ecc3c63cd49d5a",
+   "titre": "Quel(s) français en lycée professionnel ?",
+   "source": "Éduveille",
+   "date": "2026-12-18",
+   "auteurs": "Claire Ravez",
+   "url": "https://eduveille.hypotheses.org/25267",
+   "resume": "Ce texte a été publié la première fois en septembre-octobre 2026 dans la rubrique “Actualité de la recherche” des Cahiers pédagogiques (n°607)."
   }
  ]
 }
