@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-18T19:47+00:00",
+ "genere": "2026-12-19T19:08+00:00",
  "profil": {
   "missions": "Professeur d'histoire-géographie et EMC en Polynésie française, au collège et au lycée. Classes cette année : 6e, 2nde, 1re générale. Programmes concernés — 6e : premiers États et premières écritures, mondes grec et romain, naissance des monothéismes ; habiter une métropole, des espaces à fortes contraintes, le littoral, le monde habité. 2nde : Méditerranée antique et médiévale, ouverture atlantique, Renaissance et Réforme, État moderne, Lumières et révolutions ; sociétés et environnements (risques, ressources, eau), territoires dans la mondialisation, mobilités, Afrique australe. 1re générale : Europe face aux révolutions, nation, industrialisation, IIIe République, colonisation, Première Guerre mondiale ; métropolisation, espaces productifs, espaces ruraux, Chine. EMC : libertés, droit, laïcité, citoyenneté, engagement. Suit aussi le numérique éducatif (IA générative, RGPD scolaire, ENT, PIX).",
   "criteres": "À VALORISER : documents directement exploitables en classe à ces niveaux (études de cas, cartes, croquis, données chiffrées récentes, sources historiques, articles de synthèse scientifique fiables) ; actualité scientifique en histoire et en géographie qui renouvelle un chapitre du programme ; didactique de l'histoire-géographie et de l'EMC ; tout ce qui concerne le Pacifique, l'Océanie et la Polynésie (histoire, risques, ressources, littoraux, insularité) ; usages pédagogiques de l'IA et du numérique en classe d'histoire-géographie. À ÉCARTER : actualité syndicale, carrière, gestion administrative ; recherche trop pointue pour être transposée au collège ou au lycée ; actualité politique sans lien avec un chapitre ou avec l'EMC ; enseignement supérieur sans transfert possible ; premier degré, sauf transfert direct vers la 6e ; sujets techniques sans usage pédagogique.",
@@ -8,58 +8,22 @@
  },
  "items": [
   {
-   "uid": "b1a269a41ae55e17",
-   "titre": "La place du scoutisme dans la formation des éducateurs en France : influences et controverses (1930-1960)",
+   "uid": "113488c42ef61ec0",
+   "titre": "Le Traité d’harmonie théorique et pratique de Théodore Dubois (1921) comme manifestation tardive d’une tradition théorique et didactique du XIXe siècle",
    "source": "HAL",
-   "date": "2026-12-18",
-   "auteurs": "Michaël Pouteyo",
-   "url": "https://shs.hal.science/halshs-05916392v1",
-   "resume": ""
+   "date": "2026-12-19",
+   "auteurs": "Marc Rigaudière",
+   "url": "https://shs.hal.science/halshs-05917018v1",
+   "resume": "Le Traité d’harmonie de Théodore Dubois (1837-1924), bien que publié en 1921, est l’expression d’une volonté de pérenniser une certaine conception de l’enseignement de l’harmonie qui s’est affirmée en France, et plus particulièrement à Paris, entre 1850 et 1880. Cet article vise à mettre en évidence l’attachement de Théodore Dubois à la conception théorique et pédagogique de cette période, mais plus généralement au monde musical académique dont il a fait partie, et dans lequel il s’est pleinement épanoui. Il documente la relation privilégiée qui lie Dubois à Henri Reber, un théoricien qui n’a pas été son professeur, mais dans l’enseignement duquel il voyait un modèle presque parfait, qu’il n"
   },
   {
-   "uid": "917b2910beb0b618",
-   "titre": "La verrerie archéologique : Dieulouard et l’Est de la France aux XVIe et XVIIe siècles",
+   "uid": "896c6a1c20f90626",
+   "titre": "L’effet Chouville : le paradoxe de l’attractivité esthétique des productions générées par intelligence artificielle",
    "source": "HAL",
-   "date": "2026-12-18",
-   "auteurs": "Hubert Cabart",
-   "url": "https://hal.science/hal-05915718v1",
-   "resume": "En 1990, l’ouvrage collectif Verreries de l’Est de la France. XIIIe-XVIIIe siècles. Fabrication-Consommation fut l’occasion de présenter un premier bilan des connaissances acquises sur un sujet alors mal connu. Depuis cette date, les méthodes d’étude se sont perfectionnées tandis que les nouvelles fouilles mettaient au jour des collections abondantes, riches et variées mais restées inédites.Vingt plus tard, il convenait de faire le point sur l’état de la recherche dans ce domaine et d’en présenter les développements les plus récents. C’est désormais chose faite grâce Hubert Cabart à qui sont confiées pour étude toutes les découvertes faites en Champagne-Ardenne et en Lorraine depuis de longu"
-  },
-  {
-   "uid": "efec4728b3b68c0f",
-   "titre": "Les usages et non-usages des IA chez les professeurs des écoles : construction d’un cadre de référence sociotechnique au prisme de l’éthique",
-   "source": "HAL",
-   "date": "2026-12-18",
-   "auteurs": "Michael Zeyringer",
-   "url": "https://theses.hal.science/tel-05915010v1",
-   "resume": "Cette thèse interroge les usages et non-usages des technologies d’intelligence artificielle (IA) par les professeurs des écoles en France, à partir des enjeux éthiques perçus. Alors que les discours institutionnels valorisent une IA « éthique et inclusive », les positionnements et choix des enseignants révèlent une réalité plus contrastée. A partir du modèle d'acceptation UTAUT, du cadre de référence sociotechnique et du cadre théorique de la problématisation, nous élaborons un modèle théorique pour engager une lecture située des usages de l’IA en éducation. Une enquête a été menée auprès d’un échantillon de professeurs des écoles français, combinant questionnaire avec traitement quantitatif"
-  },
-  {
-   "uid": "de2c30b7ef67a3b2",
-   "titre": "Generative AI in Research Methodology: Opportunities, Limitations, and Ethical Challenges in Higher Education",
-   "source": "OpenAlex",
-   "date": "2026-12-18",
-   "auteurs": "Chetan Anandrao Bhujbal, Ashish Narsing Pawar",
-   "url": "https://doi.org/10.5281/zenodo.25302085",
-   "resume": "The emergence of Generative Artificial Intelligence (GenAI) has significantly influenced research practices in higher education. Tools such as ChatGPT, Google Gemini, Elicit, and Consensus increasingly assist researchers with literature reviews, research design, data analysis, interpretation, and academic writing. While these technologies improve research efficiency, productivity, and interdisciplinary collaboration, their growing adoption raises serious concerns regarding factual accuracy, fabricated references, plagiarism, data privacy, algorithmic bias, and academic integrity. This paper examines how Generative AI is transforming research methodology in higher education. Using a conceptua"
-  },
-  {
-   "uid": "b2f60d69e78cf92a",
-   "titre": "Research Ethics, Academic Integrity and the Responsible Use of Artificial Intelligence in Education",
-   "source": "OpenAlex",
-   "date": "2026-12-18",
-   "auteurs": "Shilpa Kabra",
-   "url": "https://doi.org/10.5281/zenodo.25301757",
-   "resume": "The increasing use of intelligence (especially generative AI) is changing the way students, teachers and researchers search for information, analyse data and transfer knowledge. Technology can speed things up, aid in writing and include more people in research. However, at this point, its use creates concerns about originality, plagiarism, fabricated sources, data security, prejudice, authorship and accountability. This paper addresses this connection between research morality, academic integrity, and responsible use of intelligence in universities. It outlines the principles of ethical research, reminds one of the main types of academic misconduct and considers the opportunities and risks o"
-  },
-  {
-   "uid": "f1ecc3c63cd49d5a",
-   "titre": "Quel(s) français en lycée professionnel ?",
-   "source": "Éduveille",
-   "date": "2026-12-18",
-   "auteurs": "Claire Ravez",
-   "url": "https://eduveille.hypotheses.org/25267",
-   "resume": "Ce texte a été publié la première fois en septembre-octobre 2026 dans la rubrique “Actualité de la recherche” des Cahiers pédagogiques (n°607)."
+   "date": "2026-12-19",
+   "auteurs": "Cendrine Mercier",
+   "url": "https://hal.science/hal-05916860v1",
+   "resume": "Ce rapport intermédiaire de recherche interroge le paradoxe de l’attractivité esthétique des productions visuelles et audiovisuelles générées par intelligence artificielle. Les premiers résultats d’une enquête exploratoire auprès de 48 répondants mettent en évidence une forte homogénéisation perçue des productions (93,8 %), un sentiment de déjà-vu (95,8 %), une lassitude (66,7 %) et un manque d’authenticité perçue (74,5 %). L’analyse de ces premières tendances a fait émerger une proposition conceptuelle originale, nommée « effet Chouville », illustrée par trois références cinématographiques et audiovisuelles : Le Grinch (Howard, 2000), l’épisode Chute libre de la série Black Mirror (Jones et"
   }
  ]
 }
