@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-19T19:08+00:00",
+ "genere": "2026-12-20T19:23+00:00",
  "profil": {
   "missions": "Professeur d'histoire-géographie et EMC en Polynésie française, au collège et au lycée. Classes cette année : 6e, 2nde, 1re générale. Programmes concernés — 6e : premiers États et premières écritures, mondes grec et romain, naissance des monothéismes ; habiter une métropole, des espaces à fortes contraintes, le littoral, le monde habité. 2nde : Méditerranée antique et médiévale, ouverture atlantique, Renaissance et Réforme, État moderne, Lumières et révolutions ; sociétés et environnements (risques, ressources, eau), territoires dans la mondialisation, mobilités, Afrique australe. 1re générale : Europe face aux révolutions, nation, industrialisation, IIIe République, colonisation, Première Guerre mondiale ; métropolisation, espaces productifs, espaces ruraux, Chine. EMC : libertés, droit, laïcité, citoyenneté, engagement. Suit aussi le numérique éducatif (IA générative, RGPD scolaire, ENT, PIX).",
   "criteres": "À VALORISER : documents directement exploitables en classe à ces niveaux (études de cas, cartes, croquis, données chiffrées récentes, sources historiques, articles de synthèse scientifique fiables) ; actualité scientifique en histoire et en géographie qui renouvelle un chapitre du programme ; didactique de l'histoire-géographie et de l'EMC ; tout ce qui concerne le Pacifique, l'Océanie et la Polynésie (histoire, risques, ressources, littoraux, insularité) ; usages pédagogiques de l'IA et du numérique en classe d'histoire-géographie. À ÉCARTER : actualité syndicale, carrière, gestion administrative ; recherche trop pointue pour être transposée au collège ou au lycée ; actualité politique sans lien avec un chapitre ou avec l'EMC ; enseignement supérieur sans transfert possible ; premier degré, sauf transfert direct vers la 6e ; sujets techniques sans usage pédagogique.",
@@ -8,22 +8,13 @@
  },
  "items": [
   {
-   "uid": "113488c42ef61ec0",
-   "titre": "Le Traité d’harmonie théorique et pratique de Théodore Dubois (1921) comme manifestation tardive d’une tradition théorique et didactique du XIXe siècle",
-   "source": "HAL",
-   "date": "2026-12-19",
-   "auteurs": "Marc Rigaudière",
-   "url": "https://shs.hal.science/halshs-05917018v1",
-   "resume": "Le Traité d’harmonie de Théodore Dubois (1837-1924), bien que publié en 1921, est l’expression d’une volonté de pérenniser une certaine conception de l’enseignement de l’harmonie qui s’est affirmée en France, et plus particulièrement à Paris, entre 1850 et 1880. Cet article vise à mettre en évidence l’attachement de Théodore Dubois à la conception théorique et pédagogique de cette période, mais plus généralement au monde musical académique dont il a fait partie, et dans lequel il s’est pleinement épanoui. Il documente la relation privilégiée qui lie Dubois à Henri Reber, un théoricien qui n’a pas été son professeur, mais dans l’enseignement duquel il voyait un modèle presque parfait, qu’il n"
-  },
-  {
-   "uid": "896c6a1c20f90626",
-   "titre": "L’effet Chouville : le paradoxe de l’attractivité esthétique des productions générées par intelligence artificielle",
-   "source": "HAL",
-   "date": "2026-12-19",
-   "auteurs": "Cendrine Mercier",
-   "url": "https://hal.science/hal-05916860v1",
-   "resume": "Ce rapport intermédiaire de recherche interroge le paradoxe de l’attractivité esthétique des productions visuelles et audiovisuelles générées par intelligence artificielle. Les premiers résultats d’une enquête exploratoire auprès de 48 répondants mettent en évidence une forte homogénéisation perçue des productions (93,8 %), un sentiment de déjà-vu (95,8 %), une lassitude (66,7 %) et un manque d’authenticité perçue (74,5 %). L’analyse de ces premières tendances a fait émerger une proposition conceptuelle originale, nommée « effet Chouville », illustrée par trois références cinématographiques et audiovisuelles : Le Grinch (Howard, 2000), l’épisode Chute libre de la série Black Mirror (Jones et"
+   "uid": "a208500a6c8cc633",
+   "titre": "Using Stad Method for Enhancing Students' Interest and Academic Performance in History among Secondary Schools in Katsina State",
+   "source": "OpenAlex",
+   "date": "2026-12-20",
+   "auteurs": "Yusuf Danladi Mohammed",
+   "url": "https://doi.org/10.5281/zenodo.25380307",
+   "resume": "Students’ low interest and underperformance in senior secondary History have resulted from the prevalent use of teacher-centered instructional methods in Katsina state schools. This study investigated the effect of the Students Team-Achievement Divisions (STAD) a cooperative learning method on History students’ interest and academic performance in Katsina state. A quasi-experimental, pretest-posttest, non-equivalent control group research design was used for the research. The sample of 168 Senior Secondary School two (SSSII) History students were selected from four (4) intact classes in two public co-educational schools in Katsina and Dutsin-Ma Zonal Education Quality Assurance offices. The "
   }
  ]
 }
