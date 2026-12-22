@@ -1,5 +1,24 @@
 [
  {
+  "fichier": "veille-2026-12-22.mp3",
+  "date": "2026-12-22",
+  "pubdate": "Tue, 22 Dec 2026 06:04:29 -1000",
+  "titre": "Veille du 22 décembre",
+  "description": "1 article(s) retenu(s) pour la classe.",
+  "duree": "00:01:36",
+  "taille": 576576,
+  "items": [
+   {
+    "uid": "9ee7c2d9676edcf1",
+    "titre": "Entre les temps du vécu et le temps historien, quelle place pour la durée dans l'enseignement de l'histoire ?",
+    "url": "https://hal.science/hal-05919239v1",
+    "source": "HAL",
+    "score": 60,
+    "raison": "Réflexion didactique d'Erwan Desnos sur la place de la durée dans l'enseignement de l'histoire, utile pour penser la frise et le rapport au temps des élèves de sixième, de seconde et de première."
+   }
+  ]
+ },
+ {
   "fichier": "veille-2026-12-21.mp3",
   "date": "2026-12-21",
   "pubdate": "Mon, 21 Dec 2026 06:04:06 -1000",
@@ -526,25 +545,6 @@
     "source": "Les Clionautes",
     "score": 82,
     "raison": "Une table ronde qui dépasse le commerce triangulaire pour étudier les produits et les espaces de la traite coloniale, utile en seconde (ouverture atlantique) et en première (colonisation)."
-   }
-  ]
- },
- {
-  "fichier": "veille-2026-12-07.mp3",
-  "date": "2026-12-07",
-  "pubdate": "Mon, 07 Dec 2026 06:09:13 -1000",
-  "titre": "Veille du 7 décembre",
-  "description": "1 article(s) retenu(s) pour la classe.",
-  "duree": "00:02:44",
-  "taille": 984528,
-  "items": [
-   {
-    "uid": "54aef7cd5a7d8c90",
-    "titre": "Le thon et l’atome : contrôle radiologique et gestion du risque sur les sites de tirs en Polynésie française (1966-1996)",
-    "url": "https://hal.science/hal-05897033v1",
-    "source": "HAL",
-    "score": 68,
-    "raison": "Un cas local sur le Centre d'expérimentation du Pacifique, utile pour croiser colonisation, risques et mémoire en première, et pour un travail sur sources en EMC."
    }
   ]
  }
