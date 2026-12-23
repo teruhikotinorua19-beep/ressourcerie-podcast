@@ -1,20 +1,10 @@
 {
- "genere": "2026-12-22T20:52+00:00",
+ "genere": "2026-12-23T20:44+00:00",
  "profil": {
   "missions": "Professeur d'histoire-géographie et EMC en Polynésie française, au collège et au lycée. Classes cette année : 6e, 2nde, 1re générale. Programmes concernés — 6e : premiers États et premières écritures, mondes grec et romain, naissance des monothéismes ; habiter une métropole, des espaces à fortes contraintes, le littoral, le monde habité. 2nde : Méditerranée antique et médiévale, ouverture atlantique, Renaissance et Réforme, État moderne, Lumières et révolutions ; sociétés et environnements (risques, ressources, eau), territoires dans la mondialisation, mobilités, Afrique australe. 1re générale : Europe face aux révolutions, nation, industrialisation, IIIe République, colonisation, Première Guerre mondiale ; métropolisation, espaces productifs, espaces ruraux, Chine. EMC : libertés, droit, laïcité, citoyenneté, engagement. Suit aussi le numérique éducatif (IA générative, RGPD scolaire, ENT, PIX).",
   "criteres": "À VALORISER : documents directement exploitables en classe à ces niveaux (études de cas, cartes, croquis, données chiffrées récentes, sources historiques, articles de synthèse scientifique fiables) ; actualité scientifique en histoire et en géographie qui renouvelle un chapitre du programme ; didactique de l'histoire-géographie et de l'EMC ; tout ce qui concerne le Pacifique, l'Océanie et la Polynésie (histoire, risques, ressources, littoraux, insularité) ; usages pédagogiques de l'IA et du numérique en classe d'histoire-géographie. À ÉCARTER : actualité syndicale, carrière, gestion administrative ; recherche trop pointue pour être transposée au collège ou au lycée ; actualité politique sans lien avec un chapitre ou avec l'EMC ; enseignement supérieur sans transfert possible ; premier degré, sauf transfert direct vers la 6e ; sujets techniques sans usage pédagogique.",
   "score_minimum": 55,
   "max_retenus": 15
  },
- "items": [
-  {
-   "uid": "e957657ee19f00b4",
-   "titre": "Drone thermal mapping of submarine groundwater discharge around Mo'orea, French Polynesia: open data and code (Tier 1)",
-   "source": "OpenAlex",
-   "date": "2026-12-22",
-   "auteurs": "Florybeth Flores La Valle",
-   "url": "https://doi.org/10.5281/zenodo.25508910",
-   "resume": "This record contains the open (Tier 1) data and R code supporting La Valle et al., \"Island-wide thermal mapping of submarine groundwater discharge with drones: a scalable, community-informed workflow\" (Remote Sensing in Ecology and Conservation, in review). We mapped submarine groundwater discharge (SGD) around the coastline of Mo'orea, French Polynesia, with a thermal-infrared drone (DJI Mavic 3T) in 73 flights in May and June 2026, and validated the detected plumes against in situ water chemistry. The record includes: flight-level survey effort, conditions, solar elevation, tide and flight-line counts; metrics for the 203 manually traced plumes (type, area, thermal contrast, offshore exten"
-  }
- ]
+ "items": []
 }
