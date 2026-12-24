@@ -1,10 +1,20 @@
 {
- "genere": "2026-12-23T20:44+00:00",
+ "genere": "2026-12-24T20:41+00:00",
  "profil": {
   "missions": "Professeur d'histoire-géographie et EMC en Polynésie française, au collège et au lycée. Classes cette année : 6e, 2nde, 1re générale. Programmes concernés — 6e : premiers États et premières écritures, mondes grec et romain, naissance des monothéismes ; habiter une métropole, des espaces à fortes contraintes, le littoral, le monde habité. 2nde : Méditerranée antique et médiévale, ouverture atlantique, Renaissance et Réforme, État moderne, Lumières et révolutions ; sociétés et environnements (risques, ressources, eau), territoires dans la mondialisation, mobilités, Afrique australe. 1re générale : Europe face aux révolutions, nation, industrialisation, IIIe République, colonisation, Première Guerre mondiale ; métropolisation, espaces productifs, espaces ruraux, Chine. EMC : libertés, droit, laïcité, citoyenneté, engagement. Suit aussi le numérique éducatif (IA générative, RGPD scolaire, ENT, PIX).",
   "criteres": "À VALORISER : documents directement exploitables en classe à ces niveaux (études de cas, cartes, croquis, données chiffrées récentes, sources historiques, articles de synthèse scientifique fiables) ; actualité scientifique en histoire et en géographie qui renouvelle un chapitre du programme ; didactique de l'histoire-géographie et de l'EMC ; tout ce qui concerne le Pacifique, l'Océanie et la Polynésie (histoire, risques, ressources, littoraux, insularité) ; usages pédagogiques de l'IA et du numérique en classe d'histoire-géographie. À ÉCARTER : actualité syndicale, carrière, gestion administrative ; recherche trop pointue pour être transposée au collège ou au lycée ; actualité politique sans lien avec un chapitre ou avec l'EMC ; enseignement supérieur sans transfert possible ; premier degré, sauf transfert direct vers la 6e ; sujets techniques sans usage pédagogique.",
   "score_minimum": 55,
   "max_retenus": 15
  },
- "items": []
+ "items": [
+  {
+   "uid": "0985a3cbe299b822",
+   "titre": "Bilan 2025-2026 de l’activité du collectif Aggiornamento histoire-géographie",
+   "source": "Aggiornamento hist-géo",
+   "date": "2026-12-24",
+   "auteurs": "aggiornamento",
+   "url": "https://aggiornamento.hypotheses.org/5198",
+   "resume": "À la suite de la dissolution de l’Assemblée nationale par Emmanuel Macron le 9 juin 2024 et face à la menace imminente d’une arrivée au pouvoir de l’extrême droite en France, le collectif Aggiornamento histoire-géo, né en 2011, a repris de l’exercice après une période de veille. Il réunit des collègues du premier degré, de l’enseignement secondaire et de l’Université afin de réfléchir, avec un regard critique, informé et émanant du terrain, à l’enseignement de l’histoire, de la géographie et de l’EMC. Faire face […]"
+  }
+ ]
 }
