@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-25T20:35+00:00",
+ "genere": "2026-12-26T19:26+00:00",
  "profil": {
   "missions": "Professeur d'histoire-géographie et EMC en Polynésie française, au collège et au lycée. Classes cette année : 6e, 2nde, 1re générale. Programmes concernés — 6e : premiers États et premières écritures, mondes grec et romain, naissance des monothéismes ; habiter une métropole, des espaces à fortes contraintes, le littoral, le monde habité. 2nde : Méditerranée antique et médiévale, ouverture atlantique, Renaissance et Réforme, État moderne, Lumières et révolutions ; sociétés et environnements (risques, ressources, eau), territoires dans la mondialisation, mobilités, Afrique australe. 1re générale : Europe face aux révolutions, nation, industrialisation, IIIe République, colonisation, Première Guerre mondiale ; métropolisation, espaces productifs, espaces ruraux, Chine. EMC : libertés, droit, laïcité, citoyenneté, engagement. Suit aussi le numérique éducatif (IA générative, RGPD scolaire, ENT, PIX).",
   "criteres": "À VALORISER : documents directement exploitables en classe à ces niveaux (études de cas, cartes, croquis, données chiffrées récentes, sources historiques, articles de synthèse scientifique fiables) ; actualité scientifique en histoire et en géographie qui renouvelle un chapitre du programme ; didactique de l'histoire-géographie et de l'EMC ; tout ce qui concerne le Pacifique, l'Océanie et la Polynésie (histoire, risques, ressources, littoraux, insularité) ; usages pédagogiques de l'IA et du numérique en classe d'histoire-géographie. À ÉCARTER : actualité syndicale, carrière, gestion administrative ; recherche trop pointue pour être transposée au collège ou au lycée ; actualité politique sans lien avec un chapitre ou avec l'EMC ; enseignement supérieur sans transfert possible ; premier degré, sauf transfert direct vers la 6e ; sujets techniques sans usage pédagogique.",
@@ -8,31 +8,13 @@
  },
  "items": [
   {
-   "uid": "45fd551eff061fa2",
-   "titre": "L'expérience de pensée comme dispositif méthodologique de recherche en didactique : penser les possibles de l'action pédagogique",
-   "source": "HAL",
-   "date": "2026-12-25",
-   "auteurs": "Stéphane Cormier",
-   "url": "https://hal.science/hal-05921947v1",
-   "resume": "Elaborer une expérience de pensée consiste généralement à construire une situation fictive et/ou hypothétique, afin d'examiner mentalement ce qui pourrait se produire si certaines conditions étaient réunies. Elle repose conséquemment sur plusieurs caractéristiques spécifiques additionnelles ou non, telles que les suivantes : être une situation construite ou imaginée définit selon un contexte et des conditions initiales, être une mise à l'épreuve de certaines hypothèses, on examine dès lors ce qui pourrait arriver dans une situation donnée. Elle peut être aussi un raisonnement contrefactuel ou prospectif : on imagine alors des événements qui ne se sont pas nécessairement produits, mais qui po"
-  },
-  {
-   "uid": "c3d5514634d5da6c",
-   "titre": "Régénérer les élites par l’enseignement moral dans les lycées et collèges ? L’échec d’une réforme inspirée de l’éducation nouvelle (1944-1948)",
-   "source": "HAL",
-   "date": "2026-12-25",
-   "auteurs": "Yves Verneuil",
-   "url": "https://univ-lyon2.hal.science/hal-05921987v1",
-   "resume": "In 1944, moral and civic education was introduced into secondary education. In a context marked by efforts to democratise secondary education, this reform sought, on the one hand, to create the appearance of continuity between primary and secondary education and, on the other, to promote the “moral purification” of secondary schools in the aftermath of the Vichy regime’s propaganda. A curriculum was established in 1945 that distinguished between moral education and civic education. However, Gustave Monod, Director of Secondary Education at the Ministry of National Education, sought to use the introduction of moral education into secondary schooling as an opportunity to transform school life "
-  },
-  {
-   "uid": "5a8f3b503280e6cf",
-   "titre": "L’évolution du CAPES de sa création à nos jours",
-   "source": "HAL",
-   "date": "2026-12-25",
-   "auteurs": "Yves Verneuil",
-   "url": "https://univ-lyon2.hal.science/hal-05921996v1",
-   "resume": "Launched in 1950, the CAPES (Certificate of Aptitude for Secondary Education Teachers) remained stable until 1991, before undergoing regular reforms in line with successive changes in teacher training. The issue lies in determining what should be covered by competitive examinations and what should be covered by post-examination professional training. While ‘professionalisation’ of competitive examinations is the current trend—at the expense of academic tests—the 2025 reform is ambiguous. On one hand, it seems to lower scientific requirements by opening the CAPES examination to candidates with only 2.5 years of higher education; but on the other hand, it reestablishes the importance of scient"
+   "uid": "2573d1eb3ad28f6b",
+   "titre": "Epistemological Demarcation of Dalil, Tafsir, and Algorithmic Inference: Reconstructing Epistemic Literacy in Islamic Religious Education with Generative AI",
+   "source": "OpenAlex",
+   "date": "2026-12-26",
+   "auteurs": "Sunarsih Sunarsih",
+   "url": "https://doi.org/10.69930/jsi.v3i6.1050",
+   "resume": "A generative AI system can quote a Qur’anic verse accurately yet misattribute its interpretation. This critical integrative review develops a framework for evaluating individual claims in AI-generated answers in Islamic Religious Education. It combines a purposively selected bibliography with targeted searches during revision. The final synthesis draws on 29 original research reports, three source texts, and four secondary works. The analysis distinguishes the authenticity of a source, the validity of an interpretation, and the reasoning that links it to a new case. Dalil supplies normative grounds, tafsir offers a scholarly reading, and algorithmic inference generates text without conferrin"
   }
  ]
 }
