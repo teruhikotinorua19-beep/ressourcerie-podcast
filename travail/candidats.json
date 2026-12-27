@@ -1,20 +1,10 @@
 {
- "genere": "2026-12-26T19:26+00:00",
+ "genere": "2026-12-27T19:50+00:00",
  "profil": {
   "missions": "Professeur d'histoire-géographie et EMC en Polynésie française, au collège et au lycée. Classes cette année : 6e, 2nde, 1re générale. Programmes concernés — 6e : premiers États et premières écritures, mondes grec et romain, naissance des monothéismes ; habiter une métropole, des espaces à fortes contraintes, le littoral, le monde habité. 2nde : Méditerranée antique et médiévale, ouverture atlantique, Renaissance et Réforme, État moderne, Lumières et révolutions ; sociétés et environnements (risques, ressources, eau), territoires dans la mondialisation, mobilités, Afrique australe. 1re générale : Europe face aux révolutions, nation, industrialisation, IIIe République, colonisation, Première Guerre mondiale ; métropolisation, espaces productifs, espaces ruraux, Chine. EMC : libertés, droit, laïcité, citoyenneté, engagement. Suit aussi le numérique éducatif (IA générative, RGPD scolaire, ENT, PIX).",
   "criteres": "À VALORISER : documents directement exploitables en classe à ces niveaux (études de cas, cartes, croquis, données chiffrées récentes, sources historiques, articles de synthèse scientifique fiables) ; actualité scientifique en histoire et en géographie qui renouvelle un chapitre du programme ; didactique de l'histoire-géographie et de l'EMC ; tout ce qui concerne le Pacifique, l'Océanie et la Polynésie (histoire, risques, ressources, littoraux, insularité) ; usages pédagogiques de l'IA et du numérique en classe d'histoire-géographie. À ÉCARTER : actualité syndicale, carrière, gestion administrative ; recherche trop pointue pour être transposée au collège ou au lycée ; actualité politique sans lien avec un chapitre ou avec l'EMC ; enseignement supérieur sans transfert possible ; premier degré, sauf transfert direct vers la 6e ; sujets techniques sans usage pédagogique.",
   "score_minimum": 55,
   "max_retenus": 15
  },
- "items": [
-  {
-   "uid": "2573d1eb3ad28f6b",
-   "titre": "Epistemological Demarcation of Dalil, Tafsir, and Algorithmic Inference: Reconstructing Epistemic Literacy in Islamic Religious Education with Generative AI",
-   "source": "OpenAlex",
-   "date": "2026-12-26",
-   "auteurs": "Sunarsih Sunarsih",
-   "url": "https://doi.org/10.69930/jsi.v3i6.1050",
-   "resume": "A generative AI system can quote a Qur’anic verse accurately yet misattribute its interpretation. This critical integrative review develops a framework for evaluating individual claims in AI-generated answers in Islamic Religious Education. It combines a purposively selected bibliography with targeted searches during revision. The final synthesis draws on 29 original research reports, three source texts, and four secondary works. The analysis distinguishes the authenticity of a source, the validity of an interpretation, and the reasoning that links it to a new case. Dalil supplies normative grounds, tafsir offers a scholarly reading, and algorithmic inference generates text without conferrin"
-  }
- ]
+ "items": []
 }
