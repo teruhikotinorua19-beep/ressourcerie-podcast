@@ -1,5 +1,56 @@
 [
  {
+  "fichier": "veille-2026-12-29.mp3",
+  "date": "2026-12-29",
+  "pubdate": "Tue, 29 Dec 2026 06:04:22 -1000",
+  "titre": "Veille du 29 décembre",
+  "description": "5 article(s) retenu(s) pour la classe.",
+  "duree": "00:03:08",
+  "taille": 1130688,
+  "items": [
+   {
+    "uid": "bc7a1b9f39d257ac",
+    "titre": "Étude de cas. La faune d’une métropole mondiale : les animaux à Melbourne",
+    "url": "https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/changement-global/geographie-des-animaux/la-faune-d-une-metropole-mondiale-les-animaux-a-melbourne",
+    "source": "Géoconfluences",
+    "score": 82,
+    "raison": "Étude de cas prête à l'emploi sur une métropole mondiale, Melbourne, entre étalement urbain et cohabitation avec la faune : utile en sixième pour habiter une métropole et en première pour la métropolisation."
+   },
+   {
+    "uid": "6d2b7df3cb9102dd",
+    "titre": "Quels outils pour la cartographie numérique avec les élèves ?",
+    "url": "https://geoconfluences.ens-lyon.fr/actualites/veille/revues-de-presse/outils-cartographie-numerique",
+    "source": "Géoconfluences",
+    "score": 75,
+    "raison": "Panorama d'outils de cartographie numérique à utiliser avec les élèves, mis à jour en décembre, pour les croquis et les cartes en sixième, seconde et première."
+   },
+   {
+    "uid": "1a6d9e49817899b0",
+    "titre": "Sept nouvelles entrées de glossaire sur les mobilités",
+    "url": "https://geoconfluences.ens-lyon.fr/actualites/veille/liens/sept-nouvelles-entrees-de-glossaire-sur-les-mobilites",
+    "source": "Géoconfluences",
+    "score": 66,
+    "raison": "Sept nouvelles définitions sur les mobilités, utiles pour fixer le vocabulaire du chapitre sur les mobilités en seconde."
+   },
+   {
+    "uid": "c8ad066f0e3ea57e",
+    "titre": "Le rapport 2026 sur les inégalités dans le monde",
+    "url": "https://geoconfluences.ens-lyon.fr/actualites/veille/parutions/le-rapport-2026-sur-les-inegalites-dans-le-monde",
+    "source": "Géoconfluences",
+    "score": 62,
+    "raison": "Données récentes sur l'accroissement des inégalités mondiales, mobilisables en seconde et en première pour discuter des territoires dans la mondialisation."
+   },
+   {
+    "uid": "1a5fdab95ce36adc",
+    "titre": "Les mots de Géoconfluences en 2026",
+    "url": "https://geoconfluences.ens-lyon.fr/actualites/veille/breves/mots-glossaire-2026",
+    "source": "Géoconfluences",
+    "score": 60,
+    "raison": "Le mot de l'année est État de droit : une entrée de glossaire à relier à l'EMC, sur le droit et les libertés."
+   }
+  ]
+ },
+ {
   "fichier": "veille-2026-12-28.mp3",
   "date": "2026-12-28",
   "pubdate": "Mon, 28 Dec 2026 06:04:17 -1000",
@@ -542,41 +593,6 @@
     "source": "Café pédagogique",
     "score": 56,
     "raison": "Réflexion sur l'arrivée de l'IA en classe sans fragiliser les savoirs fondamentaux : utile pour décider quels usages du numérique introduire dans tes séquences."
-   }
-  ]
- },
- {
-  "fichier": "veille-2026-12-14.mp3",
-  "date": "2026-12-14",
-  "pubdate": "Mon, 14 Dec 2026 06:09:20 -1000",
-  "titre": "Veille du 14 décembre",
-  "description": "3 article(s) retenu(s) pour la classe.",
-  "duree": "00:03:16",
-  "taille": 1175904,
-  "items": [
-   {
-    "uid": "de2aec26be67bdc2",
-    "titre": "Droits de l’enfant : une Convention trop souvent oubliée",
-    "url": "https://www.cafepedagogique.net/2026/12/14/droits-de-lenfant-une-convention-trop-souvent-oubliee/",
-    "source": "Café pédagogique",
-    "score": 72,
-    "raison": "La Convention internationale des droits de l'enfant comme boussole des politiques éducatives : un appui direct pour les séquences d'EMC sur les droits et les libertés, de la sixième à la première."
-   },
-   {
-    "uid": "7db940950fbc0f9f",
-    "titre": "Strasbourg : l’affaire du collier de Marie-Antoinette s’expose",
-    "url": "https://www.cafepedagogique.net/2026/12/14/strasbourg-laffaire-du-collier-de-marie-antoinette-sexpose/",
-    "source": "Café pédagogique",
-    "score": 63,
-    "raison": "Exposition sur l'affaire du collier de la reine en mille sept cent quatre-vingt-cinq : un document de contexte pour la fin de l'Ancien Régime et les Lumières en seconde, et la Révolution en première."
-   },
-   {
-    "uid": "f1cbbc919858fa34",
-    "titre": "Emancipations lycéennes avec Simone de Beauvoir",
-    "url": "https://www.cafepedagogique.net/2026/12/14/emancipations-lyceennes-avec-simone-de-beauvoir/",
-    "source": "Café pédagogique",
-    "score": 56,
-    "raison": "Sujet de débat sur l'émancipation avec Simone de Beauvoir, à adapter en EMC au lycée autour des libertés et de l'engagement."
    }
   ]
  }
