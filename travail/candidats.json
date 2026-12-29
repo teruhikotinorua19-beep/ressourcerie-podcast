@@ -1,10 +1,146 @@
 {
- "genere": "2026-12-27T19:50+00:00",
+ "genere": "2026-12-29T00:13+00:00",
  "profil": {
   "missions": "Professeur d'histoire-géographie et EMC en Polynésie française, au collège et au lycée. Classes cette année : 6e, 2nde, 1re générale. Programmes concernés — 6e : premiers États et premières écritures, mondes grec et romain, naissance des monothéismes ; habiter une métropole, des espaces à fortes contraintes, le littoral, le monde habité. 2nde : Méditerranée antique et médiévale, ouverture atlantique, Renaissance et Réforme, État moderne, Lumières et révolutions ; sociétés et environnements (risques, ressources, eau), territoires dans la mondialisation, mobilités, Afrique australe. 1re générale : Europe face aux révolutions, nation, industrialisation, IIIe République, colonisation, Première Guerre mondiale ; métropolisation, espaces productifs, espaces ruraux, Chine. EMC : libertés, droit, laïcité, citoyenneté, engagement. Suit aussi le numérique éducatif (IA générative, RGPD scolaire, ENT, PIX).",
   "criteres": "À VALORISER : documents directement exploitables en classe à ces niveaux (études de cas, cartes, croquis, données chiffrées récentes, sources historiques, articles de synthèse scientifique fiables) ; actualité scientifique en histoire et en géographie qui renouvelle un chapitre du programme ; didactique de l'histoire-géographie et de l'EMC ; tout ce qui concerne le Pacifique, l'Océanie et la Polynésie (histoire, risques, ressources, littoraux, insularité) ; usages pédagogiques de l'IA et du numérique en classe d'histoire-géographie. À ÉCARTER : actualité syndicale, carrière, gestion administrative ; recherche trop pointue pour être transposée au collège ou au lycée ; actualité politique sans lien avec un chapitre ou avec l'EMC ; enseignement supérieur sans transfert possible ; premier degré, sauf transfert direct vers la 6e ; sujets techniques sans usage pédagogique.",
   "score_minimum": 55,
   "max_retenus": 15
  },
- "items": []
+ "items": [
+  {
+   "uid": "70de6c1ef471bd1f",
+   "titre": "La formation aux enjeux éducatifs de la citoyenneté « globale ». Le croisement des cadres professionnels (encadrement éducatif/enseignement moral et civique) comme levier de problématisation ?",
+   "source": "HAL",
+   "date": "2026-12-28",
+   "auteurs": "Gaïd Andro, Céline Chauvigné",
+   "url": "https://hal.science/hal-05923440v1",
+   "resume": ""
+  },
+  {
+   "uid": "cb7746dc043245f0",
+   "titre": "CSE : les élections des représentants lycéens se tiendront du 22 mars au 5 avril 2027",
+   "source": "Café pédagogique",
+   "date": "2026-12-28",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/28/cse-les-elections-des-representants-lyceens-se-tiendront-du-22-mars-au-5-avril-2027/",
+   "resume": "Le calendrier des élections des représentants lycéens au Conseil supérieur de l’éducation (CSE) est fixé. Le scrutin se déroulera exclusivement par voie électronique du 22 mars au 5 avril 2027.\n L’article CSE : les élections des représentants lycéens se tiendront du 22 mars au 5 avril 2027 est apparu en premier sur Le Café pédagogique ."
+  },
+  {
+   "uid": "1950fd051e6bb691",
+   "titre": "ONISEP : les directions territoriales supprimées au 1er janvier 2027",
+   "source": "Café pédagogique",
+   "date": "2026-12-28",
+   "auteurs": "Café pédagogique",
+   "url": "https://www.cafepedagogique.net/2026/12/28/onisep-les-directions-territoriales-supprimees-au-1er-janvier-2027/",
+   "resume": "L’Onisep n’en finit pas de se réorganiser. Un décret du 21 décembre 2026, publié au Journal officiel du 23 décembre, acte la suppression des directions territoriales de l’établissement dans chaque\n L’article ONISEP : les directions territoriales supprimées au 1er janvier 2027 est apparu en premier sur Le Café pédagogique ."
+  },
+  {
+   "uid": "30ed728923c148c5",
+   "titre": "Six élections présidentielles en Afrique en 2027",
+   "source": "Géoconfluences",
+   "date": "2026-12-17",
+   "auteurs": "",
+   "url": "https://geoconfluences.ens-lyon.fr/actualites/veille/liens/6-elections-presidentielles-en-afrique-en-2027",
+   "resume": "Le site \"LAM en cartes\" du laboratoire LAM (Les Afriques dans le Monde) propose une veille permanente sur les élections du continent africain, réalisant pour chacune une série de cartes et d’interprétation sur les résultats. En 2027, six élections présidentielles devraient avoir lieu, en attendant le retour de l’ordre constitutionnel au Sahel."
+  },
+  {
+   "uid": "1a5fdab95ce36adc",
+   "titre": "Les mots de Géoconfluences en 2026",
+   "source": "Géoconfluences",
+   "date": "2026-12-17",
+   "auteurs": "",
+   "url": "https://geoconfluences.ens-lyon.fr/actualites/veille/breves/mots-glossaire-2026",
+   "resume": "94 nouveaux mots ou expressions sont entrés dans le glossaire de Géoconfluences en 2026, qui contient désormais 1795 entrées. Le mot de l’année est \"État de droit\"."
+  },
+  {
+   "uid": "5925539117b82486",
+   "titre": "Parutions papier en géographie — automne 2026",
+   "source": "Géoconfluences",
+   "date": "2026-12-15",
+   "auteurs": "",
+   "url": "https://geoconfluences.ens-lyon.fr/actualites/veille/parutions/parutions-papier-en-geographie-automne-2026",
+   "resume": "Parmi les thèmes abordés dans les livres en français parus cet automne : alimentation, animaux fabuleux, climat, forêts, nuit, villes, rue, transition, Afrique, Bruxelles, Mali, Vietnam, Monde..."
+  },
+  {
+   "uid": "c3a4a16d772038d7",
+   "titre": "La remontée de l’extrême droite aux élections législatives en Espagne, un tournant pour l’Europe et le rapport à l’Histoire ?",
+   "source": "Géoconfluences",
+   "date": "2026-12-14",
+   "auteurs": "",
+   "url": "https://geoconfluences.ens-lyon.fr/actualites/veille/breves/la-remontee-de-l-extreme-droite-aux-elections-legislatives-en-espagne",
+   "resume": "Au terme des élections législatives anticipées convoquées par le Premier Ministre socialiste Pedro Sanchez, le parti d’extrême droite Vox et le Parti populaire (de droite) ont obtenu, s’ils s’allient, une majorité parlementaire. Formation libérale en économie, nationaliste et ultra-conservatrice sur les questions sociales, Vox porte un programme fondé sur la défense de l’identité espagnole et le rejet de l’immigration."
+  },
+  {
+   "uid": "4e160e8aab62e14e",
+   "titre": "L'Europe et le désordre mondial actuel",
+   "source": "Géoconfluences",
+   "date": "2026-12-14",
+   "auteurs": "",
+   "url": "https://geoconfluences.ens-lyon.fr/actualites/ageoda/leurope-et-le-desordre-mondial-actuel",
+   "resume": "Café géo"
+  },
+  {
+   "uid": "bc7a1b9f39d257ac",
+   "titre": "Étude de cas. La faune d’une métropole mondiale : les animaux à Melbourne",
+   "source": "Géoconfluences",
+   "date": "2026-12-11",
+   "auteurs": "",
+   "url": "https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/changement-global/geographie-des-animaux/la-faune-d-une-metropole-mondiale-les-animaux-a-melbourne",
+   "resume": "Melbourne est une métropole mondiale en forte croissance, où les humains cohabitent avec une grande variété d’espèces animales, endémiques ou non. L'étalement urbain favorise les rencontres, qui peuvent être conflictuelles, tout en réduisant l’habitat des espèces sauvages. Les mesures de protection, variées, associent souvent conservation et valorisation de la nature dans l’image de la ville, alors que l’Australie est un contributeur majeur du changement climatique."
+  },
+  {
+   "uid": "1a6d9e49817899b0",
+   "titre": "Sept nouvelles entrées de glossaire sur les mobilités",
+   "source": "Géoconfluences",
+   "date": "2026-12-09",
+   "auteurs": "",
+   "url": "https://geoconfluences.ens-lyon.fr/actualites/veille/liens/sept-nouvelles-entrees-de-glossaire-sur-les-mobilites",
+   "resume": "Sept entrées rédigées par Raymond Woessner ont rejoint le glossaire de Géoconfluences en décembre 2026."
+  },
+  {
+   "uid": "6d2b7df3cb9102dd",
+   "titre": "Quels outils pour la cartographie numérique avec les élèves ?",
+   "source": "Géoconfluences",
+   "date": "2026-12-08",
+   "auteurs": "",
+   "url": "https://geoconfluences.ens-lyon.fr/actualites/veille/revues-de-presse/outils-cartographie-numerique",
+   "resume": "Dernière mise à jour : décembre 2026. Publication initiale : décembre 2017"
+  },
+  {
+   "uid": "83f32596442c4331",
+   "titre": "Études de cas",
+   "source": "Géoconfluences",
+   "date": "2026-12-07",
+   "auteurs": "",
+   "url": "https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/geographie-du-politique/etudes-de-cas",
+   "resume": ""
+  },
+  {
+   "uid": "1450ebc505665d4c",
+   "titre": "Du bois sous la glace. Que nous disent les arbres subfossiles d'origine glaciaire du climat Holocène ?",
+   "source": "Géoconfluences",
+   "date": "2026-12-07",
+   "auteurs": "",
+   "url": "https://geoconfluences.ens-lyon.fr/actualites/ageoda/du-bois-sous-la-glace-que-nous-disent-les-arbres-subfossiles-dorigine-glaciaire-du-climat-holocene",
+   "resume": "Café géo"
+  },
+  {
+   "uid": "dd2e2d6fb83a2fe5",
+   "titre": "Carte à la une. La frontière ressentie : ruptures et continuités entre Estonie et Russie à Narva",
+   "source": "Géoconfluences",
+   "date": "2026-12-07",
+   "auteurs": "",
+   "url": "https://geoconfluences.ens-lyon.fr/informations-scientifiques/a-la-une/carte-a-la-une/la-frontiere-ressentie-ruptures-et-continuites-entre-estonie-et-russie-a-narva",
+   "resume": "Après un voyage en train et en bus à l'intérieur de l'Europe de Schengen, les auteurs racontent à la première personne le franchissement de la frontière externe de l'Union européenne, entre Estonie et Russie. Suite à l'invasion de l'Ukraine par la Russie, de nombreuses frontières ont fermé ou se sont durcies. Celle entre Narva et Ivangorod a retrouvé une matéralité présentée ici à travers une géographie du ressenti."
+  },
+  {
+   "uid": "c8ad066f0e3ea57e",
+   "titre": "Le rapport 2026 sur les inégalités dans le monde",
+   "source": "Géoconfluences",
+   "date": "2026-12-04",
+   "auteurs": "",
+   "url": "https://geoconfluences.ens-lyon.fr/actualites/veille/parutions/le-rapport-2026-sur-les-inegalites-dans-le-monde",
+   "resume": "Le rapport produit par le World Inequality Lab dresse depuis 2018 l’état des lieux des inégalités dans le monde. Depuis la première édition, les auteurs font le constat d’un accroissement des inégalités, principalement mesuré par la croissance démesurée des revenus des plus riches, comparativement à ceux de toutes les autres catégories. Ils recommandent notamment une taxation sur les plus hauts revenus."
+  }
+ ]
 }
