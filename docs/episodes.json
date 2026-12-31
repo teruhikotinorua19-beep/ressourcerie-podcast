@@ -1,5 +1,48 @@
 [
  {
+  "fichier": "veille-2026-12-31.mp3",
+  "date": "2026-12-31",
+  "pubdate": "Thu, 31 Dec 2026 06:04:09 -1000",
+  "titre": "Veille du 31 décembre — rappel",
+  "description": "Rappel : 4 article(s) déjà présentés.",
+  "duree": "00:02:10",
+  "taille": 782784,
+  "items": [
+   {
+    "uid": "e044a205cb9e6dc0",
+    "titre": "Conférence à l'Académie des sciences d'outre-mer « Le rāhui : institution historique, sociale et politique à forte valeur socio-écologique contemporaine »",
+    "url": "https://hal.science/hal-05835798v1",
+    "source": "HAL",
+    "score": 88,
+    "raison": "Le rāhui, mise en jachère traditionnelle des terres et des mers réhabilitée en Polynésie, nourrit un cas d'étude local sur les littoraux, les ressources et l'EMC en sixième et en seconde."
+   },
+   {
+    "uid": "67720f7f3b60623b",
+    "titre": "Un organisme transnational pour une bombe française : le Centre d’expérimentation du Pacifique et ses fournisseurs étrangers au temps des essais nucléaires atmosphériques (1962-1974)",
+    "url": "https://hal.science/hal-05871572v1",
+    "source": "HAL",
+    "score": 88,
+    "raison": "Étude d'archives sur le Centre d'expérimentation du Pacifique et ses fournisseurs américains et britanniques, utile en première pour la puissance et la diplomatie, et pour contextualiser les essais nucléaires en Polynésie avec les élèves."
+   },
+   {
+    "uid": "ab060a5a2ba3c1f6",
+    "titre": "Il y a 70 ans, le fiasco franco-britannique de Suez : une leçon pour Washington face à l’Iran",
+    "url": "https://theconversation.com/il-y-a-70-ans-le-fiasco-franco-britannique-de-suez-une-lecon-pour-washington-face-a-liran-295809",
+    "source": "The Conversation — Histoire",
+    "score": 82,
+    "raison": "Suez en mille neuf cent cinquante-six sert de cas d'étude pour la décolonisation et la guerre froide en première, avec un parallèle d'actualité avec l'Iran pour travailler l'esprit critique."
+   },
+   {
+    "uid": "82079082ffe91e10",
+    "titre": "Coutume judiciaire et pratiques autochtones en pays Mā’ohi : l’exemple des lagons",
+    "url": "https://hal.science/hal-05820763v1",
+    "source": "HAL",
+    "score": 82,
+    "raison": "Les normes anciennes sur l'usage des lagons en Polynésie croisent le droit d'aujourd'hui : un cas local pour le littoral en sixième et pour le droit en EMC."
+   }
+  ]
+ },
+ {
   "fichier": "veille-2026-12-30.mp3",
   "date": "2026-12-30",
   "pubdate": "Wed, 30 Dec 2026 06:04:26 -1000",
@@ -558,49 +601,6 @@
     "source": "OpenAlex",
     "score": 66,
     "raison": "Étude sur des élèves du secondaire qui créent des projets de patrimoine local avec l'IA générative et la réalité augmentée pour mener une enquête historique : une piste concrète pour l'usage de l'IA en histoire-géographie, du lycée à la seconde et à la première."
-   }
-  ]
- },
- {
-  "fichier": "veille-2026-12-16.mp3",
-  "date": "2026-12-16",
-  "pubdate": "Wed, 16 Dec 2026 06:09:13 -1000",
-  "titre": "Veille du 16 décembre",
-  "description": "4 article(s) retenu(s) pour la classe.",
-  "duree": "00:03:23",
-  "taille": 1216512,
-  "items": [
-   {
-    "uid": "207a56e2a67241c0",
-    "titre": "Podcasts : Ginette Kolinka : une voix contre l’oubli",
-    "url": "https://www.cafepedagogique.net/2026/12/16/podcasts-ginette-kolinka-une-voix-contre-loubli/",
-    "source": "Café pédagogique",
-    "score": 72,
-    "raison": "Série de podcasts de France Culture avec le témoignage de Ginette Kolinka, rescapée des camps, disparue le 9 décembre : un document oral pour la Seconde Guerre mondiale et l'EMC, mémoire et engagement."
-   },
-   {
-    "uid": "4b7bfec03754e91c",
-    "titre": "Empathy-based teaching as a truth-telling practice: lessons from teaching the transatlantic slave trade in a post-colonial context",
-    "url": "https://doi.org/10.14324/herj.23.1.33",
-    "source": "OpenAlex",
-    "score": 68,
-    "raison": "Étude d'une pédagogie fondée sur l'empathie et le récit pour enseigner la traite atlantique en classe de lycée : des pistes pour l'ouverture atlantique en seconde."
-   },
-   {
-    "uid": "45e7eb03f4bd7dcc",
-    "titre": "Nouveaux programmes de SNT et PIX IA",
-    "url": "https://www.cafepedagogique.net/2026/12/16/nouveaux-programmes-de-snt-et-pix-ia/",
-    "source": "Café pédagogique",
-    "score": 62,
-    "raison": "Le projet de programme de SNT en seconde et le dispositif Pix IA : utile pour suivre l'enseignement de l'IA et son articulation avec les cours."
-   },
-   {
-    "uid": "07ab94bfc01783c9",
-    "titre": "Finistère : les trombinoscopes d’élèves ont été détruits",
-    "url": "https://www.cafepedagogique.net/2026/12/16/finistere-les-trombinoscopes-deleves-ont-ete-detruits/",
-    "source": "Café pédagogique",
-    "score": 56,
-    "raison": "Cas concret de protection des données d'élèves : les trombinoscopes détruits à la demande du parquet, à mobiliser en EMC sur le droit et les libertés numériques."
    }
   ]
  }
