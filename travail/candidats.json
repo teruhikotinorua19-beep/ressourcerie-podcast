@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-30T21:26+00:00",
+ "genere": "2026-12-31T21:25+00:00",
  "profil": {
   "missions": "Professeur d'histoire-géographie et EMC en Polynésie française, au collège et au lycée. Classes cette année : 6e, 2nde, 1re générale. Programmes concernés — 6e : premiers États et premières écritures, mondes grec et romain, naissance des monothéismes ; habiter une métropole, des espaces à fortes contraintes, le littoral, le monde habité. 2nde : Méditerranée antique et médiévale, ouverture atlantique, Renaissance et Réforme, État moderne, Lumières et révolutions ; sociétés et environnements (risques, ressources, eau), territoires dans la mondialisation, mobilités, Afrique australe. 1re générale : Europe face aux révolutions, nation, industrialisation, IIIe République, colonisation, Première Guerre mondiale ; métropolisation, espaces productifs, espaces ruraux, Chine. EMC : libertés, droit, laïcité, citoyenneté, engagement. Suit aussi le numérique éducatif (IA générative, RGPD scolaire, ENT, PIX).",
   "criteres": "À VALORISER : documents directement exploitables en classe à ces niveaux (études de cas, cartes, croquis, données chiffrées récentes, sources historiques, articles de synthèse scientifique fiables) ; actualité scientifique en histoire et en géographie qui renouvelle un chapitre du programme ; didactique de l'histoire-géographie et de l'EMC ; tout ce qui concerne le Pacifique, l'Océanie et la Polynésie (histoire, risques, ressources, littoraux, insularité) ; usages pédagogiques de l'IA et du numérique en classe d'histoire-géographie. À ÉCARTER : actualité syndicale, carrière, gestion administrative ; recherche trop pointue pour être transposée au collège ou au lycée ; actualité politique sans lien avec un chapitre ou avec l'EMC ; enseignement supérieur sans transfert possible ; premier degré, sauf transfert direct vers la 6e ; sujets techniques sans usage pédagogique.",
@@ -8,67 +8,94 @@
  },
  "items": [
   {
-   "uid": "25605204aa66430c",
-   "titre": "Métaphores de l'IA et agir professoral : analyse d'un atelier de littératie critique pour les enseignants de FLE",
+   "uid": "741cf49a673aa8bc",
+   "titre": "Les usages de l'intelligence artificielle dans la communication des agences publiques environnementales, entre résistance, renoncement et réinvention",
    "source": "HAL",
-   "date": "2026-12-30",
-   "auteurs": "Magali Ruet",
-   "url": "https://hal.science/hal-05926013v1",
-   "resume": "La manière dont les enseignants parlent de l'intelligence artificielle (IA) — outil, assistant, perroquet, partenaire, menace — n'est pas neutre : les métaphores ne décrivent pas une technologie, elles structurent ce que l'on peut en penser et en faire (Lakoff & Johnson, 1980 ; Gupta et al., 2024). Travailler sur ces métaphores constitue dès lors un levier pour interroger la conceptualité enseignante face à l'IA et ses traductions concrètes dans l'agir professoral (Cicurel, 2011). Cette communication revient sur la conception et la mise en oeuvre d'un atelier de formation à la littératie critique de l'IA destiné aux enseignants de français langue étrangère (FLE). Articulé à la théorie des mé"
+   "date": "2026-12-31",
+   "auteurs": "Jérémy Picot, Cédric Hounnou, Philippe Viallon",
+   "url": "https://hal.science/hal-05927169v1",
+   "resume": ""
   },
   {
-   "uid": "243d02c77bcda8de",
-   "titre": "Guide de poche pour universitaire en danger",
-   "source": "HAL",
-   "date": "2026-12-30",
-   "auteurs": "Benoit Josset, Anita Lunić, Andrea Peto, Rose Sikkink",
-   "url": "https://hal.science/hal-05925931v1",
-   "resume": "À travers l’Europe et au-delà, l’enseignement supérieur est profondément transformé par la convergence des pressions liées à l’austérité financière, aux ingérences politiques et aux systèmes de gestion fondés sur l’intelligence artificielle. Ces forces influencent de plus en plus le fonctionnement des universités, des structures de gouvernance aux priorités de recherche, en passant par les pratiques de recrutement et la vie académique quotidienne. Alors que la stabilité institutionnelle s’érode, les universitaires et le personnel sont confrontés au défi de préserver leurs missions fondamentales dans des environnements marqués par l’incertitude et le changement. Ce guide pratique aborde un pa"
-  },
-  {
-   "uid": "5b33666d45cb4aea",
-   "titre": "Risques des interactions parasociales avec l’IA : Vers une éducation éthique et critique",
-   "source": "HAL",
-   "date": "2026-12-30",
-   "auteurs": "Arnaud Borremans, Iba Diaw, Maud Benichou Duhil de Bénazé",
-   "url": "https://hal.science/hal-05925120v1",
-   "resume": "Cet article analyse les tendances indiquant une montée en puissance du risque que des personnes développent des relations parasociales avec des intelligences artificielles (IA). Il s’intéresse plus spécifiquement à l’usage intentionnel de ces IA pour entretenir de telles relations dans une perspective malveillante, avant de proposer des pistes de prévention."
-  },
-  {
-   "uid": "f148ab3b0bd5a514",
-   "titre": "Professional Development Challenges and Context-Sensitive Intervention Strategies for Business Studies Educators in Rural South African Secondary Schools",
+   "uid": "d2d1f2c31386389d",
+   "titre": "Contextualized Education and Living with the Semiarid: Geography Teaching as a Socio-Environmental Bridge and an Instrument of Territorial Belonging in Irauçuba, Ceará, Brazil",
    "source": "OpenAlex",
-   "date": "2026-12-30",
-   "auteurs": "Lesiba Lesley Motseta, Lulama Mdodana-Zide",
-   "url": "https://doi.org/10.26803/ijlter.25.12.45",
-   "resume": "In the South African education context, Business Studies education in rural secondary schools remains hindered by generic, inadequate professional development that fails to cater to subject-specific teaching needs. This qualitative multiple case study examined the challenges associated with the professional development of Business Studies educators in rural schools and analysed intervention strategies to strengthen teaching effectiveness. Guided by the interpretive paradigm, the study purposively sampled twelve Business Studies educators, including seven seasoned and five novice educators from four rural-located secondary schools in Capricorn South Education District, Limpopo Province. Data "
+   "date": "2026-12-31",
+   "auteurs": "Crystian Silva de Castro, Ernane Cortez Lima, José Falcão Sobrinho",
+   "url": "https://doi.org/10.34257/gjhssg279179",
+   "resume": "This article analyzes the central role of public schools and Geography teaching grounded in Contextualized Education for Living with the Semiarid Region, taking the socio-environmental reality of the municipality of Irauçuba, in the state of Ceará, Brazil, as its empirical focus. Located within one of Brazil’s most severe desertification hotspots, the territory of Irauçuba requires pedagogical practices that connect educational institutions to the concrete needs of the community, moving beyond geographical determinism and the historical stigma of scarcity. Methodologically, the research is based on action research with a qualitative and quantitative approach, integrating a literature review,"
   },
   {
-   "uid": "9b0e9c6839e8822e",
-   "titre": "Kanata Business Drivers: scaling AI-enabled gamification without losing strategic differentiation",
+   "uid": "d054383070f0fd75",
+   "titre": "AI-Driven Personalized Education: Can Artificial Intelligence Make Quality Education Accessible to Every Indian?",
    "source": "OpenAlex",
-   "date": "2026-12-30",
-   "auteurs": "Abhijeet Singh, Abhinava Sunil Kumar Singh",
-   "url": "https://doi.org/10.1108/tcj-05-2026-0241",
-   "resume": "Research methodology Case development approach. This case was developed using qualitative field research methods consistent with established protocols for teaching case construction. The research process comprised four phases. Phase 1: Primary data collection Semi-structured interviews were conducted with KBD’s leadership team, including the Founder and Managing Director, the Head of Design and Gamification and the Head of Technology and AI. Interviews focused on strategic decision-making processes, competitive positioning, AI integration and organisational capabilities. Interview duration ranged from 60 to 90 min. All interviews were recorded and transcribed with participant consent. Phase "
+   "date": "2026-12-31",
+   "auteurs": "Gaurishankar M. Dama",
+   "url": "https://doi.org/10.5281/zenodo.25414945",
+   "resume": "The education sector is one of the key pillars of national development. Yet, disparities in geographical locations, socio-economic status, language and digital learning capacities persist in access to quality education in India. With the widespread capabilities of Artificial Intelligence (AI), they can be overcome to revolutionize the system of education to be personalized, flexible, and inclusive. AI technology can be used to analyse students' learning patterns, determine areas of gaps and suggest appropriate learning content and offer immediate feedback based on the students' learning needs. This research paper explores the possibilities of how AI can help achieve the goal of accessible an"
   },
   {
-   "uid": "bf6ca63a2368628c",
-   "titre": "Ludoscience fait peau neuve : plus de vingt ans de recherche sur le jeu à partager !",
-   "source": "Ludomag",
-   "date": "2026-12-30",
-   "auteurs": "redaction",
-   "url": "https://www.ludomag.com/2026/12/30/ludoscience-fait-peau-neuve-plus-de-vingt-ans-de-recherche-sur-le-jeu-a-partager/?utm_source=rss&utm_medium=rss&utm_campaign=ludoscience-fait-peau-neuve-plus-de-vingt-ans-de-recherche-sur-le-jeu-a-partager",
-   "resume": "Comment mieux comprendre les usages du jeu en éducation et en formation ? Quels sont les apports de la recherche scientifique dans ce domaine ? Le collectif de chercheurs Ludoscience, composé de Julian Alvarez, Damien Djaouti et Olivier Rampnoux, dévoile une nouvelle version de son site Internet pour faciliter l’accès aux connaissances sur le jeu vidéo, les serious games, la ludopédagogie et la gamification.\nL’article Ludoscience fait peau neuve : plus de vingt ans de recherche sur le jeu à partager ! est apparu en premier sur Ludomag ."
+   "uid": "497936224fa878ae",
+   "titre": "Youth Suicide and Its Psychosocial Determinants in Mexico, 2018–2024: An Ecological Study of the 32 States",
+   "source": "OpenAlex",
+   "date": "2026-12-31",
+   "auteurs": "Cruz García Lirios",
+   "url": "https://doi.org/10.5281/zenodo.25765378",
+   "resume": "Objective: To test whether state-level psychosocial determinants predict youth suicide mortality in Mexico and whether ecological associations diverge from individual-level evidence. Design: Ecological analysis of public secondary data. Participants: Units of analysis were the 32 states and their aggregated populations aged 10–24; no individuals were recruited. Methods: Registered deaths (ICD-10 X60–X84), 2018–2024, CONAPO denominators; pooled state rates 2019–2023; negative-binomial models against poverty, school attendance, single-parent households, homicide and internet access; contrast with ENSANUT/ENCODAT individual-level associations. Results: Pooled mortality was 4.89 per 100,000 at a"
   },
   {
-   "uid": "8215a1efcef83a06",
-   "titre": "S’informer en confiance, notre bonne résolution pour 2027 !",
-   "source": "Ludomag",
-   "date": "2026-12-30",
-   "auteurs": "redaction",
-   "url": "https://www.ludomag.com/2026/12/30/prochain-edito/?utm_source=rss&utm_medium=rss&utm_campaign=prochain-edito",
-   "resume": "Pour commencer cette nouvelle année, nous avions envie de vous faire un petit cadeau ! Une nouvelle maquette pour votre infolettre Ludomag, que nous avons imaginée plus agréable à parcourir, plus lisible et toujours aussi riche en découvertes. Nous espérons qu'elle vous plaira !\nL’article S’informer en confiance, notre bonne résolution pour 2027 ! est apparu en premier sur Ludomag ."
+   "uid": "dcad311dd2879e0d",
+   "titre": "Sculpting the spiral: a third-year clinical reasoning curriculum",
+   "source": "OpenAlex",
+   "date": "2026-12-31",
+   "auteurs": "Neil Thakrar, Fiona M. Miall, Debasish Das, Simon P. Gay",
+   "url": "https://doi.org/10.1515/dx-2026-0118",
+   "resume": "Clinical reasoning (CR) is paramount to patient safety, with its deficits accounting for many of the cognitive contributions to diagnostic error. Overt CR tuition must, therefore, form the cornerstone of medical education, and its implementation as a longitudinal theme has become a priority in undergraduate medical curricula. Inevitably, logistical challenges, such as lack of faculty expertise and curricular time, are prevailing barriers. Harnessing the pillars of a spiral curriculum to scaffold the sequential construction of a vertical CR theme, the outlined program builds on an established pre-clerkship platform in the MB ChB (Bachelor of Medicine, Bachelor of Surgery) curriculum of a UK m"
+  },
+  {
+   "uid": "2b9e173143da295c",
+   "titre": "L'Afrique en question(s): sociétés, savoirs et mutations contemporaines (Vol. 4, Num. 8, Déc. 2026)",
+   "source": "OpenAlex",
+   "date": "2026-12-31",
+   "auteurs": "Revue Hybrides",
+   "url": "https://doi.org/10.5281/zenodo.25764443",
+   "resume": "Revue Hybrides (RALSH) Vol. 4, Num. 8 (Déc. 2026) Thème: L'Afrique en question(s): sociétés, savoirs et mutations contemporaines Publié: 31/12/2026 Auteurs Ndiaga DIOP, Khadimou Rassoul THIAM, Yacouba KOURAOGO, Ousséni SORE, Germain OUEDRAOGO, Thérèse ZOUNDI, Dalaïlou HABIBA, Mouhamadou Moustapha SOW, Ali Esaie ANGOBONA, Aloua ADIMATCHO, Bi-Claude Évariste ZAN, Mamadou TRAORÉ, Aya Gessica KOUASSI, Fodié TANDJIGORA, Broulaye A. DOUMBIA, Aka N’zi Jean-Vincent KOUA, Helena ABOZAN, Mathilde Assandé-Bla SAFFO, Dhaibout Romuald N’DRIN, Joël Fédéric Adjé DJEDOU, Birane CISSE, Amadou BARRY, Sidia Diaouma BADIANE, Magatte DIOUF, Pape Ahmeth KEITA, Koffi Djagnikpo KPEDENOU, Essodaninam KALMOU, Sourou "
+  },
+  {
+   "uid": "5a4103309932267a",
+   "titre": "Impact of Generative Artificial Intelligence on Education and Student Learning: Opportunities, Challenges and Future Perspectives",
+   "source": "OpenAlex",
+   "date": "2026-12-31",
+   "auteurs": "Masooda Manzoor Antule",
+   "url": "https://doi.org/10.5281/zenodo.25515143",
+   "resume": "Generative AI tools such as ChatGPT, Google Gemini and Microsoft Copilot can be used to improve knowledge within students. These tools can produce content, support complex ideas, summarise information, answer queries and provide personal assistance. Using generative AI within education can provide new opportunities. It can improve teacher efficiency, promote independent knowledge seeking and improvement. However, issues within education may appear. These include academic cheating, over-reliance on AI, incorrect information, statistical reliability and less unbiased thought. It is important to understand how generative AI can be beneficial to individuals, and also consider the large impacts i"
+  },
+  {
+   "uid": "14a4351bdc449a5e",
+   "titre": "ETHICAL IMPLICATIONS OF GENERATIVE AI: RISKS OF MISINFORMATION, BIAS, AND COPYRIGHT CONCERNS",
+   "source": "OpenAlex",
+   "date": "2026-12-31",
+   "auteurs": "Zaker Ul Oman, Suryanarayana K., G. Mahender Goud",
+   "url": "https://doi.org/10.30574/wjarr.2026.32.3.3159",
+   "resume": "Generative Artificial Intelligence (GenAI) has emerged as a transformative technology, revolutionizing content creation, communication, education, research, and decision-making. Despite its potential to enhance productivity and innovation, its widespread adoption raises critical ethical concerns, particularly regarding misinformation, algorithmic bias, copyright infringement, and governance. This study examines the ethical implications of Generative AI, focusing on the risks associated with the dissemination of misleading information, the reproduction of societal prejudices, and the protection of intellectual property rights. Drawing on primary survey responses and secondary sources, the stu"
+  },
+  {
+   "uid": "d0b6b514b2c6ff77",
+   "titre": "Artificial Intelligence in Higher Education: Opportunities, Challenges and Its Role in Achieving Viksit Bharat 2047",
+   "source": "OpenAlex",
+   "date": "2026-12-31",
+   "auteurs": "Komal Kamlesh Gaikwad",
+   "url": "https://doi.org/10.5281/zenodo.25512882",
+   "resume": "Artificial Intelligence (AI) is starting to be a meaningful force in the transformation of higher education, like its really moving things along. What matters here is that AI is not only about generative text systems— it also shows up in adaptive learning, intelligent tutoring, automated and formative assessment, learning analytics, research assistance, accessibility support and even in institutional administration. For India, the strategic importance of AI in higher education is connected to the national aspiration behind Viksit Bharat 2047, building an inclusive, productive, innovative, and knowledge driven society. This paper looks at the chances, hurdles and developmental role of AI in I"
+  },
+  {
+   "uid": "0fe39f175026fa71",
+   "titre": "Journal of Linguistics and Language Teaching - Volume 17 (2026) Issue 2",
+   "source": "OpenAlex",
+   "date": "2026-12-31",
+   "auteurs": "Thomas Tinnefeld, Shing-Lung Chen, Minjie Xing, Amily Wang Guenier",
+   "url": "https://doi.org/10.5281/zenodo.25815924",
+   "resume": "Journal of Linguistics and Language Teaching (JLLT) Official journal website: https://www.journaloflinguisticsandlanguageteaching.com/ Volume 17 (2026) Issue 2 Edited by Thomas Tinnefeld. Foreword by Thomas Tinnefeld. This complete issue brings together six contributions in English and German from Taiwan, the United Kingdom, North Macedonia, Yemen, India and the United States. The articles examine how language education responds to differences in academic discourse, pragmatic expectations, cultural identity, technological change and ecological responsibility. Their subjects range from citation practices in German and Chinese research articles to AI-assisted Chinese for Specific Purposes, mul"
   }
  ]
 }
