@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-31T21:25+00:00",
+ "genere": "2027-01-01T21:42+00:00",
  "profil": {
   "missions": "Professeur d'histoire-géographie et EMC en Polynésie française, au collège et au lycée. Classes cette année : 6e, 2nde, 1re générale. Programmes concernés — 6e : premiers États et premières écritures, mondes grec et romain, naissance des monothéismes ; habiter une métropole, des espaces à fortes contraintes, le littoral, le monde habité. 2nde : Méditerranée antique et médiévale, ouverture atlantique, Renaissance et Réforme, État moderne, Lumières et révolutions ; sociétés et environnements (risques, ressources, eau), territoires dans la mondialisation, mobilités, Afrique australe. 1re générale : Europe face aux révolutions, nation, industrialisation, IIIe République, colonisation, Première Guerre mondiale ; métropolisation, espaces productifs, espaces ruraux, Chine. EMC : libertés, droit, laïcité, citoyenneté, engagement. Suit aussi le numérique éducatif (IA générative, RGPD scolaire, ENT, PIX).",
   "criteres": "À VALORISER : documents directement exploitables en classe à ces niveaux (études de cas, cartes, croquis, données chiffrées récentes, sources historiques, articles de synthèse scientifique fiables) ; actualité scientifique en histoire et en géographie qui renouvelle un chapitre du programme ; didactique de l'histoire-géographie et de l'EMC ; tout ce qui concerne le Pacifique, l'Océanie et la Polynésie (histoire, risques, ressources, littoraux, insularité) ; usages pédagogiques de l'IA et du numérique en classe d'histoire-géographie. À ÉCARTER : actualité syndicale, carrière, gestion administrative ; recherche trop pointue pour être transposée au collège ou au lycée ; actualité politique sans lien avec un chapitre ou avec l'EMC ; enseignement supérieur sans transfert possible ; premier degré, sauf transfert direct vers la 6e ; sujets techniques sans usage pédagogique.",
@@ -8,94 +8,67 @@
  },
  "items": [
   {
-   "uid": "741cf49a673aa8bc",
-   "titre": "Les usages de l'intelligence artificielle dans la communication des agences publiques environnementales, entre résistance, renoncement et réinvention",
+   "uid": "3ea55b06a8a63f74",
+   "titre": "L’histoire-géographie des linguistes français au prisme de Langages",
    "source": "HAL",
-   "date": "2026-12-31",
-   "auteurs": "Jérémy Picot, Cédric Hounnou, Philippe Viallon",
-   "url": "https://hal.science/hal-05927169v1",
+   "date": "2027-01-01",
+   "auteurs": "Pierre-Yves Testenoire",
+   "url": "https://hal.science/hal-05927784v1",
+   "resume": "Cet article propose de prendre les numéros de la revue Langages parus depuis 1966 comme un observatoire de l’évaluation de la linguistique de langue française. Il s’intéresse à la représentation qui est donnée par la revue de la linguistique ailleurs : ailleurs dans l’espace, et ailleurs dans le temps. Comme la diffusion de la linguistique étrangère fait partie des missions premières de la revue, on se propose de cartographier les textes qui sont traduits et les approches étrangères qui sont présentées au public français. À l’inverse, l’étude de l’histoire de la linguistique ne fait pas partie des objectifs premiers de la revue, mais elle y occupe une place grandissante. On étudie les époque"
+  },
+  {
+   "uid": "e6473358ea608503",
+   "titre": "L’intelligence artificielle et l’éthique : le rôle des organisations internationales",
+   "source": "HAL",
+   "date": "2027-01-01",
+   "auteurs": "Philippe Viallon, Jérémy Picot",
+   "url": "https://hal.science/hal-05927709v1",
    "resume": ""
   },
   {
-   "uid": "d2d1f2c31386389d",
-   "titre": "Contextualized Education and Living with the Semiarid: Geography Teaching as a Socio-Environmental Bridge and an Instrument of Territorial Belonging in Irauçuba, Ceará, Brazil",
-   "source": "OpenAlex",
-   "date": "2026-12-31",
-   "auteurs": "Crystian Silva de Castro, Ernane Cortez Lima, José Falcão Sobrinho",
-   "url": "https://doi.org/10.34257/gjhssg279179",
-   "resume": "This article analyzes the central role of public schools and Geography teaching grounded in Contextualized Education for Living with the Semiarid Region, taking the socio-environmental reality of the municipality of Irauçuba, in the state of Ceará, Brazil, as its empirical focus. Located within one of Brazil’s most severe desertification hotspots, the territory of Irauçuba requires pedagogical practices that connect educational institutions to the concrete needs of the community, moving beyond geographical determinism and the historical stigma of scarcity. Methodologically, the research is based on action research with a qualitative and quantitative approach, integrating a literature review,"
+   "uid": "facf08830974ca82",
+   "titre": "When AI becomes an intellectual intermediary: A situated correspondence framework linking epistemic responsibility, intellectual engagement, and independent capability in higher education",
+   "source": "HAL",
+   "date": "2027-01-01",
+   "auteurs": "Mario Guadalupe López Ayala, Israel Osuna Flores",
+   "url": "https://hal.science/hal-05927412v1",
+   "resume": "Generative artificial intelligence has unsettled a familiar educational inference: that the quality of an academic product is adequate evidence of the intellectual work performed by the student who submits it. This conceptual article develops the Situated Correspondence Framework, an analytical architecture that connects three moments often treated separately: the intellectual operations a task assigns to the learner, evidence that those operations were enacted during AI-mediated activity, and the capabilities that remain demonstrable when assistance conditions change. The framework distinguishes Assigned Epistemic Responsibility (AER) and Constitutive Intellectual Operations (CIO) from Enac"
   },
   {
-   "uid": "d054383070f0fd75",
-   "titre": "AI-Driven Personalized Education: Can Artificial Intelligence Make Quality Education Accessible to Every Indian?",
-   "source": "OpenAlex",
-   "date": "2026-12-31",
-   "auteurs": "Gaurishankar M. Dama",
-   "url": "https://doi.org/10.5281/zenodo.25414945",
-   "resume": "The education sector is one of the key pillars of national development. Yet, disparities in geographical locations, socio-economic status, language and digital learning capacities persist in access to quality education in India. With the widespread capabilities of Artificial Intelligence (AI), they can be overcome to revolutionize the system of education to be personalized, flexible, and inclusive. AI technology can be used to analyse students' learning patterns, determine areas of gaps and suggest appropriate learning content and offer immediate feedback based on the students' learning needs. This research paper explores the possibilities of how AI can help achieve the goal of accessible an"
+   "uid": "5f25556e4aeda300",
+   "titre": "Spectra Human-Centered Learning Framework: A Socio-Technical Architecture for AI-Supported Higher Education",
+   "source": "HAL",
+   "date": "2027-01-01",
+   "auteurs": "Mario Guadalupe López Ayala",
+   "url": "https://hal.science/hal-05927411v1",
+   "resume": "Generative artificial intelligence (GenAI) can produce persuasive university work without revealing who performed or checked the reasoning behind it. This conceptual article develops an AI-specific elaboration of the previously disseminated Spectra Human-Centered Learning Framework. Its three foundational conditions, six pedagogical phases and five original propositions are retained, not presented as new inventions. A purposive, critical synthesis distinguishes the functions of the pedagogical cycle and examines how AI assistance, intellectual responsibility, institutional safeguards and contextual constraints may intersect with them. The resulting architecture connects real-world input, con"
   },
   {
-   "uid": "497936224fa878ae",
-   "titre": "Youth Suicide and Its Psychosocial Determinants in Mexico, 2018–2024: An Ecological Study of the 32 States",
+   "uid": "eef0669fd60c207b",
+   "titre": "Generative AI Assisted Ideation and Creative Confidence Among Fine Arts Students in Bangladesh",
    "source": "OpenAlex",
-   "date": "2026-12-31",
-   "auteurs": "Cruz García Lirios",
-   "url": "https://doi.org/10.5281/zenodo.25765378",
-   "resume": "Objective: To test whether state-level psychosocial determinants predict youth suicide mortality in Mexico and whether ecological associations diverge from individual-level evidence. Design: Ecological analysis of public secondary data. Participants: Units of analysis were the 32 states and their aggregated populations aged 10–24; no individuals were recruited. Methods: Registered deaths (ICD-10 X60–X84), 2018–2024, CONAPO denominators; pooled state rates 2019–2023; negative-binomial models against poverty, school attendance, single-parent households, homicide and internet access; contrast with ENSANUT/ENCODAT individual-level associations. Results: Pooled mortality was 4.89 per 100,000 at a"
+   "date": "2027-01-01",
+   "auteurs": "Ahmed Toufique, Rahman Samia, Kazi Abdul Mannan",
+   "url": "https://doi.org/10.64907/xkmf.v6i1.pmas.1",
+   "resume": "Generative artificial intelligence can supply alternative ideas and help students move beyond an initial concept, but confidence in using these resources should be distinguished from demonstrated creative achievement. This study examines the association between AI-assisted ideation and creative confidence in a dataset labelled as a survey of fine arts students in Bangladesh. A secondary analysis of 385 supplied records identified 352 records meeting the questionnaire’s AI-exposure criterion. The analysis retained the research plan’s focal construct pair and combined item diagnostics, confirmatory factor analysis, heteroskedasticity-robust regression, bootstrap uncertainty estimates, eligibil"
   },
   {
-   "uid": "dcad311dd2879e0d",
-   "titre": "Sculpting the spiral: a third-year clinical reasoning curriculum",
+   "uid": "66eea21b4ba178c3",
+   "titre": "Copyright Concerns and Responsible Professional AI Use Intention Among Fine Arts Students in Bangladesh",
    "source": "OpenAlex",
-   "date": "2026-12-31",
-   "auteurs": "Neil Thakrar, Fiona M. Miall, Debasish Das, Simon P. Gay",
-   "url": "https://doi.org/10.1515/dx-2026-0118",
-   "resume": "Clinical reasoning (CR) is paramount to patient safety, with its deficits accounting for many of the cognitive contributions to diagnostic error. Overt CR tuition must, therefore, form the cornerstone of medical education, and its implementation as a longitudinal theme has become a priority in undergraduate medical curricula. Inevitably, logistical challenges, such as lack of faculty expertise and curricular time, are prevailing barriers. Harnessing the pillars of a spiral curriculum to scaffold the sequential construction of a vertical CR theme, the outlined program builds on an established pre-clerkship platform in the MB ChB (Bachelor of Medicine, Bachelor of Surgery) curriculum of a UK m"
+   "date": "2027-01-01",
+   "auteurs": "Hasan Abid, Puspita Mimyea Moon, Chowdhury Mrittika, Kazi Abdul Mannan",
+   "url": "https://doi.org/10.64907/xkmf.v7i1.jscr.1",
+   "resume": "Copyright uncertainty complicates the transition from experimenting with generative artificial intelligence to using it professionally. However, concern about creators’ rights need not imply unwillingness to adopt AI when adoption is explicitly conditional on responsible practice. This study examines copyright concerns and professional AI practice intention among fine arts students in Bangladesh. Secondary analysis of 385 questionnaire records retained 343 AI-exposed records. The analysis combined measurement diagnostics, confirmatory factor analysis, heteroskedasticity-robust regression, item-level cumulative threshold models, content sensitivity, and internal probabilistic prediction. Copy"
   },
   {
-   "uid": "2b9e173143da295c",
-   "titre": "L'Afrique en question(s): sociétés, savoirs et mutations contemporaines (Vol. 4, Num. 8, Déc. 2026)",
+   "uid": "f309befb5c54b84e",
+   "titre": "AI Enabled Career Exploration and Entrepreneurial Intention Among Fine Arts Students in Bangladesh",
    "source": "OpenAlex",
-   "date": "2026-12-31",
-   "auteurs": "Revue Hybrides",
-   "url": "https://doi.org/10.5281/zenodo.25764443",
-   "resume": "Revue Hybrides (RALSH) Vol. 4, Num. 8 (Déc. 2026) Thème: L'Afrique en question(s): sociétés, savoirs et mutations contemporaines Publié: 31/12/2026 Auteurs Ndiaga DIOP, Khadimou Rassoul THIAM, Yacouba KOURAOGO, Ousséni SORE, Germain OUEDRAOGO, Thérèse ZOUNDI, Dalaïlou HABIBA, Mouhamadou Moustapha SOW, Ali Esaie ANGOBONA, Aloua ADIMATCHO, Bi-Claude Évariste ZAN, Mamadou TRAORÉ, Aya Gessica KOUASSI, Fodié TANDJIGORA, Broulaye A. DOUMBIA, Aka N’zi Jean-Vincent KOUA, Helena ABOZAN, Mathilde Assandé-Bla SAFFO, Dhaibout Romuald N’DRIN, Joël Fédéric Adjé DJEDOU, Birane CISSE, Amadou BARRY, Sidia Diaouma BADIANE, Magatte DIOUF, Pape Ahmeth KEITA, Koffi Djagnikpo KPEDENOU, Essodaninam KALMOU, Sourou "
-  },
-  {
-   "uid": "5a4103309932267a",
-   "titre": "Impact of Generative Artificial Intelligence on Education and Student Learning: Opportunities, Challenges and Future Perspectives",
-   "source": "OpenAlex",
-   "date": "2026-12-31",
-   "auteurs": "Masooda Manzoor Antule",
-   "url": "https://doi.org/10.5281/zenodo.25515143",
-   "resume": "Generative AI tools such as ChatGPT, Google Gemini and Microsoft Copilot can be used to improve knowledge within students. These tools can produce content, support complex ideas, summarise information, answer queries and provide personal assistance. Using generative AI within education can provide new opportunities. It can improve teacher efficiency, promote independent knowledge seeking and improvement. However, issues within education may appear. These include academic cheating, over-reliance on AI, incorrect information, statistical reliability and less unbiased thought. It is important to understand how generative AI can be beneficial to individuals, and also consider the large impacts i"
-  },
-  {
-   "uid": "14a4351bdc449a5e",
-   "titre": "ETHICAL IMPLICATIONS OF GENERATIVE AI: RISKS OF MISINFORMATION, BIAS, AND COPYRIGHT CONCERNS",
-   "source": "OpenAlex",
-   "date": "2026-12-31",
-   "auteurs": "Zaker Ul Oman, Suryanarayana K., G. Mahender Goud",
-   "url": "https://doi.org/10.30574/wjarr.2026.32.3.3159",
-   "resume": "Generative Artificial Intelligence (GenAI) has emerged as a transformative technology, revolutionizing content creation, communication, education, research, and decision-making. Despite its potential to enhance productivity and innovation, its widespread adoption raises critical ethical concerns, particularly regarding misinformation, algorithmic bias, copyright infringement, and governance. This study examines the ethical implications of Generative AI, focusing on the risks associated with the dissemination of misleading information, the reproduction of societal prejudices, and the protection of intellectual property rights. Drawing on primary survey responses and secondary sources, the stu"
-  },
-  {
-   "uid": "d0b6b514b2c6ff77",
-   "titre": "Artificial Intelligence in Higher Education: Opportunities, Challenges and Its Role in Achieving Viksit Bharat 2047",
-   "source": "OpenAlex",
-   "date": "2026-12-31",
-   "auteurs": "Komal Kamlesh Gaikwad",
-   "url": "https://doi.org/10.5281/zenodo.25512882",
-   "resume": "Artificial Intelligence (AI) is starting to be a meaningful force in the transformation of higher education, like its really moving things along. What matters here is that AI is not only about generative text systems— it also shows up in adaptive learning, intelligent tutoring, automated and formative assessment, learning analytics, research assistance, accessibility support and even in institutional administration. For India, the strategic importance of AI in higher education is connected to the national aspiration behind Viksit Bharat 2047, building an inclusive, productive, innovative, and knowledge driven society. This paper looks at the chances, hurdles and developmental role of AI in I"
-  },
-  {
-   "uid": "0fe39f175026fa71",
-   "titre": "Journal of Linguistics and Language Teaching - Volume 17 (2026) Issue 2",
-   "source": "OpenAlex",
-   "date": "2026-12-31",
-   "auteurs": "Thomas Tinnefeld, Shing-Lung Chen, Minjie Xing, Amily Wang Guenier",
-   "url": "https://doi.org/10.5281/zenodo.25815924",
-   "resume": "Journal of Linguistics and Language Teaching (JLLT) Official journal website: https://www.journaloflinguisticsandlanguageteaching.com/ Volume 17 (2026) Issue 2 Edited by Thomas Tinnefeld. Foreword by Thomas Tinnefeld. This complete issue brings together six contributions in English and German from Taiwan, the United Kingdom, North Macedonia, Yemen, India and the United States. The articles examine how language education responds to differences in academic discourse, pragmatic expectations, cultural identity, technological change and ecological responsibility. Their subjects range from citation practices in German and Chinese research articles to AI-assisted Chinese for Specific Purposes, mul"
+   "date": "2027-01-01",
+   "auteurs": "Binti Nadera Anjum, Pranto Abu Yousuf, Khatun Rahela, Kazi Abdul Mannan",
+   "url": "https://doi.org/10.64907/xkmf.v6i1.pmas.7",
+   "resume": "Generative artificial intelligence can suggest creative career options, but exploratory assistance is distinct from a feasible venture or entrepreneurial action. This study examines AI-enabled career exploration and entrepreneurial intention among Fine Arts students in Bangladesh, with goal clarity and perceived profile quality and confidence as secondary parallel pathways. Social Cognitive Career Theory and the Theory of Planned Behavior inform interpretation without substituting the measured career perceptions for entrepreneurial self-efficacy or control beliefs. The cross-sectional Group 5 workbook contained 385 records; 345 students meeting the AI-exposure screen formed the primary sampl"
   }
  ]
 }
