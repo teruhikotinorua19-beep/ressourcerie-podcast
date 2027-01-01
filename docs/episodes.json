@@ -1,5 +1,24 @@
 [
  {
+  "fichier": "veille-2027-01-01.mp3",
+  "date": "2027-01-01",
+  "pubdate": "Fri, 01 Jan 2027 06:04:17 -1000",
+  "titre": "Veille du 1 janvier",
+  "description": "1 article(s) retenu(s) pour la classe.",
+  "duree": "00:03:09",
+  "taille": 1131840,
+  "items": [
+   {
+    "uid": "d2d1f2c31386389d",
+    "titre": "Contextualized Education and Living with the Semiarid: Geography Teaching as a Socio-Environmental Bridge and an Instrument of Territorial Belonging in Irauçuba, Ceará, Brazil",
+    "url": "https://doi.org/10.34257/gjhssg279179",
+    "source": "OpenAlex",
+    "score": 62,
+    "raison": "Étude de cas sur l'enseignement de la géographie à Irauçuba, au Brésil, territoire frappé par la désertification : piste pour les espaces à fortes contraintes en sixième et pour penser une géographie ancrée dans le local."
+   }
+  ]
+ },
+ {
   "fichier": "veille-2026-12-31.mp3",
   "date": "2026-12-31",
   "pubdate": "Thu, 31 Dec 2026 06:04:09 -1000",
@@ -582,25 +601,6 @@
     "source": "OpenAlex",
     "score": 68,
     "raison": "Étude d'une pédagogie fondée sur l'empathie et le récit pour enseigner la traite atlantique en classe de lycée : des pistes pour l'ouverture atlantique en seconde."
-   }
-  ]
- },
- {
-  "fichier": "veille-2026-12-17.mp3",
-  "date": "2026-12-17",
-  "pubdate": "Thu, 17 Dec 2026 06:09:16 -1000",
-  "titre": "Veille du 17 décembre",
-  "description": "1 article(s) retenu(s) pour la classe.",
-  "duree": "00:02:30",
-  "taille": 900144,
-  "items": [
-   {
-    "uid": "f20dd65b40922dd1",
-    "titre": "Student-Created AI and AR Heritage Projects for Historical Inquiry",
-    "url": "https://doi.org/10.5281/zenodo.25260270",
-    "source": "OpenAlex",
-    "score": 66,
-    "raison": "Étude sur des élèves du secondaire qui créent des projets de patrimoine local avec l'IA générative et la réalité augmentée pour mener une enquête historique : une piste concrète pour l'usage de l'IA en histoire-géographie, du lycée à la seconde et à la première."
    }
   ]
  }
